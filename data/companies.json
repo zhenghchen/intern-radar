@@ -2241,7 +2241,7 @@
    "hq": "San Francisco, CA, USA; Remote",
    "name": "Atomic",
    "one_liner": "API that lets companies embed investment accounts into their services",
-   "team_size": 25,
+   "team_size": 70,
    "yc": "Summer 2020"
   },
   "atomic-invest": {
@@ -4400,8 +4400,8 @@
   "dataleap": {
    "hq": "San Francisco, CA, USA",
    "name": "Dataleap",
-   "one_liner": "AI Employees for the Enterprise",
-   "team_size": 6,
+   "one_liner": "Build agentic systems that run your business",
+   "team_size": 7,
    "yc": "Summer 2024"
   },
   "dataplor": {
@@ -11841,6 +11841,9 @@
   },
   "spectral%20labs": {
    "name": "Spectral Labs"
+  },
+  "speechmatics": {
+   "name": "Speechmatics"
   },
   "spellbrush": {
    "hq": "San Francisco, CA, USA",
@@ -50075,7 +50078,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-11-27T18:57:28Z",
+ "updated": "2026-11-28T17:33:08Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51671,7 +51674,10 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Financial Services",
+    "FinTech",
+    "Information Technology",
+    "Software"
    ],
    "name": "Addi",
    "stage": "series_unknown",
@@ -52318,21 +52324,18 @@
   "agora": {
    "investors": [],
    "markets": [
-    "B2B",
-    "Business Intelligence",
-    "Data Management",
-    "Enterprise Software",
+    "Financial Exchanges",
     "Financial Services",
+    "Financial Software",
     "Fintech",
     "Information Technology",
-    "PropTech",
-    "Real Estate",
-    "Real Estate Investment",
+    "Lending and Investments",
+    "Other Financial Services",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series B",
+   "stage": "Series A",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -56255,11 +56258,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -58460,7 +58463,12 @@
     "Homeworld Collective"
    ],
    "markets": [
-    "Biotech/Pharma"
+    "Artificial Intelligence (AI)",
+    "Biotechnology",
+    "Cloud Computing",
+    "Enterprise Software",
+    "Life Science",
+    "Software"
    ],
    "name": "Benchling",
    "stage": "Growth",
@@ -59903,13 +59911,12 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Consumer",
-    "Delivery Services",
-    "Transportation"
+    "Automotive",
+    "Climate"
    ],
    "name": "Bolt",
-   "stage": "Growth",
-   "team_size": 16357,
+   "stage": "Series A",
+   "team_size": 243,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -64269,7 +64276,7 @@
    ],
    "name": "Comun App",
    "stage": "Series A",
-   "team_size": 95,
+   "team_size": 110,
    "vcs": [
     "Costanoa Ventures"
    ]
@@ -66070,11 +66077,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -68231,7 +68239,7 @@
    ],
    "name": "Eightfold.ai",
    "stage": "Growth",
-   "team_size": 897,
+   "team_size": 914,
    "vcs": [
     "Lightspeed"
    ]
@@ -80599,6 +80607,14 @@
     "Bain Capital Ventures"
    ]
   },
+  "materialdepot": {
+   "investors": [],
+   "name": "Material Depot",
+   "stage": "series_a",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "materialize": {
    "investors": [
     "Kleiner Perkins",
@@ -80799,7 +80815,7 @@
    ],
    "name": "Maybern",
    "stage": "Growth",
-   "team_size": 116,
+   "team_size": 121,
    "vcs": [
     "Battery Ventures"
    ]
@@ -81697,11 +81713,12 @@
     "Kleiner Perkins"
    ],
    "markets": [
-    "Fintech"
+    "Computer & Network Security",
+    "Developer Tools"
    ],
    "name": "Mine",
-   "stage": "Seed funded",
-   "team_size": 69,
+   "stage": "Growth",
+   "team_size": 111,
    "vcs": [
     "Battery Ventures",
     "Kleiner Perkins"
@@ -88310,12 +88327,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Fintech",
-    "SaaS"
+    "Computer Hardware",
+    "Telecommunications"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 447,
+   "team_size": 417,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -97693,7 +97710,8 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Renewables & Environment"
+    "AI",
+    "Automation & Robotics"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -99810,13 +99828,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Enterprise Software",
-    "Fintech",
-    "Payments",
-    "SaaS"
+    "Entertainment",
+    "Video Games"
    ],
    "name": "Toast",
-   "team_size": 7864,
+   "team_size": 18,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -104001,12 +104017,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Delivery Services",
-    "Food & Beverages"
+    "Enterprise Software",
+    "Research"
    ],
    "name": "Wonder",
-   "stage": "Growth",
-   "team_size": 10266,
+   "stage": "Series A",
+   "team_size": 236,
    "vcs": [
     "NEA",
     "GV",
@@ -106200,6 +106216,9 @@
   "bcbsla.wd1.myworkdayjobs.com|bcbsla|external": {
    "name": "Blue Cross and Blue Shield of Louisiana "
   },
+  "bcbsma.wd5.myworkdayjobs.com|bcbsma|bcbsma": {
+   "name": "Blue Cross Blue Shield of Massachusetts"
+  },
   "bcbsri.wd1.myworkdayjobs.com|bcbsri|BCBSRICareers": {
    "name": "Blue Cross and Blue Shield of Rhode Island"
   },
@@ -106560,6 +106579,9 @@
   "carrier.wd5.myworkdayjobs.com|carrier|jobs": {
    "name": "Carrier Global"
   },
+  "cartech.wd5.myworkdayjobs.com|cartech|CTCExternal": {
+   "name": "Carpenter Technology"
+  },
   "carters.wd1.myworkdayjobs.com|carters|CartersCareers": {
    "name": "Carter's"
   },
@@ -106737,6 +106759,9 @@
   "cityofvancouver.wd5.myworkdayjobs.com|cityofvancouver|COV": {
    "name": "City of Vancouver"
   },
+  "cityutilities.wd5.myworkdayjobs.com|cityutilities|Careers": {
+   "name": "City Utilities of Springfield"
+  },
   "clarioclinical.wd1.myworkdayjobs.com|clarioclinical|clarioclinical_careers": {
    "name": "Clairo"
   },
@@ -106751,6 +106776,9 @@
   },
   "clearwateranalytics.wd1.myworkdayjobs.com|clearwateranalytics|Clearwater_Analytics_Careers": {
    "name": "CWAN"
+  },
+  "clemson.wd12.myworkdayjobs.com|clemson|Clemson_Careers": {
+   "name": "Clemson University"
   },
   "cliftonlarsonallen.wd1.myworkdayjobs.com|cliftonlarsonallen|CLA": {
    "name": "CliftonLarsonAllen"
@@ -106805,6 +106833,9 @@
   },
   "collectorsuniverse.wd1.myworkdayjobs.com|collectorsuniverse|collectors": {
    "name": "Collectors"
+  },
+  "colliers.wd3.myworkdayjobs.com|colliers|Colliers-External-Career-Site": {
+   "name": "Colliers"
   },
   "colpipe.wd1.myworkdayjobs.com|colpipe|Search": {
    "name": "Colonial Pipeline Company"
@@ -107123,6 +107154,9 @@
   },
   "drivetime.wd1.myworkdayjobs.com|drivetime|DriveTime": {
    "name": "DriveTime"
+  },
+  "dssmith.wd3.myworkdayjobs.com|dssmith|careers": {
+   "name": "DS Smith"
   },
   "dssmith.wd3.myworkdayjobs.com|dssmith|dss_internal": {
    "name": "DS Smith"
@@ -107976,6 +108010,9 @@
   "hyvee.wd1.myworkdayjobs.com|hyvee|HyVeeCareers": {
    "name": "Hy-Vee"
   },
+  "ia.wd3.myworkdayjobs.com|ia|Professional": {
+   "name": "iA Financial Group"
+  },
   "ia.wd3.myworkdayjobs.com|ia|Professional_US": {
    "name": "iA American"
   },
@@ -108555,6 +108592,9 @@
   "luriechildrens.wd1.myworkdayjobs.com|luriechildrens|externalportal": {
    "name": "Ann & Robert H. Lurie Children’s Hospital of Chicago"
   },
+  "lyreco.wd3.myworkdayjobs.com|lyreco|Lyreco_Careers": {
+   "name": "Lyreco"
+  },
   "lyten.wd503.myworkdayjobs.com|lyten|Lyten_External_Career_Site": {
    "name": "Lyten"
   },
@@ -108755,6 +108795,9 @@
   },
   "miamioh.wd5.myworkdayjobs.com|miamioh|miamioh-staff": {
    "name": "Miami University"
+  },
+  "michaels.wd5.myworkdayjobs.com|michaels|external": {
+   "name": "Michaels Stores"
   },
   "michelinhr.wd3.myworkdayjobs.com|michelinhr|Michelin": {
    "name": "Michelin"
@@ -109169,6 +109212,9 @@
   },
   "oclc.wd1.myworkdayjobs.com|oclc|OCLC_Careers": {
    "name": "OCLC"
+  },
+  "odl.wd5.myworkdayjobs.com|odl|odl": {
+   "name": "ODL"
   },
   "oh.wd3.myworkdayjobs.com|oh|OH": {
    "name": "Ontario Health"
@@ -109698,8 +109744,14 @@
   "restauranttechnologies.wd5.myworkdayjobs.com|restauranttechnologies|RT": {
    "name": "Restaurant Technologies"
   },
+  "resurgent.wd1.myworkdayjobs.com|resurgent|resurgent": {
+   "name": "Resurgent Capital Services"
+  },
   "revantage.wd1.myworkdayjobs.com|revantage|Revantage": {
    "name": "Revantage Corporate Services"
+  },
+  "revelyst.wd1.myworkdayjobs.com|revelyst|EXTERNAL_REVELYST": {
+   "name": "Revelyst"
   },
   "revvity.wd103.myworkdayjobs.com|revvity|External": {
    "name": "Revvity"
@@ -109925,6 +109977,9 @@
   },
   "sentryinsurance.wd1.myworkdayjobs.com|sentryinsurance|SentryCareers": {
    "name": "Sentry Insurance"
+  },
+  "servco.wd5.myworkdayjobs.com|servco|Servco_Careers": {
+   "name": "Servco"
   },
   "servicetitan.wd1.myworkdayjobs.com|servicetitan|ServiceTitan": {
    "name": "ServiceTitan"
@@ -110481,6 +110536,9 @@
   "trinitylifesciences.wd108.myworkdayjobs.com|trinitylifesciences|Trinity": {
    "name": "Trinity Life Sciences"
   },
+  "trinzic.wd115.myworkdayjobs.com|trinzic|Trinzic_Careers": {
+   "name": "Trinzic"
+  },
   "triumf.wd10.myworkdayjobs.com|triumf|careers-at-triumf-job-postings": {
    "name": "TRIUMF"
   },
@@ -110628,6 +110686,9 @@
   "upbound.wd501.myworkdayjobs.com|upbound|Upbound": {
    "name": "Upbound Group"
   },
+  "upenn.wd1.myworkdayjobs.com|upenn|PSOM": {
+   "name": "University of Pennsylvania"
+  },
   "upenn.wd1.myworkdayjobs.com|upenn|careers-at-penn": {
    "name": "University of Pennsylvania"
   },
@@ -110690,6 +110751,9 @@
   },
   "vantagedc.wd1.myworkdayjobs.com|vantagedc|Vantage": {
    "name": "Vantage Data Centers"
+  },
+  "vantiva.wd103.myworkdayjobs.com|vantiva|vantiva": {
+   "name": "Vantiva"
   },
   "vantive.wd108.myworkdayjobs.com|vantive|Vantive": {
    "name": "Vantive"
@@ -112864,7 +112928,7 @@
    "hit": null
   },
   "bayworks": {
-   "at": "2026-11-14T15:47:39Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "bby": {
@@ -115636,7 +115700,7 @@
    "hit": null
   },
   "dualizer": {
-   "at": "2026-11-14T15:47:39Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "duckie": {
@@ -115644,7 +115708,7 @@
    "hit": null
   },
   "duet-machines": {
-   "at": "2026-11-14T15:47:40Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "duffel": {
@@ -118400,7 +118464,7 @@
    "hit": null
   },
   "instabox": {
-   "at": "2026-11-14T15:47:39Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "instacrops": {
@@ -119500,7 +119564,7 @@
    "hit": null
   },
   "limnion": {
-   "at": "2026-11-14T15:47:39Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "limrun": {
@@ -121868,7 +121932,7 @@
    "hit": null
   },
   "osmaura": {
-   "at": "2026-11-14T15:47:39Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "osmind": {
@@ -123808,7 +123872,7 @@
    "hit": null
   },
   "repovive": {
-   "at": "2026-11-14T15:47:40Z",
+   "at": "2026-11-28T17:30:34Z",
    "hit": null
   },
   "reprompt": {
