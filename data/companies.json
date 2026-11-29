@@ -11538,6 +11538,9 @@
   "serverobotics": {
    "name": "Serve Robotics"
   },
+  "sesame": {
+   "name": "Sesame"
+  },
   "sewer-ai": {
    "name": "SewerAI"
   },
@@ -50078,7 +50081,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-11-28T17:33:08Z",
+ "updated": "2026-11-29T17:48:39Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51096,7 +51099,8 @@
    "vcs": [
     "Bessemer Venture Partners",
     "Union Square Ventures",
-    "Lightspeed"
+    "Lightspeed",
+    "Andreessen Horowitz"
    ]
   },
   "abstract": {
@@ -51674,10 +51678,7 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Financial Services",
-    "FinTech",
-    "Information Technology",
-    "Software"
+    "Fintech"
    ],
    "name": "Addi",
    "stage": "series_unknown",
@@ -52324,18 +52325,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -58463,12 +58467,7 @@
     "Homeworld Collective"
    ],
    "markets": [
-    "Artificial Intelligence (AI)",
-    "Biotechnology",
-    "Cloud Computing",
-    "Enterprise Software",
-    "Life Science",
-    "Software"
+    "Biotech/Pharma"
    ],
    "name": "Benchling",
    "stage": "Growth",
@@ -59911,12 +59910,13 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Automotive",
-    "Climate"
+    "Consumer",
+    "Delivery Services",
+    "Transportation"
    ],
    "name": "Bolt",
-   "stage": "Series A",
-   "team_size": 243,
+   "stage": "Growth",
+   "team_size": 16357,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -66077,12 +66077,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -77060,7 +77059,7 @@
    ],
    "name": "Kalshi",
    "stage": "Growth",
-   "team_size": 453,
+   "team_size": 661,
    "vcs": [
     "Sequoia Capital",
     "Andreessen Horowitz"
@@ -78403,13 +78402,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -88327,12 +88326,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Computer Hardware",
-    "Telecommunications"
+    "Fintech",
+    "SaaS"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 417,
+   "team_size": 447,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -94088,11 +94087,12 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
-   "stage": "Growth",
+   "stage": "Venture",
    "team_size": 160,
    "vcs": [
     "Sequoia Capital",
-    "GV"
+    "GV",
+    "Andreessen Horowitz"
    ]
   },
   "setpointmedical": {
@@ -99156,11 +99156,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "HR and Recruiting"
+    "Enterprise Software",
+    "Logistics and Supply Chain",
+    "SaaS"
    ],
    "name": "Terminal",
-   "stage": "Growth",
-   "team_size": 161,
+   "stage": "Series A",
+   "team_size": 57,
    "vcs": [
     "Battery Ventures",
     "Lightspeed"
@@ -99828,11 +99830,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "Entertainment",
-    "Video Games"
+    "Enterprise Software",
+    "Fintech",
+    "Payments",
+    "SaaS"
    ],
    "name": "Toast",
-   "team_size": 18,
+   "team_size": 7864,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -103229,11 +103233,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Developer Tools"
+    "AI"
    ],
    "name": "Warp",
    "stage": "Growth",
-   "team_size": 98,
+   "team_size": 87,
    "vcs": [
     "Battery Ventures",
     "GV",
@@ -109390,6 +109394,9 @@
   "pattersoncompanies.wd501.myworkdayjobs.com|pattersoncompanies|pdco": {
    "name": "Patterson Companies"
   },
+  "paypal.wd1.myworkdayjobs.com|paypal|jobs": {
+   "name": "PayPal"
+  },
   "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan": {
    "name": "PEAK6"
   },
@@ -110509,6 +110516,9 @@
   "travelers.wd5.myworkdayjobs.com|travelers|External": {
    "name": "Travelers"
   },
+  "travelhrportal.wd1.myworkdayjobs.com|travelhrportal|jobs": {
+   "name": "American Express Global Business Travel"
+  },
   "treehouse.wd1.myworkdayjobs.com|treehouse|TreeHouseCareers": {
    "name": "TreeHouse Foods"
   },
@@ -110574,6 +110584,9 @@
   },
   "tti.wd1.myworkdayjobs.com|tti|tti_pe": {
    "name": "Techtronic Industries"
+  },
+  "ttmtech.wd5.myworkdayjobs.com|ttmtech|jobs": {
+   "name": "TTM Technologies"
   },
   "tucsonaz.wd1.myworkdayjobs.com|tucsonaz|Tucson_Talent": {
    "name": "Tucson Talent"
@@ -111552,7 +111565,7 @@
    "hit": null
   },
   "agi-deployment-company": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:32Z",
    "hit": null
   },
   "agilemd": {
@@ -113116,7 +113129,7 @@
    "hit": null
   },
   "biomes": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "biorender": {
@@ -114520,7 +114533,7 @@
    "hit": null
   },
   "colony": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "coloop": {
@@ -114772,7 +114785,7 @@
    "hit": null
   },
   "corgi": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "corgi-insurance": {
@@ -116056,7 +116069,7 @@
    "hit": null
   },
   "enhanced-radar": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "enjamb-labs": {
@@ -125592,7 +125605,7 @@
    "hit": null
   },
   "standard-gaussian": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "standard-machines": {
@@ -126156,7 +126169,7 @@
    "hit": null
   },
   "taanai": {
-   "at": "2026-11-15T16:19:47Z",
+   "at": "2026-11-29T17:46:26Z",
    "hit": null
   },
   "tab": {
