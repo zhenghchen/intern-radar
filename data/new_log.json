@@ -1,5 +1,23 @@
 [
  {
+  "backers": [
+   "GV",
+   "Y Combinator"
+  ],
+  "company": "Blacksmith",
+  "first_seen": "2026-11-30T17:35:26Z",
+  "fit": 2,
+  "id": "ashby:blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
+  "location": "New York City",
+  "posted_at": "2026-11-30T17:30:18Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374"
+ },
+ {
   "backers": [],
   "company": "Cisco",
   "first_seen": "2026-11-30T17:22:43Z",
