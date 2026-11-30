@@ -1,6 +1,25 @@
 [
  {
   "backers": [
+   "Andreessen Horowitz",
+   "Lightspeed",
+   "Contrary"
+  ],
+  "company": "Anduril Industries",
+  "first_seen": "2026-11-30T18:07:35Z",
+  "fit": 1,
+  "id": "gh:5275848007",
+  "location": "Costa Mesa, California, United States",
+  "posted_at": "2026-11-30T17:54:57Z",
+  "score": 5,
+  "signal": 4,
+  "term": "2027",
+  "title": "2027 Business Systems Engineer Intern - AES",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007"
+ },
+ {
+  "backers": [
    "GV",
    "Y Combinator"
   ],
