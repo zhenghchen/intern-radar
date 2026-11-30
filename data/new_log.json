@@ -1,5 +1,35 @@
 [
  {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-11-30T23:36:23Z",
+  "fit": 2,
+  "id": "amazon:10617199",
+  "location": "San Jose, CA; San José Province, San José, Costa Rica",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Developer Engineer Intern",
+  "type": "bigtech",
+  "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern"
+ },
+ {
+  "backers": [],
+  "company": "Garmin",
+  "first_seen": "2026-11-30T23:36:23Z",
+  "fit": 3,
+  "id": "url:careers.garmin.com/jobs/19887",
+  "location": "Portland, OR",
+  "posted_at": null,
+  "score": 5,
+  "signal": 2,
+  "term": "",
+  "title": "Embedded Software Engineer Intern - Audio Products",
+  "type": "bigtech",
+  "url": "https://careers.garmin.com/jobs/19887?icims=1&lang=en-us"
+ },
+ {
   "backers": [
    "Thrive Capital",
    "General Catalyst",
