@@ -1,5 +1,45 @@
 [
  {
+  "backers": [
+   "Thrive Capital",
+   "General Catalyst",
+   "Andreessen Horowitz",
+   "Lux Capital"
+  ],
+  "company": "Anduril",
+  "first_seen": "2026-11-30T18:45:59Z",
+  "fit": 1,
+  "id": "url:go.vansh.nyc/1Mt",
+  "location": "Costa Mesa, CA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Business Systems Engineer Intern, AES",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Mt"
+ },
+ {
+  "backers": [
+   "General Catalyst",
+   "Felicis",
+   "GV",
+   "8VC"
+  ],
+  "company": "Gusto",
+  "first_seen": "2026-11-30T18:45:59Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Ms",
+  "location": "New York, NY; San Francisco, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "other",
+  "url": "https://go.vansh.nyc/1Ms"
+ },
+ {
   "backers": [],
   "company": "Garmin",
   "first_seen": "2026-11-30T18:20:13Z",
