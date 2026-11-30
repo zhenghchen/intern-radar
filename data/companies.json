@@ -10343,7 +10343,7 @@
   "perceptuallabs": {
    "hq": "San Francisco, CA, USA",
    "name": "Perceptual Labs",
-   "one_liner": "Building intelligence that can understand and rewrite itself",
+   "one_liner": "Weight-space programming neolab",
    "team_size": 2,
    "yc": "Fall 2026"
   },
@@ -12329,7 +12329,7 @@
   "theo": {
    "hq": "New York City, NY, USA",
    "name": "Theo",
-   "one_liner": "The site-builder and engine that gets your business found. ",
+   "one_liner": "AI agent that gets small businesses found on Google and ChatGPT",
    "team_size": null,
    "yc": "Fall 2026"
   },
@@ -39475,6 +39475,9 @@
   "dvtrading": {
    "name": "DV Trading"
   },
+  "dymonasiacapitalsingaporepteltd": {
+   "name": "Dymon Asia Capital"
+  },
   "dynetherapeutics": {
    "name": "Dynetherapeutics",
    "src": "common crawl"
@@ -40246,7 +40249,7 @@
   "forward": {
    "hq": "San Francisco, CA, USA",
    "name": "Forward",
-   "one_liner": "AI-native brokerage for private credit.",
+   "one_liner": "AI-native lender for private credit. ",
    "team_size": 4,
    "yc": "Fall 2026"
   },
@@ -44040,7 +44043,7 @@
   "praxis": {
    "hq": "San Francisco, CA, USA",
    "name": "Praxis",
-   "one_liner": "AI agents that run law firm operations.",
+   "one_liner": "Praxis agents run law firm operations, from first inquiry to billing.",
    "team_size": 2,
    "yc": "Fall 2026"
   },
@@ -44070,7 +44073,7 @@
   "preload": {
    "hq": "San Francisco, CA, USA",
    "name": "Preload",
-   "one_liner": "Multisensory systems (EMG+tactile+video) for training physical AI",
+   "one_liner": "The physical intelligence layer for surgery",
    "team_size": 3,
    "yc": "Fall 2026"
   },
@@ -44215,7 +44218,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Proto",
    "one_liner": "The coding agent for product design",
-   "team_size": 3,
+   "team_size": 2,
    "yc": "Fall 2026"
   },
   "proton": {
@@ -44404,7 +44407,7 @@
   "raven": {
    "hq": "BY, Germany",
    "name": "Raven",
-   "one_liner": "AI phone rebuilt around agents",
+   "one_liner": "AI phone built around agents",
    "team_size": 1,
    "yc": "Fall 2026"
   },
@@ -44615,7 +44618,7 @@
    "src": "common crawl"
   },
   "retrofit": {
-   "hq": "New York City, NY, USA",
+   "hq": "Los Angeles, CA, USA",
    "name": "Retrofit",
    "one_liner": "A vintage marketplace curated by AI",
    "team_size": 2,
@@ -45767,7 +45770,7 @@
   "superserve": {
    "hq": "San Francisco, CA, USA",
    "name": "Superserve",
-   "one_liner": "Virtual machines for long-running agents",
+   "one_liner": "Virtual machines for long-horizon agents",
    "team_size": 3,
    "yc": "Fall 2026"
   },
@@ -46150,6 +46153,9 @@
    "name": "Thinkofus",
    "src": "common crawl"
   },
+  "thirdbridge": {
+   "name": "Third Bridge Group"
+  },
   "thirdwaveautomation": {
    "name": "Thirdwaveautomation",
    "src": "common crawl"
@@ -46434,7 +46440,7 @@
    "src": "common crawl"
   },
   "understoodcare": {
-   "hq": "New York City, NY, USA",
+   "hq": "Irvine, CA, USA",
    "name": "Understood Care",
    "one_liner": "Healthcare personal assistants for Medicare patients.",
    "team_size": 7,
@@ -47938,6 +47944,9 @@
    "one_liner": "Protecting the grid today, preparing the grid for tomorrow",
    "team_size": 125,
    "yc": "Winter 2021"
+  },
+  "gushwork": {
+   "name": "Gushwork"
   },
   "gynger": {
    "name": "Gynger"
@@ -50081,7 +50090,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-11-29T17:48:39Z",
+ "updated": "2026-11-30T22:36:42Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -55404,17 +55413,18 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Boating",
-    "Electric Vehicles",
-    "Industrial",
-    "Manufacturing",
-    "Manufacturing & Industrial",
-    "Marine",
-    "Marine Transportation",
-    "Sports",
-    "Transportation",
-    "Transportation, Logistics, Supply Chain and Storage",
-    "Water Transportation"
+    "Application Software",
+    "Financial Management",
+    "Financial Services",
+    "Financial Software",
+    "Fintech",
+    "Funding Platform",
+    "Lending and Investments",
+    "Other Financial Services",
+    "Platform",
+    "SaaS",
+    "Software",
+    "Specialized Finance"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -62491,7 +62501,7 @@
    ],
    "name": "Cherry",
    "stage": "Growth",
-   "team_size": 921,
+   "team_size": 970,
    "vcs": [
     "Kleiner Perkins"
    ]
@@ -64626,12 +64636,11 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI",
-    "Insurance"
+    "AI"
    ],
    "name": "Corridor",
-   "stage": "Seed funded",
-   "team_size": 13,
+   "stage": "Series A",
+   "team_size": 35,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -64645,13 +64654,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -64751,7 +64758,7 @@
     "Hospital & Health Care"
    ],
    "name": "Counsel Health",
-   "stage": "Growth",
+   "stage": "Series A",
    "team_size": 74,
    "vcs": [
     "GV",
@@ -69448,7 +69455,8 @@
   },
   "evoxtherapeutics": {
    "investors": [
-    "GV"
+    "GV",
+    "Oxford Science Enterprises"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -71389,7 +71397,7 @@
    ],
    "name": "Forter",
    "stage": "Growth",
-   "team_size": 715,
+   "team_size": 712,
    "vcs": [
     "Bessemer Venture Partners",
     "Sequoia Capital"
@@ -71553,7 +71561,8 @@
     "Gigascale",
     "Felicis",
     "Balderton Capital",
-    "Lightspeed"
+    "Lightspeed",
+    "Oxford Science Enterprises"
    ],
    "markets": [
     "AI"
@@ -78950,12 +78959,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -81712,12 +81720,11 @@
     "Kleiner Perkins"
    ],
    "markets": [
-    "Computer & Network Security",
-    "Developer Tools"
+    "Fintech"
    ],
    "name": "Mine",
-   "stage": "Growth",
-   "team_size": 111,
+   "stage": "Seed funded",
+   "team_size": 69,
    "vcs": [
     "Battery Ventures",
     "Kleiner Perkins"
@@ -85273,7 +85280,8 @@
   },
   "omasstherapeutics": {
    "investors": [
-    "GV"
+    "GV",
+    "Oxford Science Enterprises"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -92790,7 +92798,7 @@
    ],
    "name": "Rue Four",
    "stage": "Seed funded",
-   "team_size": 12,
+   "team_size": 14,
    "vcs": [
     "Kleiner Perkins"
    ]
@@ -94087,7 +94095,7 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
-   "stage": "Venture",
+   "stage": "Growth",
    "team_size": 160,
    "vcs": [
     "Sequoia Capital",
@@ -97710,8 +97718,7 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -99156,13 +99163,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Enterprise Software",
-    "Logistics and Supply Chain",
-    "SaaS"
+    "HR and Recruiting"
    ],
    "name": "Terminal",
-   "stage": "Series A",
-   "team_size": 57,
+   "stage": "Growth",
+   "team_size": 161,
    "vcs": [
     "Battery Ventures",
     "Lightspeed"
@@ -103233,11 +103238,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI"
+    "Developer Tools"
    ],
    "name": "Warp",
    "stage": "Growth",
-   "team_size": 87,
+   "team_size": 98,
    "vcs": [
     "Battery Ventures",
     "GV",
@@ -112473,7 +112478,7 @@
    "hit": null
   },
   "asterline": {
-   "at": "2026-11-16T19:34:03Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "asteroid": {
@@ -113653,7 +113658,7 @@
    "hit": null
   },
   "caladh": {
-   "at": "2026-11-16T19:34:03Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "calii": {
@@ -113993,7 +113998,7 @@
    "hit": null
   },
   "central-blue": {
-   "at": "2026-11-16T19:34:03Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "centralcoms": {
@@ -114360,6 +114365,10 @@
    "at": "2026-11-21T16:49:27Z",
    "hit": null
   },
+  "clusy-inc": {
+   "at": "2026-11-30T22:29:44Z",
+   "hit": null
+  },
   "cmux": {
    "at": "2026-11-21T16:49:37Z",
    "hit": null
@@ -114709,7 +114718,7 @@
    "hit": null
   },
   "contourholdings": {
-   "at": "2026-11-16T19:34:03Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "contraforce": {
@@ -118889,7 +118898,7 @@
    "hit": null
   },
   "kanopy": {
-   "at": "2026-11-16T19:34:04Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "kapa-ai": {
@@ -124373,7 +124382,7 @@
    "hit": null
   },
   "ryhla": {
-   "at": "2026-11-16T19:34:03Z",
+   "at": "2026-11-30T22:29:44Z",
    "hit": null
   },
   "ryse": {
