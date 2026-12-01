@@ -1,5 +1,104 @@
 [
  {
+  "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": 3,
+  "id": "ef:apply.careers.microsoft.com:1970393556922929",
+  "location": "United States, Washington, Redmond",
+  "posted_at": "2026-12-01T08:00:00Z",
+  "score": 5,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+  "type": "bigtech",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929"
+ },
+ {
+  "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": -2,
+  "id": "ef:apply.careers.microsoft.com:1970393557078228",
+  "location": "United States, Washington, Redmond",
+  "posted_at": "2026-12-01T08:00:00Z",
+  "score": 0,
+  "signal": 2,
+  "term": "",
+  "title": "UX Engineer: Intern Opportunities for University Students",
+  "type": "bigtech",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228"
+ },
+ {
+  "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": 4,
+  "id": "ef:apply.careers.microsoft.com:1970393556922923",
+  "location": "United States, Washington, Redmond",
+  "posted_at": "2026-12-01T08:00:00Z",
+  "score": 6,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+  "type": "bigtech",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
+   "NEA"
+  ],
+  "company": "Robinhood",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": 2,
+  "id": "gh:8417735",
+  "location": "Menlo Park, CA",
+  "posted_at": "2026-12-01T08:00:34Z",
+  "score": 6,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Software Engineering Intern, iOS (Summer 2027)",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
+   "NEA"
+  ],
+  "company": "Robinhood",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": 1,
+  "id": "gh:8383312",
+  "location": "Menlo Park, CA",
+  "posted_at": "2026-12-01T08:00:35Z",
+  "score": 5,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Enterprise Security Intern (Summer 2027)",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
+   "NEA"
+  ],
+  "company": "Robinhood",
+  "first_seen": "2026-12-01T08:06:30Z",
+  "fit": 1,
+  "id": "gh:8383411",
+  "location": "Menlo Park, CA",
+  "posted_at": "2026-12-01T08:00:34Z",
+  "score": 5,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Corporate Systems Intern (Summer 2027)",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
+ },
+ {
   "backers": [
    "NEA"
   ],
@@ -7954,53 +8053,5 @@
   "title": "Arity - Data Science Intern (Core Telematics)",
   "type": "other",
   "url": "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Arity---Data-Science-Intern--Core-Telematics-_R36285"
- },
- {
-  "company": "InfiniteQuant",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "sr:744000157170821",
-  "location": "New York, NY, US",
-  "posted_at": "2026-10-22T15:26:27Z",
-  "score": 0,
-  "term": "Summer",
-  "title": "Quantitative Researcher - Internship - Summer 2027",
-  "type": "other",
-  "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000157170821"
- },
- {
-  "company": "American Electric Power",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "wd:aep:r20499",
-  "location": "Columbus, OH",
-  "posted_at": "2026-10-23T01:05:48Z",
-  "score": 0,
-  "term": "Summer",
-  "title": "Data Scientist Intern",
-  "type": "other",
-  "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Data-Scientist-Intern---Columbus--OH_R20499"
- },
- {
-  "company": "Man Group",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "gh:5012806101",
-  "location": "Boston; Massachusetts",
-  "posted_at": "2026-10-22T20:27:22Z",
-  "score": 0,
-  "term": "Summer",
-  "title": "Systematic Quant Intern",
-  "type": "other",
-  "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5012806101"
- },
- {
-  "company": "Figure",
-  "first_seen": "2026-10-24T00:01:09Z",
-  "id": "gh:4724521006",
-  "location": "San Jose, CA",
-  "posted_at": "2026-10-24T00:00:18Z",
-  "score": 4,
-  "term": "Winter 2027",
-  "title": "Developer Productivity Intern [Winter 2027]",
-  "type": "startup",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006"
  }
 ]
