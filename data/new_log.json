@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-01T12:17:03Z",
+  "fit": -2,
+  "id": "url:go.vansh.nyc/1Nr",
+  "location": "Redmond, WA",
+  "posted_at": null,
+  "score": 0,
+  "signal": 2,
+  "term": "Summer",
+  "title": "UX Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Nr"
+ },
+ {
   "backers": [
    "Andreessen Horowitz",
    "NEA"
@@ -8050,17 +8065,5 @@
   "title": "Data Science Intern - Summer 2027 Intern",
   "type": "other",
   "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Wellesley-Hills-Massachusetts/Data-Science-Intern---Summer-2027-Intern_JR00127666"
- },
- {
-  "company": "Amazon",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "amazon:10556927",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 3,
-  "term": "",
-  "title": "Data Science Intern",
-  "type": "bigtech",
-  "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student"
  }
 ]
