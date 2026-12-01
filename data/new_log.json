@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "NEA"
+  ],
+  "company": "ByteDance",
+  "first_seen": "2026-12-01T03:18:05Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Nj",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern, CIS",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Nj"
+ },
+ {
   "backers": [],
   "company": "NVIDIA",
   "first_seen": "2026-12-01T03:05:12Z",
