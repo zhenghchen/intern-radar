@@ -4,6 +4,23 @@
    "NEA"
   ],
   "company": "ByteDance",
+  "first_seen": "2026-12-01T07:38:13Z",
+  "fit": 2,
+  "id": "url:jobs.bytedance.com/en/position/7713877957139810613/detail",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Winter 2027",
+  "title": "Software Engineer Intern - CIS",
+  "type": "bigtech",
+  "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail"
+ },
+ {
+  "backers": [
+   "NEA"
+  ],
+  "company": "ByteDance",
   "first_seen": "2026-12-01T03:18:05Z",
   "fit": 2,
   "id": "url:go.vansh.nyc/1Nj",
