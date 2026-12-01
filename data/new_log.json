@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Texas Instruments",
+  "first_seen": "2026-12-01T01:13:20Z",
+  "fit": 4,
+  "id": "url:edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+  "location": "Dallas, TX, United States; 12500 T I Blvd, Dallas, TX, US",
+  "posted_at": null,
+  "score": 7,
+  "signal": 3,
+  "term": "",
+  "title": "Systems Engineering Intern - Edge AI",
+  "type": "other",
+  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332/"
+ },
+ {
   "backers": [],
   "company": "Uber Freight",
   "first_seen": "2026-12-01T00:52:46Z",
