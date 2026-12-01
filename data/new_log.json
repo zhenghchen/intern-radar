@@ -1,5 +1,23 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz",
+   "NEA"
+  ],
+  "company": "Robinhood",
+  "first_seen": "2026-12-01T09:15:47Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Np",
+  "location": "Menlo Park, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Software Engineering Intern, iOS",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Np"
+ },
+ {
   "backers": [],
   "company": "Microsoft",
   "first_seen": "2026-12-01T08:20:06Z",
@@ -8044,17 +8062,5 @@
   "title": "Data Science Intern",
   "type": "bigtech",
   "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student"
- },
- {
-  "company": "JP Morgan Chase",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "url:jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802931",
-  "location": "NYC",
-  "posted_at": null,
-  "score": 0,
-  "term": "Summer 2027",
-  "title": "Asset Management Data Scientist – Summer Associate Intern",
-  "type": "other",
-  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802931"
  }
 ]
