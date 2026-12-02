@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Texas Instruments",
+  "first_seen": "2026-12-02T00:55:14Z",
+  "fit": 2,
+  "id": "url:edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+  "location": "Dallas, TX, United States; 12500 T I Blvd, Dallas, TX, US",
+  "posted_at": null,
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Machine Learning Research Engineering Intern - Kilby Labs",
+  "type": "other",
+  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328/"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-02T00:00:17Z",
@@ -8056,17 +8073,5 @@
   "title": "Data Science Intern",
   "type": "other",
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634"
- },
- {
-  "company": "Citi",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "wd:citi:261003298",
-  "location": "Tampa, FL",
-  "posted_at": null,
-  "score": 0,
-  "term": "Summer 2027",
-  "title": "Technology Summer Analyst Intern - Production Support",
-  "type": "other",
-  "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Technology--Production-Support--Summer-Analyst--Tampa---USA--2027_261003298"
  }
 ]
