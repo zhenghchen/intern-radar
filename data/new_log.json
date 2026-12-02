@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-02T00:00:17Z",
+  "fit": 0,
+  "id": "url:tesla.com/careers/search/job/291706",
+  "location": "Palo Alto, CA; Houston, TX; Fremont, CA; Austin, TX; Reno, NV; Buffalo, NY",
+  "posted_at": null,
+  "score": 2,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/291706"
+ },
+ {
+  "backers": [],
   "company": "Microsoft",
   "first_seen": "2026-12-01T12:17:03Z",
   "fit": -2,
@@ -8053,17 +8068,5 @@
   "title": "Technology Summer Analyst Intern - Production Support",
   "type": "other",
   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Technology--Production-Support--Summer-Analyst--Tampa---USA--2027_261003298"
- },
- {
-  "company": "Sun Life",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "wd:sunlife:jr00127666",
-  "location": "Wellesley Hills, Massachusetts",
-  "posted_at": "2026-10-24T01:05:48Z",
-  "score": 1,
-  "term": "Summer 2027",
-  "title": "Data Science Intern - Summer 2027 Intern",
-  "type": "other",
-  "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Wellesley-Hills-Massachusetts/Data-Science-Intern---Summer-2027-Intern_JR00127666"
  }
 ]
