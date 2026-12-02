@@ -1,5 +1,50 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-02T03:04:18Z",
+  "fit": -2,
+  "id": "url:tesla.com/careers/search/job/291555",
+  "location": "Palo Alto, CA; Fremont, CA; California",
+  "posted_at": null,
+  "score": 0,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Test Engineer Intern - Vehicle Engineering",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/291555"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-02T03:04:18Z",
+  "fit": -2,
+  "id": "url:tesla.com/careers/search/job/291638",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 0,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Hardware Validation Engineer Intern",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/291638"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-02T03:04:18Z",
+  "fit": -2,
+  "id": "url:tesla.com/careers/search/job/291556",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 0,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Hardware Validation Engineer Intern - Optimus",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/291556"
+ },
+ {
   "backers": [
    "Lightspeed"
   ],
@@ -8034,44 +8079,5 @@
   "title": "Software Engineer Data & AI II Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/gO"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-24T08:25:44Z",
-  "fit": 0,
-  "id": "wd:nvidia:jr2027784",
-  "location": "2 Locations",
-  "posted_at": "2026-10-23T08:25:44Z",
-  "score": 2,
-  "signal": 2,
-  "term": "2027",
-  "title": "Deep Learning Model and System Optimization Engineering Intern – 2027",
-  "type": "bigtech",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Model-and-System-Optimization-Engineering-Intern---2027_JR2027784"
- },
- {
-  "company": "Fidelity Investments",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "wd:fmr:2134404",
-  "location": "2 Locations",
-  "posted_at": "2026-10-23T01:05:48Z",
-  "score": 0,
-  "term": "",
-  "title": "Quantitative Development & Data Science Internship",
-  "type": "other",
-  "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/200-Seaport-Blvd-Boston-MA/Quantitative-Development---Data-Science-Internship_2134404"
- },
- {
-  "company": "Bertelsmann",
-  "first_seen": "2026-10-24T01:05:48Z",
-  "id": "sr:744000157546634",
-  "location": "New York, New York (NY), US",
-  "posted_at": "2026-10-23T18:39:46Z",
-  "score": 0,
-  "term": "",
-  "title": "Data Science Intern",
-  "type": "other",
-  "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634"
  }
 ]
