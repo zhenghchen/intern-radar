@@ -1,5 +1,35 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-02T23:32:17Z",
+  "fit": 3,
+  "id": "url:tesla.com/careers/search/job/291767",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "CAE Engineer Intern - Drive Systems",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/291767"
+ },
+ {
+  "backers": [],
+  "company": "Garmin",
+  "first_seen": "2026-12-02T23:32:17Z",
+  "fit": 2,
+  "id": "url:careers.garmin.com/jobs/23236",
+  "location": "Olathe, KS",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://careers.garmin.com/jobs/23236?icims=1&lang=en-us"
+ },
+ {
   "backers": [
    "Accel"
   ],
@@ -8047,41 +8077,5 @@
   "title": "Software Engineer Intern, Security & Identity",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/hN"
- },
- {
-  "backers": [
-   "Lightspeed",
-   "Accel"
-  ],
-  "company": "1Password",
-  "first_seen": "2026-10-25T08:27:41Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/gT",
-  "location": "Remote; United States; Canada",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Winter",
-  "title": "Developer Intern, Credential Brokering",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/gT"
- },
- {
-  "backers": [
-   "Lightspeed",
-   "Accel"
-  ],
-  "company": "1Password",
-  "first_seen": "2026-10-25T08:27:41Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/gS",
-  "location": "Remote; United States; Canada",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Winter",
-  "title": "Developer Intern, Developer Interfaces",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/gS"
  }
 ]
