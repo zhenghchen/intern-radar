@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Garmin International",
+  "first_seen": "2026-12-02T22:45:45Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Pt",
+  "location": "Olathe, KS",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Pt"
+ },
+ {
   "backers": [
    "Lightspeed"
   ],
@@ -8066,20 +8081,5 @@
   "title": "Software Engineer Embedded Systems I Co-op",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/gQ"
- },
- {
-  "backers": [],
-  "company": "Cisco",
-  "first_seen": "2026-10-25T08:27:41Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/gP",
-  "location": "San Jose, CA; Carlsbad, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Winter",
-  "title": "Software Engineer Full Stack / Backend I Co-op",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/gP"
  }
 ]
