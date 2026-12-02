@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Intel",
+  "first_seen": "2026-12-02T08:14:10Z",
+  "fit": -2,
+  "id": "wd:intel:jr0286938",
+  "location": "2 Locations",
+  "posted_at": "2026-12-02T08:14:10Z",
+  "score": 1,
+  "signal": 3,
+  "term": "",
+  "title": "Automation and ServiceNow - Intern",
+  "type": "bigtech",
+  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-02T03:04:18Z",
@@ -8064,20 +8081,5 @@
   "title": "Software Engineer Full Stack / Backend I Co-op",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/gP"
- },
- {
-  "backers": [],
-  "company": "Cisco",
-  "first_seen": "2026-10-25T08:27:41Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/gO",
-  "location": "San Jose, CA; Milpitas, CA; Research Triangle Park, NC; San Francisco, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Data & AI II Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/gO"
  }
 ]
