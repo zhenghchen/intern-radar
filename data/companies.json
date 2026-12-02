@@ -243,6 +243,9 @@
    "name": "Bioscope Ai",
    "src": "common crawl"
   },
+  "Blacksmith": {
+   "name": "Blacksmith"
+  },
   "Blockworks": {
    "name": "Blockworks",
    "src": "common crawl"
@@ -1406,6 +1409,9 @@
   },
   "agzen": {
    "name": "AgZen"
+  },
+  "ai-bio": {
+   "name": "Substrate Bio"
   },
   "aibidia": {
    "name": "Aibidia",
@@ -12379,6 +12385,9 @@
    "one_liner": "The GPU sandbox company",
    "team_size": 10,
    "yc": "Summer 2024"
+  },
+  "thyme-care": {
+   "name": "Thyme Care"
   },
   "tilderesearch": {
    "name": "Tilde Research"
@@ -36081,6 +36090,9 @@
    "name": "Appdirect",
    "src": "common crawl"
   },
+  "appen": {
+   "name": "Appen"
+  },
   "apperturesolutions": {
    "name": "Apperturesolutions",
    "src": "common crawl"
@@ -39500,6 +39512,9 @@
   "earli": {
    "name": "Earli"
   },
+  "earlycareers-px": {
+   "name": "PhysicsX"
+  },
   "earnest": {
    "name": "Earnest",
    "src": "common crawl"
@@ -39651,6 +39666,9 @@
   },
   "energysolutionsinternships": {
    "name": "Energy Solutions"
+  },
+  "engelhart": {
+   "name": "Engelhart"
   },
   "engine": {
    "name": "Engine",
@@ -42697,6 +42715,9 @@
    "name": "Modulrfinance",
    "src": "common crawl"
   },
+  "moloco": {
+   "name": "Moloco"
+  },
   "momentenergy": {
    "name": "Moment Energy"
   },
@@ -45451,6 +45472,9 @@
    "name": "Sourcegraph91",
    "src": "common crawl"
   },
+  "southernpovertylawcenter": {
+   "name": "SPLC"
+  },
   "sovrn": {
    "name": "Sovrn",
    "src": "common crawl"
@@ -46012,6 +46036,9 @@
   },
   "tenon": {
    "name": "Tenon"
+  },
+  "tensordyne": {
+   "name": "Tensordyne"
   },
   "tenstorrent": {
    "name": "Tenstorrent"
@@ -47038,6 +47065,9 @@
   "zupinnovation": {
    "name": "Zupinnovation",
    "src": "common crawl"
+  },
+  "zyngaearlycareers": {
+   "name": "Zynga"
   }
  },
  "lever": {
@@ -49642,6 +49672,9 @@
   "Kioxia": {
    "name": "Kioxia"
   },
+  "Klick1": {
+   "name": "Klick"
+  },
   "KnobelsdorffEnterprises": {
    "name": "Knobelsdorff Enterprises"
   },
@@ -50090,7 +50123,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-11-30T22:36:42Z",
+ "updated": "2026-12-02T06:56:15Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -52789,7 +52822,8 @@
    "investors": [
     "GV",
     "Mantis",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Agile Workplace"
@@ -53066,7 +53100,18 @@
     "Zelda Ventures"
    ],
    "markets": [
-    "Analytics"
+    "Agentic AI",
+    "Analytics",
+    "Artificial Intelligence (AI)",
+    "Big Data",
+    "Business Intelligence",
+    "Data Governance",
+    "Data Integration",
+    "Data Management",
+    "Enterprise Software",
+    "Information Technology",
+    "Machine Learning",
+    "Software"
    ],
    "name": "Alation",
    "stage": "Growth",
@@ -54386,7 +54431,8 @@
   },
   "andela": {
    "investors": [
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "IT and Services"
@@ -55413,18 +55459,17 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Application Software",
-    "Financial Management",
-    "Financial Services",
-    "Financial Software",
-    "Fintech",
-    "Funding Platform",
-    "Lending and Investments",
-    "Other Financial Services",
-    "Platform",
-    "SaaS",
-    "Software",
-    "Specialized Finance"
+    "Boating",
+    "Electric Vehicles",
+    "Industrial",
+    "Manufacturing",
+    "Manufacturing & Industrial",
+    "Marine",
+    "Marine Transportation",
+    "Sports",
+    "Transportation",
+    "Transportation, Logistics, Supply Chain and Storage",
+    "Water Transportation"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56122,7 +56167,8 @@
    "investors": [
     "Biocom",
     "Hitachi Ventures",
-    "Kleiner Perkins"
+    "Kleiner Perkins",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -56272,11 +56318,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 113,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -56999,7 +57045,8 @@
     "High Alpha",
     "IVP",
     "NextView Ventures",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Marketing and Advertising"
@@ -58309,11 +58356,30 @@
     "Costanoa Ventures"
    ],
    "markets": [
-    "Automation & Robotics",
-    "Climate",
+    "Application Software",
+    "Artificial Intelligence",
+    "Automation Machinery Manufacturing",
+    "Big Data",
+    "Business/Productivity Software",
+    "Cloud Infrastructure",
+    "Cloud platforms(PaaS)",
     "Data & Analytics",
-    "Industrial Automation",
-    "Manufacturing"
+    "Electronic Equipment and Instruments",
+    "Hardware",
+    "Mapping",
+    "Marine",
+    "Marine Technology",
+    "Media and Information Services (B2B)",
+    "Other Hardware",
+    "Robotics",
+    "Science and Engineering",
+    "Service Industry",
+    "Software",
+    "Technology",
+    "Technology And Computing",
+    "User Experience",
+    "Vehicles",
+    "Web Application"
    ],
    "name": "Bedrock Ocean Exploration",
    "stage": "Series A",
@@ -60881,7 +60947,8 @@
   },
   "c2fo": {
    "investors": [
-    "Union Square Ventures"
+    "Union Square Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Fintech",
@@ -61076,14 +61143,15 @@
   "cambridgemobiletelematics": {
    "investors": [
     "Bain Capital",
-    "Bain Ventures"
+    "Bain Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "IoT"
    ],
    "name": "Cambridge Mobile Telematics",
    "stage": "Growth",
-   "team_size": 468,
+   "team_size": 469,
    "vcs": [
     "Bain Capital Ventures"
    ]
@@ -61110,7 +61178,8 @@
     "Kleiner Perkins",
     "Lightspeed",
     "PayPal Ventures",
-    "TCG"
+    "TCG",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Consumer Services"
@@ -61188,7 +61257,7 @@
    ],
    "name": "Candid Health",
    "stage": "Series A",
-   "team_size": 243,
+   "team_size": 254,
    "vcs": [
     "First Round Capital",
     "8VC"
@@ -61662,7 +61731,7 @@
    ],
    "name": "Cartesia",
    "stage": "Series A",
-   "team_size": 142,
+   "team_size": 188,
    "vcs": [
     "Lightspeed",
     "Kleiner Perkins"
@@ -61855,7 +61924,8 @@
   "catonetworks": {
    "investors": [
     "Lightspeed",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Enterprise Software",
@@ -62145,7 +62215,8 @@
     "Fenbushi Capital",
     "Foothill Ventures",
     "Lightspeed",
-    "Tsingyuan Ventures"
+    "Tsingyuan Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Cybersecurity",
@@ -62787,7 +62858,8 @@
     "Bessemer Ventures",
     "ISTARI",
     "Next47",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Security"
@@ -63741,7 +63813,7 @@
    ],
    "name": "Cognition",
    "stage": "Growth",
-   "team_size": 628,
+   "team_size": 746,
    "vcs": [
     "Bain Capital Ventures",
     "Battery Ventures",
@@ -63815,7 +63887,8 @@
     "DFJ Growth",
     "GV",
     "Next47",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Analytics",
@@ -63933,7 +64006,8 @@
     "DFJ Growth",
     "Gaingels",
     "GV",
-    "NEA"
+    "NEA",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Insurance"
@@ -64527,7 +64601,8 @@
   },
   "copilotiq": {
    "investors": [
-    "Bessemer Ventures"
+    "Bessemer Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Digital Health",
@@ -64636,11 +64711,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI"
+    "AI",
+    "Insurance"
    ],
    "name": "Corridor",
-   "stage": "Series A",
-   "team_size": 35,
+   "stage": "Seed funded",
+   "team_size": 13,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -64654,11 +64730,13 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Productivity"
+    "Enterprise Software",
+    "Marketing and Advertising",
+    "SaaS"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 112,
+   "team_size": 17,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -65807,7 +65885,8 @@
     "Gaingels",
     "Lightspeed",
     "Mana Ventures",
-    "NEA"
+    "NEA",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI",
@@ -66691,7 +66770,8 @@
    "investors": [
     "Andreessen Horowitz",
     "GV",
-    "NextView Ventures"
+    "NextView Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Digital Health",
@@ -66889,7 +66969,8 @@
   "digits": {
    "investors": [
     "GV",
-    "Scribble"
+    "Scribble",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Fintech"
@@ -67305,7 +67386,7 @@
    ],
    "name": "Doppel",
    "stage": "Growth",
-   "team_size": 415,
+   "team_size": 446,
    "vcs": [
     "Bessemer Venture Partners"
    ]
@@ -68238,7 +68319,8 @@
    "investors": [
     "IVP",
     "Lightspeed",
-    "South Park Commons"
+    "South Park Commons",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "HR and Recruiting"
@@ -68638,7 +68720,8 @@
   "encodedtherapeutics": {
    "investors": [
     "Biocom",
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -69676,7 +69759,8 @@
   },
   "ezcater": {
    "investors": [
-    "Lightspeed"
+    "Lightspeed",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Delivery Services",
@@ -70121,7 +70205,7 @@
     "SaaS"
    ],
    "name": "Fellow.app",
-   "stage": "series_a",
+   "stage": "Series A",
    "team_size": 72,
    "vcs": [
     "Felicis",
@@ -70773,7 +70857,8 @@
     "Felicis",
     "First Round Capital",
     "GV",
-    "Initialized"
+    "Initialized",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Enterprise Software",
@@ -70875,7 +70960,8 @@
   "flockfreight": {
    "investors": [
     "GV",
-    "TenOneTen Ventures"
+    "TenOneTen Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Transportation"
@@ -72443,7 +72529,8 @@
     "Atlantic Labs",
     "Atlantic Labs and Foodlabs",
     "Battery Ventures",
-    "Highland Europe"
+    "Highland Europe",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Leisure, Travel & Tourism"
@@ -72585,7 +72672,8 @@
     "IVP",
     "Kleiner Perkins",
     "Lightspeed",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Productivity"
@@ -72655,6 +72743,13 @@
    "name": "Glif",
    "vcs": [
     "Union Square Ventures"
+   ]
+  },
+  "glimpse": {
+   "investors": [],
+   "name": "Glimpse",
+   "vcs": [
+    "Andreessen Horowitz"
    ]
   },
   "globalbees": {
@@ -74244,7 +74339,8 @@
   },
   "helion": {
    "investors": [
-    "Lightspeed"
+    "Lightspeed",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Energy",
@@ -75867,6 +75963,14 @@
     "Uncork Capital"
    ]
   },
+  "infinitus": {
+   "investors": [],
+   "name": "Infinitus",
+   "stage": "Growth",
+   "vcs": [
+    "Andreessen Horowitz"
+   ]
+  },
   "infinitussystems": {
    "investors": [
     "Andreessen Horowitz",
@@ -76098,7 +76202,8 @@
     "Foresite Capital",
     "GV",
     "TechAviv",
-    "HOF Capital"
+    "HOF Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -77142,7 +77247,8 @@
     "Biocom",
     "Lightspeed",
     "StartX",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -77665,7 +77771,8 @@
   "klook": {
    "investors": [
     "Bessemer Ventures",
-    "Edbi"
+    "Edbi",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Leisure, Travel & Tourism"
@@ -78046,7 +78153,8 @@
     "Andreessen Horowitz",
     "First Round Capital",
     "Gradient Ventures",
-    "Kleiner Perkins"
+    "Kleiner Perkins",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Developer Tools",
@@ -78777,7 +78885,8 @@
    "investors": [
     "Connecticut Innovations",
     "Dutchtech",
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -78959,11 +79068,12 @@
     "Contrary"
    ],
    "markets": [
-    "Telecommunications"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Lightyear",
-   "stage": "Growth",
-   "team_size": 75,
+   "stage": "Series A",
+   "team_size": 95,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -80963,7 +81073,7 @@
    ],
    "name": "Mecka AI",
    "stage": "Growth",
-   "team_size": 70,
+   "team_size": 102,
    "vcs": [
     "Sequoia Capital"
    ]
@@ -81720,11 +81830,12 @@
     "Kleiner Perkins"
    ],
    "markets": [
-    "Fintech"
+    "Computer & Network Security",
+    "Developer Tools"
    ],
    "name": "Mine",
-   "stage": "Seed funded",
-   "team_size": 69,
+   "stage": "Growth",
+   "team_size": 111,
    "vcs": [
     "Battery Ventures",
     "Kleiner Perkins"
@@ -81990,7 +82101,7 @@
    ],
    "name": "Mistral AI",
    "stage": "series_d",
-   "team_size": 1759,
+   "team_size": 1950,
    "vcs": [
     "Lightspeed",
     "General Catalyst"
@@ -84804,7 +84915,8 @@
     "Bain Capital",
     "Bain Ventures",
     "Greylock Partners",
-    "Woven Capital"
+    "Woven Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI",
@@ -88003,7 +88115,8 @@
     "Bessemer Ventures",
     "DataPower Ventures",
     "IVP",
-    "NEA"
+    "NEA",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI"
@@ -88280,7 +88393,8 @@
   },
   "picsart": {
    "investors": [
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Consumer",
@@ -89114,7 +89228,8 @@
     "Felicis",
     "Fin Capital",
     "Inovia",
-    "Scribble"
+    "Scribble",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI",
@@ -90076,6 +90191,14 @@
     "NEA"
    ]
   },
+  "pure": {
+   "investors": [],
+   "name": "Pure",
+   "stage": "Seed",
+   "vcs": [
+    "Andreessen Horowitz"
+   ]
+  },
   "pushsecurity": {
    "investors": [
     "Decibel Partners",
@@ -90755,7 +90878,8 @@
    "investors": [
     "Andreessen Horowitz",
     "Sequoia Capital",
-    "SoftBank Latin America Fund"
+    "SoftBank Latin America Fund",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Consumer",
@@ -91084,7 +91208,8 @@
    "investors": [
     "Bain Capital",
     "Bain Ventures",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Data & Analytics"
@@ -91213,7 +91338,8 @@
   "reibus": {
    "investors": [
     "Battery Ventures",
-    "Initialized"
+    "Initialized",
+    "SoftBank Vision Fund"
    ],
    "name": "Reibus",
    "stage": "Growth",
@@ -91419,14 +91545,15 @@
    "investors": [
     "Gaingels",
     "Prospect",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "HR and Recruiting"
    ],
    "name": "Remote",
    "stage": "series_c",
-   "team_size": 19885,
+   "team_size": 20853,
    "vcs": [
     "Sequoia Capital",
     "General Catalyst",
@@ -92133,7 +92260,8 @@
   "righthandrobotics": {
    "investors": [
     "GV",
-    "Playground Global"
+    "Playground Global",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Logistics and Supply Chain"
@@ -92622,7 +92750,8 @@
     "Bain Ventures",
     "Lightspeed",
     "QED Investors",
-    "Thomvest"
+    "Thomvest",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Real Estate"
@@ -92873,7 +93002,8 @@
   "runwayml": {
    "investors": [
     "Amplify Partners",
-    "Felicis"
+    "Felicis",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI-Powered Applications"
@@ -93083,7 +93213,8 @@
    "investors": [
     "Battery Ventures",
     "Celesta",
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Computer Hardware",
@@ -93360,7 +93491,7 @@
     "Biotech/Pharma"
    ],
    "name": "Science Corporation",
-   "team_size": 332,
+   "team_size": 339,
    "vcs": [
     "Lightspeed"
    ]
@@ -93807,7 +93938,8 @@
   "sendoso": {
    "investors": [
     "Felicis",
-    "Struck Capital"
+    "Struck Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Marketing and Advertising"
@@ -93860,7 +93992,8 @@
   },
   "sensetalentlabs": {
    "investors": [
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "HR and Recruiting"
@@ -94309,7 +94442,8 @@
   "shipbob": {
    "investors": [
     "Bain Capital",
-    "Bain Ventures"
+    "Bain Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "ECommerce",
@@ -94564,7 +94698,8 @@
    "investors": [
     "GV",
     "Lightspeed",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "AI"
@@ -99665,6 +99800,14 @@
     "Lightspeed"
    ]
   },
+  "thymecare": {
+   "investors": [],
+   "name": "Thyme Care",
+   "stage": "Growth",
+   "vcs": [
+    "Andreessen Horowitz"
+   ]
+  },
   "tidalscale": {
    "investors": [
     "Bain Capital",
@@ -99749,7 +99892,8 @@
   },
   "tines": {
    "investors": [
-    "Felicis"
+    "Felicis",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Developer Tools",
@@ -102181,7 +102325,8 @@
   "ventustherapeutics": {
    "investors": [
     "Andreessen Horowitz",
-    "GV"
+    "GV",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Biotech/Pharma"
@@ -103447,7 +103592,8 @@
   "weee": {
    "investors": [
     "Goodwater Capital",
-    "Lightspeed"
+    "Lightspeed",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Food & Beverages"
@@ -103968,7 +104114,8 @@
     "Andreessen Horowitz",
     "Lightspeed",
     "Sequoia Capital",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Computer & Network Security",
@@ -104026,12 +104173,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Research"
+    "Delivery Services",
+    "Food & Beverages"
    ],
    "name": "Wonder",
-   "stage": "Series A",
-   "team_size": 236,
+   "stage": "Growth",
+   "team_size": 10266,
    "vcs": [
     "NEA",
     "GV",
@@ -104139,7 +104286,8 @@
   "workboard": {
    "investors": [
     "Andreessen Horowitz",
-    "Lightspeed"
+    "Lightspeed",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "SaaS"
@@ -104931,7 +105079,7 @@
    ],
    "name": "Zanskar",
    "stage": "Growth",
-   "team_size": 78,
+   "team_size": 117,
    "vcs": [
     "Union Square Ventures"
    ]
@@ -105245,7 +105393,8 @@
     "Felicis",
     "GV",
     "Paradigm xyz",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Consumer",
@@ -105406,7 +105555,8 @@
   },
   "zum": {
    "investors": [
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Transportation"
@@ -106444,6 +106594,9 @@
   "brownhealth.wd12.myworkdayjobs.com|brownhealth|External_Careers": {
    "name": "Brown University Health"
   },
+  "brucepower.wd3.myworkdayjobs.com|brucepower|BrucePower": {
+   "name": "Bruce Power"
+  },
   "brunswick.wd1.myworkdayjobs.com|brunswick|search": {
    "name": "Brunswick"
   },
@@ -106981,6 +107134,9 @@
   "cspire-telapex.wd12.myworkdayjobs.com|cspire-telapex|external-careers": {
    "name": "C Spire"
   },
+  "csusystem.wd12.myworkdayjobs.com|csusystem|fortcollins_careers": {
+   "name": "Colorado State University"
+  },
   "cswg.wd1.myworkdayjobs.com|cswg|cs_careers": {
    "name": "C&S Wholesale Grocers"
   },
@@ -107515,6 +107671,9 @@
   "flutterbe.wd3.myworkdayjobs.com|flutterbe|FlutterUKI_External": {
    "name": "Flutter"
   },
+  "flybreeze.wd503.myworkdayjobs.com|flybreeze|breeze_airways": {
+   "name": "Breeze Airways"
+  },
   "fmc.wd12.myworkdayjobs.com|fmc|FMC": {
    "name": "FMC Corporation"
   },
@@ -107581,6 +107740,9 @@
   "freudenberg.wd3.myworkdayjobs.com|freudenberg|freudenberg-group": {
    "name": "Freudenberg Group"
   },
+  "frontiereconomics.wd3.myworkdayjobs.com|frontiereconomics|Frontier_Economics_Careers": {
+   "name": "Frontier Economics"
+  },
   "frostbank.wd5.myworkdayjobs.com|frostbank|External": {
    "name": "Frost"
   },
@@ -107613,6 +107775,9 @@
   },
   "gartner.wd5.myworkdayjobs.com|gartner|EXT": {
    "name": "Gartner"
+  },
+  "gcu.wd1.myworkdayjobs.com|gcu|GCEC": {
+   "name": "Grand Canyon Education"
   },
   "gcu.wd1.myworkdayjobs.com|gcu|GCU": {
    "name": "Grand Canyon University"
@@ -110374,6 +110539,9 @@
   "teladoc.wd503.myworkdayjobs.com|teladoc|teladochealth_is_hiring": {
    "name": "Teladoc Health"
   },
+  "tempurpedic.wd108.myworkdayjobs.com|tempurpedic|Tempur-Sealy-Careers": {
+   "name": "Somnigroup"
+  },
   "tempus.wd5.myworkdayjobs.com|tempus|Tempus_Careers": {
    "name": "Tempus"
   },
@@ -110469,6 +110637,9 @@
   },
   "tjx.wd1.myworkdayjobs.com|tjx|tjx_external": {
    "name": "TJX"
+  },
+  "tmnas.wd5.myworkdayjobs.com|tmnas|externalcareerstmnas": {
+   "name": "Tokio Marine North America Services"
   },
   "tmobile.wd1.myworkdayjobs.com|tmobile|External": {
    "name": "T-Mobile"
@@ -110580,6 +110751,9 @@
   },
   "tsys.wd1.myworkdayjobs.com|tsys|tsys": {
    "name": "Global Payments"
+  },
+  "tt.wd503.myworkdayjobs.com|tt|thorntontomasetti": {
+   "name": "Thornton Tomasetti"
   },
   "ttc.wd1.myworkdayjobs.com|ttc|Toro_External_Careers": {
    "name": "The Toro Company"
@@ -110796,6 +110970,9 @@
   },
   "verabradley.wd5.myworkdayjobs.com|verabradley|vbcareers": {
    "name": "Vera Bradley"
+  },
+  "veradigm.wd12.myworkdayjobs.com|veradigm|VR": {
+   "name": "Veradigm"
   },
   "veralto.wd1.myworkdayjobs.com|veralto|hachjobs": {
    "name": "Veralto"
@@ -111866,7 +112043,7 @@
    "hit": null
   },
   "alrighty": {
-   "at": "2026-11-17T18:32:50Z",
+   "at": "2026-12-02T06:52:19Z",
    "hit": null
   },
   "alt-tex": {
@@ -115874,7 +116051,7 @@
    "hit": "ashby:efference"
   },
   "efficient-computation-inc": {
-   "at": "2026-11-17T18:32:48Z",
+   "at": "2026-12-02T06:52:21Z",
    "hit": null
   },
   "effigov": {
@@ -122802,7 +122979,7 @@
    "hit": null
   },
   "plusidentity": {
-   "at": "2026-11-17T18:32:48Z",
+   "at": "2026-12-02T06:52:19Z",
    "hit": null
   },
   "plutis": {
