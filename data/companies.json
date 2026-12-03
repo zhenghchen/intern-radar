@@ -2631,6 +2631,13 @@
    "name": "Benevity",
    "src": "common crawl"
   },
+  "bento": {
+   "hq": "Toronto, ON, Canada",
+   "name": "Bento",
+   "one_liner": "Where creators go to land brand deals. ",
+   "team_size": 6,
+   "yc": "Summer 2019"
+  },
   "beparallel": {
    "name": "Beparallel",
    "src": "common crawl"
@@ -4514,10 +4521,10 @@
    "yc": "Winter 2019"
   },
   "deepgram": {
-   "hq": "San Francisco, CA, USA; Remote",
+   "hq": "San Francisco, CA, USA",
    "name": "Deepgram",
-   "one_liner": "Building foundational AI for speech transcription and understanding.",
-   "team_size": 115,
+   "one_liner": "Making voice AI conversations actually conversational ",
+   "team_size": 280,
    "yc": "Winter 2016"
   },
   "deepjudge": {
@@ -5012,9 +5019,9 @@
   "eloquentai": {
    "hq": "San Francisco, CA, USA",
    "name": "Eloquentai",
-   "one_liner": "The AI Operator for Financial Services",
+   "one_liner": "AI Operators for financial services, from the front office to the…",
    "src": "common crawl",
-   "team_size": 5,
+   "team_size": 12,
    "yc": "Spring 2025"
   },
   "elorian-ai-inc": {
@@ -7153,9 +7160,9 @@
   "infinite": {
    "hq": "San Francisco, CA, USA",
    "name": "Infinite",
-   "one_liner": "Global B2B Stablecoin Processor",
+   "one_liner": "AI-native payments & compliance for global business",
    "src": "common crawl",
-   "team_size": 4,
+   "team_size": 8,
    "yc": "Winter 2025"
   },
   "infinite-machine": {
@@ -7484,7 +7491,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Juicebox",
    "one_liner": "AI Agents for Recruiting",
-   "team_size": 100,
+   "team_size": 130,
    "yc": "Summer 2022"
   },
   "julius": {
@@ -10799,8 +10806,8 @@
   "pulse": {
    "hq": "San Francisco, CA, USA",
    "name": "Pulse",
-   "one_liner": "Production-grade unstructured document extraction",
-   "team_size": 22,
+   "one_liner": "AI infrastructure for enterprise documents",
+   "team_size": 25,
    "yc": "Summer 2024"
   },
   "pure": {
@@ -11869,7 +11876,7 @@
    "yc": "Winter 2022"
   },
   "spherecast": {
-   "hq": "San Francisco, CA, USA",
+   "hq": "New York City, NY, USA",
    "name": "Spherecast",
    "one_liner": "AI Supply Chain Manager for CPG",
    "team_size": 10,
@@ -11945,6 +11952,9 @@
   "starbridge": {
    "name": "Starbridge"
   },
+  "starfish-space-inc": {
+   "name": "Starfish Space"
+  },
   "statista": {
    "name": "Statista",
    "src": "common crawl"
@@ -12012,8 +12022,8 @@
   "subsets": {
    "hq": "Copenhagen, Denmark",
    "name": "Subsets",
-   "one_liner": "AI-driven Retention Automation for subscription media businesses.",
-   "team_size": 7,
+   "one_liner": "The intelligence layer built for subscription businesses.",
+   "team_size": 18,
    "yc": "Summer 2023"
   },
   "substack": {
@@ -12382,7 +12392,7 @@
   "thundercompute": {
    "hq": "San Francisco, CA, USA",
    "name": "Thunder Compute",
-   "one_liner": "The GPU sandbox company",
+   "one_liner": "The GPU cloud for agents",
    "team_size": 10,
    "yc": "Summer 2024"
   },
@@ -12609,6 +12619,9 @@
    "one_liner": "Open Source CRM",
    "team_size": 11,
    "yc": "Summer 2023"
+  },
+  "twin-so": {
+   "name": "Twin Labs"
   },
   "two-dots": {
    "hq": "San Francisco, CA, USA",
@@ -35993,6 +36006,9 @@
   "antora": {
    "name": "Antora Energy"
   },
+  "anydesk": {
+   "name": "AnyDesk"
+  },
   "aon3d": {
    "hq": "Montreal, QC, Canada",
    "name": "AON3D",
@@ -44426,7 +44442,7 @@
    "src": "common crawl"
   },
   "raven": {
-   "hq": "BY, Germany",
+   "hq": "San Francisco, CA, USA",
    "name": "Raven",
    "one_liner": "AI phone built around agents",
    "team_size": 1,
@@ -45488,6 +45504,9 @@
   "spacex": {
    "name": "SpaceX"
   },
+  "spacexglobal": {
+   "name": "SpaceX"
+  },
   "spade": {
    "hq": "New York City, NY, USA",
    "name": "Spade",
@@ -45747,6 +45766,9 @@
   "subsplash": {
    "name": "Subsplash",
    "src": "common crawl"
+  },
+  "successacademycharterschool": {
+   "name": "Success Academy Charter School"
   },
   "suki": {
    "name": "Suki",
@@ -46019,8 +46041,8 @@
   "tempo": {
    "hq": "Toronto, ON, Canada",
    "name": "Tempo",
-   "one_liner": "Visual Editor for React, powered by AI",
-   "team_size": 8,
+   "one_liner": "The only canvas that works directly with production code",
+   "team_size": 6,
    "yc": "Summer 2023"
   },
   "tenableinc": {
@@ -47691,6 +47713,9 @@
   },
   "dga": {
    "name": "Democratic Governors Association"
+  },
+  "diamondfoundry": {
+   "name": "Diamond Foundry"
   },
   "dijital-team-pty-ltd": {
    "name": "Dijital Team Pty Ltd",
@@ -50123,7 +50148,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-02T06:56:15Z",
+ "updated": "2026-12-03T11:38:01Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -50201,6 +50226,14 @@
     "Lightspeed"
    ],
    "markets": [
+    "Communities",
+    "Community and Lifestyle",
+    "Computer",
+    "Consumer Electronics",
+    "Gaming",
+    "Hardware",
+    "Media & Entertainment",
+    "Software",
     "Video Games"
    ],
    "name": "1047 Games",
@@ -50332,10 +50365,19 @@
     "Lightspeed"
    ],
    "markets": [
-    "Computer & Network Security"
+    "Cyber Security",
+    "Identity Management",
+    "Information Technology",
+    "Mobile",
+    "Mobile Devices",
+    "Network Security",
+    "Privacy",
+    "Security",
+    "Software",
+    "Web Apps"
    ],
    "name": "1Password",
-   "stage": "Growth",
+   "stage": "Other",
    "team_size": 3150,
    "vcs": [
     "Accel",
@@ -51290,8 +51332,35 @@
     "Sorenson Capital"
    ],
    "markets": [
+    "Agentic AI",
+    "Application Performance Management",
+    "Artificial Intelligence (AI)",
+    "AWS",
+    "Azure",
+    "Big Data",
+    "Business And Industrial",
+    "Business/Productivity Software",
+    "Cloud Data Services",
+    "Data & Analytics",
+    "Data Discovery",
+    "Data Management",
+    "Data Processing Optimization",
+    "Data Quality",
+    "Database Software",
+    "Databricks",
     "Enterprise Software",
-    "SaaS"
+    "Google Cloud",
+    "Hybrid Cloud",
+    "Information Technology",
+    "Infrastructure",
+    "Internet Services",
+    "Machine Learning",
+    "Platform",
+    "Science and Engineering",
+    "Snowflake",
+    "Software",
+    "Software Development",
+    "Technology"
    ],
    "name": "acceldata",
    "stage": "series_c",
@@ -51423,7 +51492,12 @@
     "Lightspeed"
    ],
    "markets": [
-    "Insurance"
+    "Auto Insurance",
+    "Financial Services",
+    "Fintech",
+    "Health Insurance",
+    "Insurance",
+    "Insurtech"
    ],
    "name": "ACKO",
    "stage": "Undisclosed",
@@ -52367,21 +52441,18 @@
   "agora": {
    "investors": [],
    "markets": [
-    "B2B",
-    "Business Intelligence",
-    "Data Management",
-    "Enterprise Software",
+    "Financial Exchanges",
     "Financial Services",
+    "Financial Software",
     "Fintech",
     "Information Technology",
-    "PropTech",
-    "Real Estate",
-    "Real Estate Investment",
+    "Lending and Investments",
+    "Other Financial Services",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series B",
+   "stage": "Series A",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -53091,6 +53162,14 @@
     "SV Angel"
    ]
   },
+  "alasco": {
+   "investors": [],
+   "name": "Alasco",
+   "stage": "series_b",
+   "vcs": [
+    "Insight Partners"
+   ]
+  },
   "alation": {
    "investors": [
     "Costanoa Ventures",
@@ -53100,18 +53179,7 @@
     "Zelda Ventures"
    ],
    "markets": [
-    "Agentic AI",
-    "Analytics",
-    "Artificial Intelligence (AI)",
-    "Big Data",
-    "Business Intelligence",
-    "Data Governance",
-    "Data Integration",
-    "Data Management",
-    "Enterprise Software",
-    "Information Technology",
-    "Machine Learning",
-    "Software"
+    "Analytics"
    ],
    "name": "Alation",
    "stage": "Growth",
@@ -53174,7 +53242,20 @@
     "South Park Commons"
    ],
    "markets": [
-    "NFT"
+    "AI",
+    "Automation/Workflow Software",
+    "Business And Industrial",
+    "Business/Productivity Software",
+    "Chemicals",
+    "Information Technology",
+    "LIMS",
+    "Materials Science",
+    "Media and Information Services (B2B)",
+    "New Product Development",
+    "Project Management",
+    "SaaS",
+    "Software",
+    "Software Development"
    ],
    "name": "Alchemy",
    "team_size": 374,
@@ -53597,11 +53678,22 @@
     "Lightspeed"
    ],
    "markets": [
-    "Consumer",
-    "Food & Beverages"
+    "Advertising",
+    "Advertising Services",
+    "Digital Media",
+    "Internet Services",
+    "Marketing",
+    "Media",
+    "Media & Entertainment",
+    "Publishing",
+    "Sales & Marketing",
+    "Social Content",
+    "Social Media",
+    "Social/Platform Software",
+    "Technology"
    ],
    "name": "All Day Kitchens",
-   "stage": "Growth",
+   "stage": "Seed",
    "team_size": 61,
    "vcs": [
     "SV Angel",
@@ -53691,13 +53783,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Productivity",
-    "SaaS"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 425,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -54174,7 +54265,7 @@
    ],
    "name": "Amca",
    "stage": "series_b",
-   "team_size": 46,
+   "team_size": 110,
    "vcs": [
     "Lux Capital",
     "Lightspeed"
@@ -54723,7 +54814,7 @@
    ],
    "name": "Anthropic",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 6584,
    "vcs": [
     "Menlo Ventures",
     "Bessemer Venture Partners"
@@ -54800,6 +54891,14 @@
    "team_size": 250,
    "vcs": [
     "Bessemer Venture Partners"
+   ]
+  },
+  "anydesk": {
+   "investors": [],
+   "name": "AnyDesk",
+   "stage": "series_c",
+   "vcs": [
+    "Insight Partners"
    ]
   },
   "anygoal": {
@@ -55459,17 +55558,18 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Boating",
-    "Electric Vehicles",
-    "Industrial",
-    "Manufacturing",
-    "Manufacturing & Industrial",
-    "Marine",
-    "Marine Transportation",
-    "Sports",
-    "Transportation",
-    "Transportation, Logistics, Supply Chain and Storage",
-    "Water Transportation"
+    "Application Software",
+    "Financial Management",
+    "Financial Services",
+    "Financial Software",
+    "Fintech",
+    "Funding Platform",
+    "Lending and Investments",
+    "Other Financial Services",
+    "Platform",
+    "SaaS",
+    "Software",
+    "Specialized Finance"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56318,11 +56418,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 25,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -56933,7 +57033,7 @@
     "Technology"
    ],
    "name": "Atom Computing",
-   "stage": "Series C",
+   "stage": "series_c",
    "vcs": [
     "DCVC"
    ]
@@ -58356,30 +58456,11 @@
     "Costanoa Ventures"
    ],
    "markets": [
-    "Application Software",
-    "Artificial Intelligence",
-    "Automation Machinery Manufacturing",
-    "Big Data",
-    "Business/Productivity Software",
-    "Cloud Infrastructure",
-    "Cloud platforms(PaaS)",
+    "Automation & Robotics",
+    "Climate",
     "Data & Analytics",
-    "Electronic Equipment and Instruments",
-    "Hardware",
-    "Mapping",
-    "Marine",
-    "Marine Technology",
-    "Media and Information Services (B2B)",
-    "Other Hardware",
-    "Robotics",
-    "Science and Engineering",
-    "Service Industry",
-    "Software",
-    "Technology",
-    "Technology And Computing",
-    "User Experience",
-    "Vehicles",
-    "Web Application"
+    "Industrial Automation",
+    "Manufacturing"
    ],
    "name": "Bedrock Ocean Exploration",
    "stage": "Series A",
@@ -58814,7 +58895,8 @@
    "stage": "Seed funded",
    "team_size": 32,
    "vcs": [
-    "Bessemer Venture Partners"
+    "Bessemer Venture Partners",
+    "Uncork Capital"
    ]
   },
   "biconomy": {
@@ -64711,12 +64793,11 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI",
-    "Insurance"
+    "AI"
    ],
    "name": "Corridor",
-   "stage": "Seed funded",
-   "team_size": 13,
+   "stage": "Series A",
+   "team_size": 35,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -64730,13 +64811,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -67019,7 +67098,8 @@
     "Bessemer Ventures",
     "Greylock Partners",
     "Griffin Gaming",
-    "IVP"
+    "IVP",
+    "Gumi"
    ],
    "markets": [
     "Consumer",
@@ -71451,7 +71531,8 @@
    "investors": [
     "Andreessen Horowitz",
     "Battery Ventures",
-    "Griffin Gaming"
+    "Griffin Gaming",
+    "Gumi"
    ],
    "markets": [
     "Computer Games"
@@ -71551,11 +71632,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Health, Wellness and Fitness"
+    "Fintech"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 148,
+   "team_size": 119,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -76634,9 +76715,17 @@
    ],
    "name": "Iterative Health",
    "stage": "Growth",
-   "team_size": 152,
+   "team_size": 247,
    "vcs": [
     "GV"
+   ]
+  },
+  "iterativescopes": {
+   "investors": [],
+   "name": "Iterative Scopes",
+   "stage": "series_c",
+   "vcs": [
+    "Insight Partners"
    ]
   },
   "itsgood": {
@@ -78519,13 +78608,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Climate",
-    "Energy Transition",
-    "Renewables & Environment"
+    "Enterprise Software",
+    "Retail",
+    "SaaS"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 111,
+   "team_size": 408,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -79068,12 +79157,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -83171,7 +83259,8 @@
   "n3tworkstudios": {
    "investors": [
     "Griffin Gaming",
-    "GV"
+    "GV",
+    "Gumi"
    ],
    "markets": [
     "Video Games"
@@ -84412,7 +84501,7 @@
    ],
    "name": "Nooks",
    "stage": "Growth",
-   "team_size": 455,
+   "team_size": 486,
    "vcs": [
     "Kleiner Perkins"
    ]
@@ -86186,7 +86275,7 @@
    ],
    "name": "Orchard Robotics",
    "stage": "Series A",
-   "team_size": 35,
+   "team_size": 46,
    "vcs": [
     "Contrary"
    ]
@@ -89046,10 +89135,11 @@
     "SaaS"
    ],
    "name": "Podium",
-   "stage": "Growth",
+   "stage": "series_unknown",
    "team_size": 1661,
    "vcs": [
-    "GV"
+    "GV",
+    "Accel"
    ]
   },
   "pokerskill": {
@@ -89155,7 +89245,8 @@
     "Jump Crypto",
     "Lightspeed",
     "Makers Fund",
-    "Union Square Ventures"
+    "Union Square Ventures",
+    "Gumi"
    ],
    "markets": [
     "Blockchain"
@@ -91118,7 +91209,8 @@
    "investors": [
     "First Round Capital",
     "Griffin Gaming",
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "Gumi"
    ],
    "markets": [
     "Consumer",
@@ -95225,7 +95317,8 @@
   },
   "skedulo": {
    "investors": [
-    "Costanoa Ventures"
+    "Costanoa Ventures",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Enterprise Software",
@@ -99298,11 +99391,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "HR and Recruiting"
+    "Enterprise Software",
+    "Logistics and Supply Chain",
+    "SaaS"
    ],
    "name": "Terminal",
-   "stage": "Growth",
-   "team_size": 161,
+   "stage": "Series A",
+   "team_size": 57,
    "vcs": [
     "Battery Ventures",
     "Lightspeed"
@@ -102174,7 +102269,7 @@
     "Semiconductors"
    ],
    "name": "Vayyar Imaging",
-   "team_size": 121,
+   "team_size": 95,
    "vcs": [
     "Battery Ventures",
     "Bessemer Venture Partners"
@@ -103383,11 +103478,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Developer Tools"
+    "AI"
    ],
    "name": "Warp",
    "stage": "Growth",
-   "team_size": 98,
+   "team_size": 87,
    "vcs": [
     "Battery Ventures",
     "GV",
@@ -104173,12 +104268,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Delivery Services",
-    "Food & Beverages"
+    "Enterprise Software",
+    "Research"
    ],
    "name": "Wonder",
-   "stage": "Growth",
-   "team_size": 10266,
+   "stage": "Series A",
+   "team_size": 236,
    "vcs": [
     "NEA",
     "GV",
@@ -107950,6 +108045,9 @@
   "greystar.wd1.myworkdayjobs.com|greystar|International_Career_Site": {
    "name": "Greystar Worldwide"
   },
+  "groundswell.wd12.myworkdayjobs.com|groundswell|groundswell": {
+   "name": "Groundswell"
+  },
   "group1001wd.wd5.myworkdayjobs.com|group1001wd|careers": {
    "name": "Group 1001"
   },
@@ -109516,6 +109614,9 @@
   "ouryahoo.wd5.myworkdayjobs.com|ouryahoo|careers": {
    "name": "Yahoo"
   },
+  "outfrontmedia.wd1.myworkdayjobs.com|outfrontmedia|outfrontmedia": {
+   "name": "OUTFRONT Media"
+  },
   "ovative.wd12.myworkdayjobs.com|ovative|ovative": {
    "name": "Ovative"
   },
@@ -109548,6 +109649,9 @@
   },
   "paloaltonetworks.wd5.myworkdayjobs.com|paloaltonetworks|panwexternalcareers": {
    "name": "Palo Alto Networks"
+  },
+  "panduit.wd1.myworkdayjobs.com|panduit|international": {
+   "name": "Panduit"
   },
   "panerabread.wd5.myworkdayjobs.com|panerabread|panera_careers": {
    "name": "Panera Bread"
@@ -109723,6 +109827,9 @@
   "prologis.wd5.myworkdayjobs.com|prologis|Prologis_External_Careers": {
    "name": "Prologis"
   },
+  "proofpoint.wd5.myworkdayjobs.com|proofpoint|ProofpointCareers": {
+   "name": "Normalyze"
+  },
   "proofpoint.wd5.myworkdayjobs.com|proofpoint|proofpointcareers": {
    "name": "Proofpoint"
   },
@@ -109848,6 +109955,9 @@
   },
   "rbs.wd3.myworkdayjobs.com|rbs|rbs": {
    "name": "NatWest Group"
+  },
+  "rch.wd108.myworkdayjobs.com|rch|Careers": {
+   "name": "Rady Children's Health"
   },
   "realtyincome.wd108.myworkdayjobs.com|realtyincome|realty_income_careers": {
    "name": "Realty Income"
@@ -111277,6 +111387,9 @@
   "wisk.wd108.myworkdayjobs.com|wisk|Wisk_Careers": {
    "name": "Wisk"
   },
+  "withum.wd108.myworkdayjobs.com|withum|CR_Career_Site": {
+   "name": "Withum"
+  },
   "wk.wd3.myworkdayjobs.com|wk|External": {
    "name": "Wolters Kluwer"
   },
@@ -111730,12 +111843,20 @@
    "at": "2026-11-24T20:08:54Z",
    "hit": null
   },
+  "agentmart": {
+   "at": "2026-12-03T11:29:19Z",
+   "hit": null
+  },
   "agentnoon": {
    "at": "2026-11-21T16:49:26Z",
    "hit": null
   },
   "agentphone": {
    "at": "2026-11-22T17:08:01Z",
+   "hit": null
+  },
+  "agentweb": {
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "ageospatial": {
@@ -111795,7 +111916,7 @@
    "hit": null
   },
   "ailit": {
-   "at": "2026-11-18T18:01:27Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "aios": {
@@ -115955,7 +116076,7 @@
    "hit": null
   },
   "e2e": {
-   "at": "2026-11-18T18:01:47Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "earendil-robotics": {
@@ -116075,7 +116196,7 @@
    "hit": null
   },
   "eightsend": {
-   "at": "2026-11-18T18:01:33Z",
+   "at": "2026-12-03T11:29:20Z",
    "hit": null
   },
   "ekho-labs": {
@@ -116403,7 +116524,7 @@
    "hit": null
   },
   "evardi": {
-   "at": "2026-11-18T18:01:16Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "event-horizon-labs": {
@@ -116419,7 +116540,7 @@
    "hit": null
   },
   "everest": {
-   "at": "2026-11-18T18:01:16Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "evergrove": {
@@ -116843,7 +116964,7 @@
    "hit": null
   },
   "flashdrive": {
-   "at": "2026-11-18T18:01:29Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "flatx": {
@@ -117052,6 +117173,10 @@
   },
   "followupthen": {
    "at": "2026-11-21T16:49:15Z",
+   "hit": null
+  },
+  "folsom-ai": {
+   "at": "2026-12-03T11:29:22Z",
    "hit": null
   },
   "fondeadora": {
@@ -118578,6 +118703,10 @@
    "at": "2026-11-21T16:49:32Z",
    "hit": null
   },
+  "infinilearn": {
+   "at": "2026-12-03T11:29:19Z",
+   "hit": null
+  },
   "infinity": {
    "at": "2026-11-21T16:49:35Z",
    "hit": null
@@ -119151,7 +119280,7 @@
    "hit": null
   },
   "keiki": {
-   "at": "2026-11-18T18:01:17Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "kelai": {
@@ -120522,6 +120651,10 @@
    "at": "2026-11-21T16:49:39Z",
    "hit": null
   },
+  "melso": {
+   "at": "2026-12-03T11:29:20Z",
+   "hit": null
+  },
   "melty-gg": {
    "at": "2026-11-22T17:08:22Z",
    "hit": null
@@ -121578,6 +121711,10 @@
    "at": "2026-11-21T16:50:44Z",
    "hit": null
   },
+  "nutation-research": {
+   "at": "2026-12-03T11:29:20Z",
+   "hit": null
+  },
   "nuum-robotics": {
    "at": "2026-11-27T18:56:02Z",
    "hit": null
@@ -121769,6 +121906,10 @@
   "omnistrate": {
    "at": "2026-11-21T16:49:31Z",
    "hit": null
+  },
+  "onbento": {
+   "at": "2026-12-03T11:29:19Z",
+   "hit": "ashby:bento"
   },
   "onboard-io": {
    "at": "2026-11-21T16:50:44Z",
@@ -123147,7 +123288,7 @@
    "hit": "ashby:posthog"
   },
   "postlet": {
-   "at": "2026-11-18T18:01:35Z",
+   "at": "2026-12-03T11:29:20Z",
    "hit": null
   },
   "posturehealth-inc": {
@@ -123404,6 +123545,10 @@
   },
   "protocol-labs": {
    "at": "2026-11-21T16:50:33Z",
+   "hit": null
+  },
+  "protoflow-ai": {
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "protonet": {
@@ -127891,7 +128036,7 @@
    "hit": null
   },
   "vespin": {
-   "at": "2026-11-18T18:01:18Z",
+   "at": "2026-12-03T11:29:19Z",
    "hit": null
   },
   "vespper": {
