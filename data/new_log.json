@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Accel"
+  ],
+  "company": "GoFundMe",
+  "first_seen": "2026-12-03T01:24:53Z",
+  "fit": 2,
+  "id": "gh:8380406",
+  "location": "Remote",
+  "posted_at": "2026-12-03T01:24:49Z",
+  "score": 5,
+  "signal": 3,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern, Summer 2027",
+  "type": "startup",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406"
+ },
+ {
+  "backers": [
    "GV",
    "IVP"
   ],
@@ -8062,23 +8079,5 @@
   "title": "Embedded Software Engineer Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/BD"
- },
- {
-  "backers": [
-   "Accel",
-   "Andreessen Horowitz"
-  ],
-  "company": "Skydio",
-  "first_seen": "2026-10-25T08:41:59Z",
-  "fit": 0,
-  "id": "url:go.vansh.nyc/BA",
-  "location": "San Mateo, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/BA"
  }
 ]
