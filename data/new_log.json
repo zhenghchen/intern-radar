@@ -1,6 +1,36 @@
 [
  {
   "backers": [],
+  "company": "Palantir",
+  "first_seen": "2026-12-03T07:11:54Z",
+  "fit": 4,
+  "id": "url:go.vansh.nyc/1PR",
+  "location": "Washington, DC",
+  "posted_at": null,
+  "score": 6,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern, Production Infrastructure",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1PR"
+ },
+ {
+  "backers": [],
+  "company": "Palantir",
+  "first_seen": "2026-12-03T07:11:54Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1PQ",
+  "location": "Washington, DC",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Forward Deployed Software Engineer Intern, US Government",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1PQ"
+ },
+ {
+  "backers": [],
   "company": "Genentech",
   "first_seen": "2026-12-03T04:24:09Z",
   "fit": 2,
@@ -8036,42 +8066,5 @@
   "title": "Agentic AI Engineer Intern",
   "type": "other",
   "url": "https://uscareers-docusign.icims.com/jobs/30587/agentic-ai-engineer-intern/job"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "DocuSign",
-  "first_seen": "2026-10-25T16:05:46Z",
-  "fit": 2,
-  "id": "url:uscareers-docusign.icims.com/jobs/30571/software-developer-intern/job",
-  "location": "San Francisco, CA, USA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "",
-  "title": "Software Developer Intern",
-  "type": "other",
-  "url": "https://uscareers-docusign.icims.com/jobs/30571/software-developer-intern/job"
- },
- {
-  "backers": [
-   "Sequoia Capital",
-   "Thrive Capital",
-   "Felicis",
-   "First Round Capital"
-  ],
-  "company": "Notion",
-  "first_seen": "2026-10-25T08:46:42Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/BF",
-  "location": "San Francisco, CA; New York, NY",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Winter",
-  "title": "Software Engineer Intern, Mobile",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/BF"
  }
 ]
