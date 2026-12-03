@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Western Digital",
+  "first_seen": "2026-12-03T17:12:12Z",
+  "fit": -2,
+  "id": "sr:744000165094193",
+  "location": "Fremont, CA, US",
+  "posted_at": "2026-12-03T17:06:50Z",
+  "score": 0,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
+  "type": "bigtech",
+  "url": "https://jobs.smartrecruiters.com/WesternDigital/744000165094193"
+ },
+ {
+  "backers": [],
   "company": "Palantir",
   "first_seen": "2026-12-03T07:11:54Z",
   "fit": 4,
@@ -8049,22 +8064,5 @@
   "title": "AI Platform Engineer Intern",
   "type": "other",
   "url": "https://uscareers-docusign.icims.com/jobs/30578/ai-platform-engineer-intern/job"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "DocuSign",
-  "first_seen": "2026-10-25T16:05:46Z",
-  "fit": 2,
-  "id": "url:uscareers-docusign.icims.com/jobs/30587/agentic-ai-engineer-intern/job",
-  "location": "San Francisco, CA, USA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "",
-  "title": "Agentic AI Engineer Intern",
-  "type": "other",
-  "url": "https://uscareers-docusign.icims.com/jobs/30587/agentic-ai-engineer-intern/job"
  }
 ]
