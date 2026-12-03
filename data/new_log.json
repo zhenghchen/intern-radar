@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-03T22:36:51Z",
+  "fit": 0,
+  "id": "amazon:10620592",
+  "location": "Austin, Texas, USA",
+  "posted_at": "2026-12-03T00:00:00Z",
+  "score": 2,
+  "signal": 2,
+  "term": "2027",
+  "title": "Robotics - System Admin Engineer Intern 2027",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027"
+ },
+ {
+  "backers": [],
   "company": "Western Digital",
   "first_seen": "2026-12-03T17:12:12Z",
   "fit": -2,
@@ -8047,22 +8062,5 @@
   "title": "Autonomy Engineer Intern, 2027",
   "type": "bigtech",
   "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "DocuSign",
-  "first_seen": "2026-10-25T16:05:46Z",
-  "fit": 4,
-  "id": "url:uscareers-docusign.icims.com/jobs/30578/ai-platform-engineer-intern/job",
-  "location": "San Francisco, CA, USA",
-  "posted_at": null,
-  "score": 7,
-  "signal": 3,
-  "term": "",
-  "title": "AI Platform Engineer Intern",
-  "type": "other",
-  "url": "https://uscareers-docusign.icims.com/jobs/30578/ai-platform-engineer-intern/job"
  }
 ]
