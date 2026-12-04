@@ -1,5 +1,23 @@
 [
  {
+  "backers": [
+   "Initialized",
+   "Y Combinator"
+  ],
+  "company": "Rescale",
+  "first_seen": "2026-12-04T20:15:08Z",
+  "fit": 3,
+  "id": "ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912",
+  "location": "Remote (United States); Remote",
+  "posted_at": "2026-12-04T20:14:27Z",
+  "score": 6,
+  "signal": 3,
+  "term": "",
+  "title": "Intern - Software Engineer, AI",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"
+ },
+ {
   "backers": [],
   "company": "Amazon",
   "first_seen": "2026-12-04T18:51:20Z",
@@ -8020,25 +8038,5 @@
   "title": "Software Engineer, Intern (Summer 2027)",
   "type": "startup",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747670005"
- },
- {
-  "backers": [
-   "Kleiner Perkins",
-   "General Catalyst",
-   "First Round Capital",
-   "NEA"
-  ],
-  "company": "Together AI",
-  "first_seen": "2026-10-26T18:37:04Z",
-  "fit": 2,
-  "id": "gh:5271149007",
-  "location": "San Francisco",
-  "posted_at": "2026-10-26T18:34:44Z",
-  "score": 6,
-  "signal": 4,
-  "term": "Summer 2027",
-  "title": "Technical Writer Intern, Developer Experience (Summer 2027)",
-  "type": "startup",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007"
  }
 ]
