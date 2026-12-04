@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Normalyze",
+  "first_seen": "2026-12-04T05:44:51Z",
+  "fit": 2,
+  "id": "wd:proofpoint:r15080",
+  "location": "Sunnyvale, CA",
+  "posted_at": "2026-12-04T05:44:51Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "AI GTM Engineer Intern - Marketing Intelligence",
+  "type": "startup",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-04T02:28:03Z",
@@ -8041,23 +8058,5 @@
   "title": "Autonomy Engineer Intern - Deep Learning / Computer Vision",
   "type": "bigtech",
   "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f/application?embed=true"
- },
- {
-  "backers": [
-   "Accel",
-   "Andreessen Horowitz"
-  ],
-  "company": "Skydio",
-  "first_seen": "2026-10-26T00:13:25Z",
-  "fit": 0,
-  "id": "url:go.vansh.nyc/BH",
-  "location": "San Mateo, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Autonomy Engineer Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/BH"
  }
 ]
