@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-04T23:32:48Z",
+  "fit": 0,
+  "id": "url:tesla.com/careers/search/job/292179",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 2,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/292179"
+ },
+ {
   "backers": [
    "Initialized",
    "Y Combinator"
@@ -8018,25 +8033,5 @@
   "title": "Software Engineer Intern",
   "type": "startup",
   "url": "https://go.vansh.nyc/SV"
- },
- {
-  "backers": [
-   "Kleiner Perkins",
-   "Lightspeed",
-   "Sequoia Capital",
-   "General Catalyst"
-  ],
-  "company": "Glean",
-  "first_seen": "2026-10-26T19:27:18Z",
-  "fit": 2,
-  "id": "gh:4747670005",
-  "location": "Mountain View, CA",
-  "posted_at": "2026-10-26T19:26:35Z",
-  "score": 6,
-  "signal": 4,
-  "term": "Summer 2027",
-  "title": "Software Engineer, Intern (Summer 2027)",
-  "type": "startup",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747670005"
  }
 ]
