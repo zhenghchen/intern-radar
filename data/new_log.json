@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-04T18:46:35Z",
+  "fit": 2,
+  "id": "amazon:10621266",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-04T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-04T18:41:25Z",
   "fit": 2,
   "id": "amazon:10621263",
@@ -8025,23 +8040,5 @@
   "title": "Tech Ops Engineer Intern, 2027 Summer Intern",
   "type": "bigtech",
   "url": "https://www.amazon.jobs/en/jobs/10588969/tech-ops-engineer-intern-2027-summer-intern"
- },
- {
-  "backers": [
-   "Accel",
-   "Andreessen Horowitz"
-  ],
-  "company": "Skydio",
-  "first_seen": "2026-10-26T16:59:52Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/Sj",
-  "location": "San Mateo, CA",
-  "posted_at": null,
-  "score": 7,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/Sj"
  }
 ]
