@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-04T07:09:45Z",
+  "fit": 2,
+  "id": "amazon:10619681",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-04T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"
+ },
+ {
   "backers": [
    "Lightspeed"
   ],
@@ -8040,23 +8055,5 @@
   "title": "Autonomy Engineer Intern, Deep Learning / Computer Vision",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/BL"
- },
- {
-  "backers": [
-   "Accel",
-   "Andreessen Horowitz"
-  ],
-  "company": "Skydio",
-  "first_seen": "2026-10-26T01:32:20Z",
-  "fit": 0,
-  "id": "ashby:skydio:f1a72f5b-6157-47c1-8de9-379a32c7419f",
-  "location": "San Mateo, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 4,
-  "term": "Summer 2027",
-  "title": "Autonomy Engineer Intern - Deep Learning / Computer Vision",
-  "type": "bigtech",
-  "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f/application?embed=true"
  }
 ]
