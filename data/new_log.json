@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-04T18:51:20Z",
+  "fit": 2,
+  "id": "amazon:10621267",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-04T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-04T18:46:35Z",
   "fit": 2,
   "id": "amazon:10621266",
@@ -8025,20 +8040,5 @@
   "title": "Technical Writer Intern, Developer Experience (Summer 2027)",
   "type": "startup",
   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007"
- },
- {
-  "backers": [],
-  "company": "Amazon",
-  "first_seen": "2026-10-26T17:58:58Z",
-  "fit": -2,
-  "id": "amazon:10588969",
-  "location": "San Diego, California, USA",
-  "posted_at": "2026-10-26T00:00:00Z",
-  "score": 0,
-  "signal": 2,
-  "term": "2027",
-  "title": "Tech Ops Engineer Intern, 2027 Summer Intern",
-  "type": "bigtech",
-  "url": "https://www.amazon.jobs/en/jobs/10588969/tech-ops-engineer-intern-2027-summer-intern"
  }
 ]
