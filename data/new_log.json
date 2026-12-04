@@ -1,5 +1,23 @@
 [
  {
+  "backers": [
+   "Initialized",
+   "Y Combinator"
+  ],
+  "company": "Rescale",
+  "first_seen": "2026-12-04T16:40:01Z",
+  "fit": 2,
+  "id": "ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+  "location": "Remote (United States); Remote",
+  "posted_at": "2026-12-04T16:36:31Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Intern - Agentic AI Solutions",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"
+ },
+ {
   "backers": [],
   "company": "Amazon",
   "first_seen": "2026-12-04T08:10:34Z",
@@ -8037,20 +8055,5 @@
   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
   "type": "bigtech",
   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb"
- },
- {
-  "backers": [],
-  "company": "Adobe",
-  "first_seen": "2026-10-26T08:50:23Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/BO",
-  "location": "San Jose, CA; Waltham, MA; San Francisco, CA; Austin, TX; Seattle, WA; Lehi, UT; New York, NY",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/BO"
  }
 ]
