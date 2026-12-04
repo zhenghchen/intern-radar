@@ -1662,8 +1662,8 @@
   "ambral": {
    "hq": "New York City, NY, USA",
    "name": "Ambral",
-   "one_liner": "AI for account management and customer success",
-   "team_size": 4,
+   "one_liner": "Evaluate, fine-tune, and serve AI models on your workloads.",
+   "team_size": 5,
    "yc": "Summer 2025"
   },
   "ambrook": {
@@ -3280,8 +3280,8 @@
   "capy": {
    "hq": "San Francisco, CA, USA",
    "name": "Capy",
-   "one_liner": "The IDE for the parallel age",
-   "team_size": 6,
+   "one_liner": "Agent swarms for your engineering team",
+   "team_size": 7,
    "yc": "Fall 2024"
   },
   "cara-ai": {
@@ -10510,7 +10510,7 @@
   "pipekit": {
    "hq": "Remote",
    "name": "Pipekit",
-   "one_liner": "Pipekit scales data & CI pipelines for enterprises",
+   "one_liner": "Pipekit scales data & AI pipelines for enterprises",
    "team_size": 9,
    "yc": "Summer 2021"
   },
@@ -10591,6 +10591,9 @@
    "one_liner": "Get more leads. Make more money. ",
    "team_size": 1000,
    "yc": "Winter 2016"
+  },
+  "podium-automation": {
+   "name": "Podium Automation"
   },
   "poetiq": {
    "name": "Poetiq",
@@ -12978,8 +12981,8 @@
   "weave": {
    "hq": "San Francisco, CA, USA",
    "name": "Weave",
-   "one_liner": "AI to understand and then route engineering work",
-   "team_size": 16,
+   "one_liner": "Weave builds models to observe and route token spend for engineering.",
+   "team_size": 20,
    "yc": "Winter 2025"
   },
   "weave-os": {
@@ -38338,6 +38341,9 @@
    "name": "Cellarity",
    "src": "common crawl"
   },
+  "cellsignalingtechnology79": {
+   "name": "Cell Signaling Technology"
+  },
   "celonis": {
    "name": "Celonis"
   },
@@ -47588,6 +47594,9 @@
    "name": "Chipping Concrete",
    "src": "common crawl"
   },
+  "chirprobotics": {
+   "name": "CHIRP Robotics"
+  },
   "chownow": {
    "name": "Chownow",
    "src": "common crawl"
@@ -48909,6 +48918,9 @@
    "name": "Sonarsource",
    "src": "common crawl"
   },
+  "sonatype": {
+   "name": "Sonatype"
+  },
   "sophos": {
    "name": "Sophos"
   },
@@ -50148,7 +50160,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-03T11:38:01Z",
+ "updated": "2026-12-04T18:09:17Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -50226,14 +50238,6 @@
     "Lightspeed"
    ],
    "markets": [
-    "Communities",
-    "Community and Lifestyle",
-    "Computer",
-    "Consumer Electronics",
-    "Gaming",
-    "Hardware",
-    "Media & Entertainment",
-    "Software",
     "Video Games"
    ],
    "name": "1047 Games",
@@ -50350,7 +50354,27 @@
     "Battery Ventures"
    ],
    "markets": [
-    "AI"
+    "Artificial Intelligence (AI)",
+    "Business/Productivity Software",
+    "Clinics/Outpatient Services",
+    "Customer Service",
+    "Data & Analytics",
+    "Health Care",
+    "Information Technology",
+    "Internet Services",
+    "Media & Entertainment",
+    "Mental Health",
+    "Mental Health Care",
+    "Mobile",
+    "Professional Services",
+    "SaaS",
+    "Sales & Marketing",
+    "Sales Automation",
+    "Science and Engineering",
+    "Social Media",
+    "Social Network",
+    "Software",
+    "Wellness"
    ],
    "name": "1Mind",
    "stage": "Series A",
@@ -50365,19 +50389,10 @@
     "Lightspeed"
    ],
    "markets": [
-    "Cyber Security",
-    "Identity Management",
-    "Information Technology",
-    "Mobile",
-    "Mobile Devices",
-    "Network Security",
-    "Privacy",
-    "Security",
-    "Software",
-    "Web Apps"
+    "Computer & Network Security"
    ],
    "name": "1Password",
-   "stage": "Other",
+   "stage": "Growth",
    "team_size": 3150,
    "vcs": [
     "Accel",
@@ -51332,35 +51347,8 @@
     "Sorenson Capital"
    ],
    "markets": [
-    "Agentic AI",
-    "Application Performance Management",
-    "Artificial Intelligence (AI)",
-    "AWS",
-    "Azure",
-    "Big Data",
-    "Business And Industrial",
-    "Business/Productivity Software",
-    "Cloud Data Services",
-    "Data & Analytics",
-    "Data Discovery",
-    "Data Management",
-    "Data Processing Optimization",
-    "Data Quality",
-    "Database Software",
-    "Databricks",
     "Enterprise Software",
-    "Google Cloud",
-    "Hybrid Cloud",
-    "Information Technology",
-    "Infrastructure",
-    "Internet Services",
-    "Machine Learning",
-    "Platform",
-    "Science and Engineering",
-    "Snowflake",
-    "Software",
-    "Software Development",
-    "Technology"
+    "SaaS"
    ],
    "name": "acceldata",
    "stage": "series_c",
@@ -51492,12 +51480,7 @@
     "Lightspeed"
    ],
    "markets": [
-    "Auto Insurance",
-    "Financial Services",
-    "Fintech",
-    "Health Insurance",
-    "Insurance",
-    "Insurtech"
+    "Insurance"
    ],
    "name": "ACKO",
    "stage": "Undisclosed",
@@ -53242,20 +53225,7 @@
     "South Park Commons"
    ],
    "markets": [
-    "AI",
-    "Automation/Workflow Software",
-    "Business And Industrial",
-    "Business/Productivity Software",
-    "Chemicals",
-    "Information Technology",
-    "LIMS",
-    "Materials Science",
-    "Media and Information Services (B2B)",
-    "New Product Development",
-    "Project Management",
-    "SaaS",
-    "Software",
-    "Software Development"
+    "NFT"
    ],
    "name": "Alchemy",
    "team_size": 374,
@@ -53678,22 +53648,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Advertising",
-    "Advertising Services",
-    "Digital Media",
-    "Internet Services",
-    "Marketing",
-    "Media",
-    "Media & Entertainment",
-    "Publishing",
-    "Sales & Marketing",
-    "Social Content",
-    "Social Media",
-    "Social/Platform Software",
-    "Technology"
+    "Consumer",
+    "Food & Beverages"
    ],
    "name": "All Day Kitchens",
-   "stage": "Seed",
+   "stage": "Growth",
    "team_size": 61,
    "vcs": [
     "SV Angel",
@@ -54009,7 +53968,15 @@
     "Battery Ventures"
    ],
    "markets": [
-    "Blockchain",
+    "Apps",
+    "Blockchain and Cryptocurrency",
+    "Cryptocurrency",
+    "Financial Services",
+    "Financial Software",
+    "Internet Services",
+    "Other Financial Services",
+    "Payments",
+    "Software",
     "Web3"
    ],
    "name": "Alterya",
@@ -55558,18 +55525,17 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Application Software",
-    "Financial Management",
-    "Financial Services",
-    "Financial Software",
-    "Fintech",
-    "Funding Platform",
-    "Lending and Investments",
-    "Other Financial Services",
-    "Platform",
-    "SaaS",
-    "Software",
-    "Specialized Finance"
+    "Boating",
+    "Electric Vehicles",
+    "Industrial",
+    "Manufacturing",
+    "Manufacturing & Industrial",
+    "Marine",
+    "Marine Transportation",
+    "Sports",
+    "Transportation",
+    "Transportation, Logistics, Supply Chain and Storage",
+    "Water Transportation"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56418,11 +56384,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 25,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -58547,11 +58513,31 @@
     "MIT Alumni Startups"
    ],
    "markets": [
-    "Consumer",
-    "Real Estate"
+    "Application Software",
+    "Commerce and Shopping",
+    "Consumer Software",
+    "Finance",
+    "Hospitality",
+    "Information Technology",
+    "Information Technology and Services",
+    "Internet",
+    "Internet Services",
+    "Marketplace",
+    "Media and Information Services (B2B)",
+    "Other Services (B2C Non-Financial)",
+    "Property Management",
+    "Real Estate",
+    "Real Estate & Construction",
+    "Real Estate Services (B2C)",
+    "Rental",
+    "Residential",
+    "Service Industry",
+    "Software",
+    "Technology, Information and Internet",
+    "Travel & Tourism"
    ],
    "name": "Belong",
-   "stage": "Growth",
+   "stage": "Series C",
    "team_size": 190,
    "vcs": [
     "Notable Capital",
@@ -62491,9 +62477,11 @@
     "Video Games"
    ],
    "name": "Character.AI",
+   "stage": "Growth",
    "team_size": 326,
    "vcs": [
-    "Lightspeed"
+    "Lightspeed",
+    "Andreessen Horowitz"
    ]
   },
   "chargify": {
@@ -65629,7 +65617,8 @@
    "investors": [
     "Hoxton Ventures",
     "Lightspeed",
-    "Touring Capital"
+    "Touring Capital",
+    "NEA"
    ],
    "markets": [
     "AI"
@@ -69548,7 +69537,8 @@
     "Griffin Gaming",
     "Hashed",
     "Lightspeed",
-    "Wilshire Lane Capital"
+    "Wilshire Lane Capital",
+    "Gumi"
    ],
    "markets": [
     "Blockchain",
@@ -70946,7 +70936,7 @@
    ],
    "name": "Flexport",
    "stage": "Growth",
-   "team_size": 2961,
+   "team_size": 3055,
    "vcs": [
     "Felicis",
     "Initialized Capital",
@@ -71616,7 +71606,7 @@
     "SaaS"
    ],
    "name": "FOSSA",
-   "team_size": 56,
+   "team_size": 66,
    "vcs": [
     "Costanoa Ventures",
     "Bain Capital Ventures"
@@ -72412,7 +72402,7 @@
     "Biotech/Pharma"
    ],
    "name": "Genesis Molecular AI",
-   "stage": "Venture",
+   "stage": "Growth",
    "team_size": 161,
    "vcs": [
     "Felicis",
@@ -73439,10 +73429,10 @@
     "GV"
    ],
    "markets": [
-    "Automotive",
-    "Mobility",
-    "Renewables & Environment",
-    "Transportation"
+    "Banking",
+    "Financial Services",
+    "Fintech",
+    "Payments"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -78608,13 +78598,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -79157,11 +79147,12 @@
     "Contrary"
    ],
    "markets": [
-    "Telecommunications"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Lightyear",
-   "stage": "Growth",
-   "team_size": 75,
+   "stage": "Series A",
+   "team_size": 95,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -81918,12 +81909,11 @@
     "Kleiner Perkins"
    ],
    "markets": [
-    "Computer & Network Security",
-    "Developer Tools"
+    "Fintech"
    ],
    "name": "Mine",
-   "stage": "Growth",
-   "team_size": 111,
+   "stage": "Seed funded",
+   "team_size": 69,
    "vcs": [
     "Battery Ventures",
     "Kleiner Perkins"
@@ -82819,7 +82809,7 @@
    ],
    "name": "MotherDuck",
    "stage": "Growth",
-   "team_size": 155,
+   "team_size": 162,
    "vcs": [
     "Felicis"
    ]
@@ -83197,7 +83187,8 @@
     "Griffin Gaming",
     "Jump Crypto",
     "Lightspeed",
-    "Scribble"
+    "Scribble",
+    "Gumi"
    ],
    "markets": [
     "Blockchain",
@@ -84459,6 +84450,14 @@
     "First Round Capital"
    ]
   },
+  "nomagic": {
+   "investors": [],
+   "name": "Nomagic",
+   "stage": "series_b",
+   "vcs": [
+    "Khosla Ventures"
+   ]
+  },
   "nomicai": {
    "investors": [
     "Contrary"
@@ -85695,7 +85694,8 @@
    "investors": [
     "Andreessen Horowitz",
     "Griffin Gaming",
-    "Lightspeed"
+    "Lightspeed",
+    "Gumi"
    ],
    "markets": [
     "Video Games"
@@ -86160,6 +86160,15 @@
    "team_size": 16,
    "vcs": [
     "GV"
+   ]
+  },
+  "orangehealthlabs": {
+   "investors": [],
+   "name": "Orange Health Labs",
+   "stage": "series_c",
+   "vcs": [
+    "General Catalyst",
+    "Accel"
    ]
   },
   "oratomic": {
@@ -87100,6 +87109,14 @@
    "team_size": 28,
    "vcs": [
     "GV"
+   ]
+  },
+  "pangram": {
+   "investors": [],
+   "name": "Pangram",
+   "stage": "Seed",
+   "vcs": [
+    "Andreessen Horowitz"
    ]
   },
   "panoai": {
@@ -88211,7 +88228,7 @@
     "AI"
    ],
    "name": "Perplexity AI",
-   "team_size": 1408,
+   "team_size": 1453,
    "vcs": [
     "NEA",
     "Bessemer Venture Partners"
@@ -90748,7 +90765,7 @@
    ],
    "name": "Radiant Security",
    "stage": "Series A",
-   "team_size": 53,
+   "team_size": 31,
    "vcs": [
     "Lightspeed"
    ]
@@ -91644,7 +91661,7 @@
     "HR and Recruiting"
    ],
    "name": "Remote",
-   "stage": "series_c",
+   "stage": "Growth",
    "team_size": 20853,
    "vcs": [
     "Sequoia Capital",
@@ -92029,7 +92046,7 @@
    ],
    "name": "Resolve AI",
    "stage": "Series A",
-   "team_size": 163,
+   "team_size": 168,
    "vcs": [
     "Lightspeed"
    ]
@@ -93035,7 +93052,7 @@
     "SaaS"
    ],
    "name": "Rundoo",
-   "team_size": 111,
+   "team_size": 117,
    "vcs": [
     "CRV",
     "Battery Ventures",
@@ -93452,7 +93469,7 @@
     "AI/ML"
    ],
    "name": "Sarvam AI",
-   "stage": "series_b",
+   "stage": "Growth",
    "team_size": 322,
    "vcs": [
     "Lightspeed",
@@ -96096,6 +96113,14 @@
     "Insight Partners"
    ]
   },
+  "sonatype": {
+   "investors": [],
+   "name": "Sonatype",
+   "stage": "acquisition",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "songbirdtherapy": {
    "investors": [
     "Kleiner Perkins"
@@ -96741,7 +96766,7 @@
     "Hospital & Health Care"
    ],
    "name": "Sprinter Health",
-   "stage": "Venture",
+   "stage": "Growth",
    "team_size": 243,
    "vcs": [
     "GV",
@@ -97124,7 +97149,7 @@
    ],
    "name": "Standard Kernel",
    "stage": "Seed funded",
-   "team_size": 2,
+   "team_size": 9,
    "vcs": [
     "Felicis"
    ]
@@ -98152,6 +98177,20 @@
    "name": "Superset",
    "stage": "Seed funded",
    "team_size": 5,
+   "vcs": [
+    "Union Square Ventures"
+   ]
+  },
+  "supertake": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI",
+    "Financial Services",
+    "Fintech"
+   ],
+   "name": "Supertake",
    "vcs": [
     "Union Square Ventures"
    ]
@@ -99391,13 +99430,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Enterprise Software",
-    "Logistics and Supply Chain",
-    "SaaS"
+    "HR and Recruiting"
    ],
    "name": "Terminal",
-   "stage": "Series A",
-   "team_size": 57,
+   "stage": "Growth",
+   "team_size": 161,
    "vcs": [
     "Battery Ventures",
     "Lightspeed"
@@ -99437,7 +99474,8 @@
   "terrafirma": {
    "investors": [
     "Bain Capital",
-    "Bain Ventures"
+    "Bain Ventures",
+    "Felicis"
    ],
    "markets": [
     "Automation & Robotics"
@@ -99446,7 +99484,8 @@
    "stage": "Series A",
    "team_size": 43,
    "vcs": [
-    "Bain Capital Ventures"
+    "Bain Capital Ventures",
+    "Felicis"
    ]
   },
   "terrasecurity": {
@@ -99870,7 +99909,7 @@
     "Fintech"
    ],
    "name": "Thunes",
-   "stage": "Growth",
+   "stage": "series_d",
    "team_size": 486,
    "vcs": [
     "Bessemer Venture Partners",
@@ -100074,13 +100113,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Enterprise Software",
-    "Fintech",
-    "Payments",
-    "SaaS"
+    "Entertainment",
+    "Video Games"
    ],
    "name": "Toast",
-   "team_size": 7864,
+   "team_size": 18,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -103478,11 +103515,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI"
+    "Developer Tools"
    ],
    "name": "Warp",
    "stage": "Growth",
-   "team_size": 87,
+   "team_size": 98,
    "vcs": [
     "Battery Ventures",
     "GV",
@@ -111363,6 +111400,9 @@
   "whitecap.wd1.myworkdayjobs.com|whitecap|careers": {
    "name": "White Cap Supply Holdings"
   },
+  "whoi.wd5.myworkdayjobs.com|whoi|WHOI-External": {
+   "name": "Woods Hole Oceanographic Institution"
+  },
   "wilburellis.wd12.myworkdayjobs.com|wilburellis|wilbur-ellis": {
    "name": "Wilbur-Ellis"
   },
@@ -111672,7 +111712,7 @@
    "hit": null
   },
   "adalat-ai": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "adam": {
@@ -111932,7 +111972,7 @@
    "hit": null
   },
   "aircaps-ai": {
-   "at": "2026-11-19T18:14:56Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "airfordable": {
@@ -112384,7 +112424,7 @@
    "hit": null
   },
   "anywhere": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "aoa-dx-inc": {
@@ -113068,7 +113108,7 @@
    "hit": null
   },
   "avout": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "avro-life-science": {
@@ -113112,7 +113152,7 @@
    "hit": null
   },
   "axiomat": {
-   "at": "2026-11-19T18:14:57Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "axionorbital-space": {
@@ -114349,6 +114389,10 @@
   },
   "champ": {
    "at": "2026-11-21T16:49:29Z",
+   "hit": null
+  },
+  "championeffect": {
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "championeffect-inc": {
@@ -116568,7 +116612,7 @@
    "hit": null
   },
   "evie": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "evolve-makers-of-podcast-app-and-rest": {
@@ -117148,7 +117192,7 @@
    "hit": null
   },
   "fluxcap": {
-   "at": "2026-11-20T17:46:44Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "fly-io": {
@@ -117204,7 +117248,7 @@
    "hit": null
   },
   "foreshadow-industries": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "foresight": {
@@ -117520,7 +117564,7 @@
    "hit": null
   },
   "gentle-health": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "genuity": {
@@ -117864,7 +117908,7 @@
    "hit": null
   },
   "gru-space": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "grubmarket": {
@@ -118296,7 +118340,7 @@
    "hit": "greenhouse:hiro"
   },
   "hiro-industries": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "histowiz": {
@@ -120380,7 +120424,7 @@
    "hit": "ashby:mantle"
   },
   "mantle-machines": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:33Z",
    "hit": null
   },
   "mantys": {
@@ -121086,6 +121130,10 @@
   "modus": {
    "at": "2026-10-23T23:56:06Z",
    "hit": "ashby:modus"
+  },
+  "mogura": {
+   "at": "2026-12-04T17:55:31Z",
+   "hit": null
   },
   "moichor": {
    "at": "2026-11-21T16:49:21Z",
@@ -122052,7 +122100,7 @@
    "hit": null
   },
   "openlake-technologies": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:33Z",
    "hit": null
   },
   "openlayer": {
@@ -122220,7 +122268,7 @@
    "hit": null
   },
   "organizely": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "orgo": {
@@ -123092,7 +123140,7 @@
    "hit": null
   },
   "plover-labs": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "ploy": {
@@ -123282,6 +123330,10 @@
   "postera": {
    "at": "2026-10-23T23:56:29Z",
    "hit": "lever:postera"
+  },
+  "posthaven": {
+   "at": "2026-12-04T17:55:31Z",
+   "hit": null
   },
   "posthog": {
    "at": "2026-10-23T23:55:59Z",
@@ -123931,6 +123983,10 @@
    "at": "2026-11-21T16:49:44Z",
    "hit": null
   },
+  "reason": {
+   "at": "2026-12-04T17:55:33Z",
+   "hit": null
+  },
   "reason-machines": {
    "at": "2026-11-22T17:08:20Z",
    "hit": null
@@ -124560,7 +124616,7 @@
    "hit": "greenhouse:roofr"
   },
   "rook-space": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "roomstorm": {
@@ -127204,7 +127260,7 @@
    "hit": null
   },
   "traceroot": {
-   "at": "2026-11-20T17:46:44Z",
+   "at": "2026-12-04T17:55:31Z",
    "hit": null
   },
   "traceroot-ai": {
@@ -127344,7 +127400,7 @@
    "hit": null
   },
   "trepo": {
-   "at": "2026-11-19T18:14:55Z",
+   "at": "2026-12-04T17:55:40Z",
    "hit": null
   },
   "trestle-biotherapeutics": {
@@ -128012,7 +128068,7 @@
    "hit": null
   },
   "versine": {
-   "at": "2026-11-20T17:46:45Z",
+   "at": "2026-12-04T17:55:32Z",
    "hit": null
   },
   "version-story-compare": {
