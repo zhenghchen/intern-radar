@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-05T01:10:20Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1T1",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1T1"
+ },
+ {
+  "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-04T23:32:48Z",
   "fit": 0,
@@ -8013,25 +8028,5 @@
   "title": "Software Engineering Intern (Summer 2027)",
   "type": "other",
   "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2"
- },
- {
-  "backers": [
-   "Kleiner Perkins",
-   "Lightspeed",
-   "Sequoia Capital",
-   "General Catalyst"
-  ],
-  "company": "Glean",
-  "first_seen": "2026-10-26T20:16:39Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/SV",
-  "location": "Mountain View, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Software Engineer Intern",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/SV"
  }
 ]
