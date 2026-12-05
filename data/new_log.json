@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-05T04:11:58Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1T7",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1T7"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-05T03:11:01Z",
   "fit": 2,
   "id": "url:go.vansh.nyc/1T3",
@@ -8003,25 +8018,5 @@
   "title": "Engineering Intern, Wireless Automation and Test (Summer 2027)",
   "type": "bigtech",
   "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114741004"
- },
- {
-  "backers": [
-   "Sequoia Capital",
-   "Accel",
-   "Battery Ventures",
-   "GV"
-  ],
-  "company": "Cohesity",
-  "first_seen": "2026-10-26T22:43:54Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/Tc",
-  "location": "Santa Clara, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Software Engineering Intern",
-  "type": "other",
-  "url": "https://go.vansh.nyc/Tc"
  }
 ]
