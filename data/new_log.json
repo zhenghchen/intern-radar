@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-05T03:11:01Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1T3",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1T3"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-05T02:14:01Z",
   "fit": 2,
   "id": "url:go.vansh.nyc/1T2",
@@ -8008,20 +8023,5 @@
   "title": "Software Engineering Intern",
   "type": "other",
   "url": "https://go.vansh.nyc/Tc"
- },
- {
-  "backers": [],
-  "company": "Meta",
-  "first_seen": "2026-10-26T22:34:30Z",
-  "fit": -2,
-  "id": "url:metacareers.com/jobs/938682979075854",
-  "location": "Sunnyvale, CA",
-  "posted_at": null,
-  "score": 0,
-  "signal": 2,
-  "term": "",
-  "title": "Battery Engineering Intern",
-  "type": "bigtech",
-  "url": "https://www.metacareers.com/jobs/938682979075854"
  }
 ]
