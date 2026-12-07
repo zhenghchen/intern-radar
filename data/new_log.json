@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Meta",
+  "first_seen": "2026-12-07T23:37:07Z",
+  "fit": 2,
+  "id": "url:metacareers.com/jobs/1788979895518004",
+  "location": "Seattle, WA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Embodied AI Intern - Advanced Manufacturing",
+  "type": "bigtech",
+  "url": "https://www.metacareers.com/jobs/1788979895518004"
+ },
+ {
   "backers": [
    "Lightspeed"
   ],
@@ -8013,20 +8028,5 @@
   "title": "Database Engineer Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/WF"
- },
- {
-  "backers": [],
-  "company": "Salesforce",
-  "first_seen": "2026-10-27T22:44:39Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/WD",
-  "location": "United States",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Forward Deployed Engineer Intern, Global Public Sector",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/WD"
  }
 ]
