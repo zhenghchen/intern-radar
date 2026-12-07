@@ -2851,7 +2851,7 @@
   "blitz": {
    "hq": "San Francisco, CA, USA; Remote",
    "name": "Blitz",
-   "one_liner": "Lovable for non-tech users: Build no-code internal and customer apps",
+   "one_liner": "Idea in, app out: build full apps from the AI agent you already use",
    "team_size": 4,
    "yc": "Summer 2022"
   },
@@ -9679,7 +9679,7 @@
    "hq": "Detroit, MI, USA",
    "name": "NOX METALS",
    "one_liner": "Supplying America's Industrial Base",
-   "team_size": 73,
+   "team_size": 85,
    "yc": "Summer 2025"
   },
   "noyo": {
@@ -39548,6 +39548,9 @@
   "drwuniversityjobs": {
    "name": "DRW"
   },
+  "dsa-coop": {
+   "name": "Data Systems Analysts"
+  },
   "duettoresearch": {
    "name": "Duetto Research"
   },
@@ -50243,7 +50246,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-06T17:54:41Z",
+ "updated": "2026-12-07T23:00:29Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -52507,18 +52510,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -53561,10 +53567,9 @@
     "Ecommerce",
     "HR Tech",
     "Information Technology",
-    "Internet Services",
     "IT",
-    "Marketing",
     "Market Intelligence",
+    "Marketing",
     "MarTech",
     "Media and Information Services (B2B)",
     "Product Management",
@@ -53825,13 +53830,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Productivity",
-    "SaaS"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 425,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -55609,17 +55613,18 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Boating",
-    "Electric Vehicles",
-    "Industrial",
-    "Manufacturing",
-    "Manufacturing & Industrial",
-    "Marine",
-    "Marine Transportation",
-    "Sports",
-    "Transportation",
-    "Transportation, Logistics, Supply Chain and Storage",
-    "Water Transportation"
+    "Application Software",
+    "Financial Management",
+    "Financial Services",
+    "Financial Software",
+    "Fintech",
+    "Funding Platform",
+    "Lending and Investments",
+    "Other Financial Services",
+    "Platform",
+    "SaaS",
+    "Software",
+    "Specialized Finance"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56468,11 +56473,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 113,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -64874,12 +64879,11 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI",
-    "Insurance"
+    "AI"
    ],
    "name": "Corridor",
-   "stage": "Seed funded",
-   "team_size": 13,
+   "stage": "Series A",
+   "team_size": 35,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -66327,12 +66331,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67169,12 +67172,11 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "E-Learning",
-    "Education Management"
+    "AI"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 5,
+   "team_size": 65,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -68675,7 +68677,8 @@
     "Andreessen Horowitz",
     "DataPower Ventures",
     "Lightspeed",
-    "Woven Capital"
+    "Woven Capital",
+    "NEA"
    ],
    "markets": [
     "AI/ML",
@@ -69116,7 +69119,7 @@
    ],
    "name": "Enterpret",
    "stage": "Series A",
-   "team_size": 79,
+   "team_size": 81,
    "vcs": [
     "Kleiner Perkins"
    ]
@@ -69479,7 +69482,7 @@
    ],
    "name": "EvenUp",
    "stage": "Growth",
-   "team_size": 855,
+   "team_size": 842,
    "vcs": [
     "Bain Capital Ventures",
     "Bessemer Venture Partners",
@@ -73527,14 +73530,14 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
-   "team_size": 3,
+   "team_size": 21,
    "vcs": [
     "Bessemer Venture Partners",
     "GV"
@@ -77689,7 +77692,7 @@
     "Video Games"
    ],
    "name": "k-ID",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 50,
    "vcs": [
     "Lightspeed",
@@ -78696,13 +78699,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Climate",
-    "Energy Transition",
-    "Renewables & Environment"
+    "Enterprise Software",
+    "Retail",
+    "SaaS"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 111,
+   "team_size": 408,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -80391,7 +80394,7 @@
    ],
    "name": "Magentic",
    "stage": "Seed funded",
-   "team_size": 15,
+   "team_size": 36,
    "vcs": [
     "Sequoia Capital",
     "Felicis"
@@ -89265,6 +89268,13 @@
     "Accel"
    ]
   },
+  "podiumautomation": {
+   "investors": [],
+   "name": "Podium Automation",
+   "vcs": [
+    "Andreessen Horowitz"
+   ]
+  },
   "pokerskill": {
    "investors": [
     "Initialized"
@@ -98087,8 +98097,7 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -104422,12 +104431,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Research"
+    "Delivery Services",
+    "Food & Beverages"
    ],
    "name": "Wonder",
-   "stage": "Series A",
-   "team_size": 236,
+   "stage": "Growth",
+   "team_size": 10266,
    "vcs": [
     "NEA",
     "GV",
@@ -108772,6 +108781,9 @@
   "kauai.wd1.myworkdayjobs.com|kauai|Kauai_External_Career_Site": {
    "name": "County of Kauai"
   },
+  "kbpbrands.wd1.myworkdayjobs.com|kbpbrands|Careers": {
+   "name": "KBP Brands"
+  },
   "kbr.wd5.myworkdayjobs.com|kbr|Frazer_Nash_Careers": {
    "name": "Frazer-Nash Consultancy"
   },
@@ -111457,6 +111469,9 @@
   "wd3.myworkdaysite.com|mdlz|External": {
    "name": "Mondelez International"
   },
+  "wd3.myworkdaysite.com|rabobank|jobs": {
+   "name": "Rabobank"
+  },
   "wd3.myworkdaysite.com|southernwater|SouthernWater": {
    "name": "Southern Water"
   },
@@ -111674,7 +111689,7 @@
    "hit": null
   },
   "10x-dental": {
-   "at": "2026-11-23T21:17:01Z",
+   "at": "2026-12-07T22:49:54Z",
    "hit": null
   },
   "10x-science": {
@@ -113590,7 +113605,7 @@
    "hit": null
   },
   "biodelivera": {
-   "at": "2026-11-23T21:17:01Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "biodock": {
@@ -115914,7 +115929,7 @@
    "hit": null
   },
   "digibuild-resilience": {
-   "at": "2026-11-23T21:17:01Z",
+   "at": "2026-12-07T22:49:54Z",
    "hit": null
   },
   "digipals": {
@@ -116434,7 +116449,7 @@
    "hit": "greenhouse:elite"
   },
   "elithia": {
-   "at": "2026-11-23T21:17:00Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "ellipsis": {
@@ -120930,7 +120945,7 @@
    "hit": "ashby:metal"
   },
   "metalcraft": {
-   "at": "2026-11-23T21:17:00Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "metalware": {
@@ -122330,7 +122345,7 @@
    "hit": "greenhouse:ophelia"
   },
   "opsis": {
-   "at": "2026-11-23T21:17:00Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "opslane": {
@@ -124870,7 +124885,7 @@
    "hit": null
   },
   "runtime-si": {
-   "at": "2026-11-23T21:17:01Z",
+   "at": "2026-12-07T22:49:54Z",
    "hit": null
   },
   "runtimesi": {
@@ -126990,7 +127005,7 @@
    "hit": "lever:tesorio"
   },
   "tesser": {
-   "at": "2026-11-23T21:17:00Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "tesseract": {
@@ -128842,7 +128857,7 @@
    "hit": null
   },
   "xulux": {
-   "at": "2026-11-23T21:17:00Z",
+   "at": "2026-12-07T22:49:53Z",
    "hit": null
   },
   "y-combinator": {
