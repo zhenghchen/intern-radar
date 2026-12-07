@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Lightspeed"
+  ],
+  "company": "Normalyze",
+  "first_seen": "2026-12-07T18:59:06Z",
+  "fit": 2,
+  "id": "wd:proofpoint:r15093",
+  "location": "3 Locations",
+  "posted_at": "2026-12-07T18:59:07Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Software Engineer Intern",
+  "type": "startup",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093"
+ },
+ {
+  "backers": [
    "Andreessen Horowitz"
   ],
   "company": "Pinterest",
@@ -8011,20 +8028,5 @@
   "title": "Forward Deployed Engineer Intern, Global Public Sector",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/WD"
- },
- {
-  "backers": [],
-  "company": "Salesforce",
-  "first_seen": "2026-10-27T21:27:39Z",
-  "fit": 2,
-  "id": "wd:salesforce:jr366026",
-  "location": "2 Locations",
-  "posted_at": "2026-10-27T21:27:39Z",
-  "score": 4,
-  "signal": 2,
-  "term": "Summer 2027",
-  "title": "Summer 2027 Intern - Forward Deployed Engineer – Global Public Sector",
-  "type": "bigtech",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Arkansas---Remote/Summer-2027-Intern---Forward-Deployed-Engineer---Global-Public-Sector_JR366026-1"
  }
 ]
