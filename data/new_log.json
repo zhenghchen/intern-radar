@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Normalyze",
+  "first_seen": "2026-12-07T23:45:56Z",
+  "fit": 4,
+  "id": "wd:proofpoint:r15092",
+  "location": "Sunnyvale, CA",
+  "posted_at": "2026-12-07T23:45:56Z",
+  "score": 7,
+  "signal": 3,
+  "term": "",
+  "title": "AI Platform Engineer Intern - Enterprise AI Enablement",
+  "type": "startup",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092"
+ },
+ {
   "backers": [],
   "company": "Meta",
   "first_seen": "2026-12-07T23:37:07Z",
@@ -8013,20 +8030,5 @@
   "title": "AI Software Engineer Intern",
   "type": "bigtech",
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0288692"
- },
- {
-  "backers": [],
-  "company": "Amazon",
-  "first_seen": "2026-10-27T22:44:39Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/WF",
-  "location": "Seattle, WA; East Palo Alto, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Database Engineer Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/WF"
  }
 ]
