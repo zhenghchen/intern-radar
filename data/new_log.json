@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-07T08:06:43Z",
+  "fit": 2,
+  "id": "ef:apply.careers.microsoft.com:1970393557114913",
+  "location": "United States, Washington, Redmond",
+  "posted_at": "2026-12-07T08:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+  "type": "bigtech",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
+ },
+ {
   "backers": [
    "Lightspeed"
   ],
@@ -8003,22 +8018,5 @@
   "title": "Software Engineer Intern, Core OS",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/W1"
- },
- {
-  "backers": [
-   "Khosla Ventures"
-  ],
-  "company": "Commonwealth Fusion Systems",
-  "first_seen": "2026-10-27T16:55:00Z",
-  "fit": 2,
-  "id": "lever:cfsenergy:912d6878-25dd-4bdc-8df8-8f7002999619",
-  "location": "Devens, MA",
-  "posted_at": "2026-10-27T16:50:03Z",
-  "score": 5,
-  "signal": 3,
-  "term": "Summer 2027",
-  "title": "Intern - Scientific Software Engineer - Summer 2027",
-  "type": "startup",
-  "url": "https://jobs.lever.co/cfsenergy/912d6878-25dd-4bdc-8df8-8f7002999619"
  }
 ]
