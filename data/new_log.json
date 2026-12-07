@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Andreessen Horowitz"
+  ],
+  "company": "Pinterest",
+  "first_seen": "2026-12-07T18:07:34Z",
+  "fit": 3,
+  "id": "url:go.vansh.nyc/1U7",
+  "location": "San Francisco, CA; Seattle, WA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Software Engineer Intern, AI Enablement",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1U7"
+ },
+ {
+  "backers": [
    "Lightspeed"
   ],
   "company": "Normalyze",
@@ -8009,20 +8026,5 @@
   "title": "Summer 2027 Intern - Forward Deployed Engineer – Global Public Sector",
   "type": "bigtech",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Arkansas---Remote/Summer-2027-Intern---Forward-Deployed-Engineer---Global-Public-Sector_JR366026-1"
- },
- {
-  "backers": [],
-  "company": "Amazon Development Center U.S., Inc. - B02",
-  "first_seen": "2026-10-27T19:10:31Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/Wb",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Database Engineer Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/Wb"
  }
 ]
