@@ -1,6 +1,40 @@
 [
  {
   "backers": [
+   "Lightspeed"
+  ],
+  "company": "Normalyze",
+  "first_seen": "2026-12-07T17:27:24Z",
+  "fit": 2,
+  "id": "wd:proofpoint:r15099",
+  "location": "Sunnyvale, CA",
+  "posted_at": "2026-12-07T17:27:25Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "AI Engineer Intern",
+  "type": "startup",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099"
+ },
+ {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Normalyze",
+  "first_seen": "2026-12-07T17:27:24Z",
+  "fit": 2,
+  "id": "wd:proofpoint:r15095",
+  "location": "Draper, UT",
+  "posted_at": "2026-12-07T17:27:25Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "AI Program Intern",
+  "type": "startup",
+  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/AI-Program-Intern_R15095-1"
+ },
+ {
+  "backers": [
    "Andreessen Horowitz"
   ],
   "company": "Pinterest",
@@ -7990,35 +8024,5 @@
   "title": "Database Engineer Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/Wb"
- },
- {
-  "backers": [],
-  "company": "Amazon",
-  "first_seen": "2026-10-27T18:47:08Z",
-  "fit": -2,
-  "id": "amazon:10590368",
-  "location": "Seattle, Washington, USA",
-  "posted_at": "2026-10-27T00:00:00Z",
-  "score": 0,
-  "signal": 2,
-  "term": "2027",
-  "title": "Network Development Engineer Intern, 2027 Summer",
-  "type": "bigtech",
-  "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer"
- },
- {
-  "backers": [],
-  "company": "Amazon",
-  "first_seen": "2026-10-27T18:04:45Z",
-  "fit": 3,
-  "id": "amazon:10590290",
-  "location": "Seattle, Washington, USA",
-  "posted_at": "2026-10-27T00:00:00Z",
-  "score": 5,
-  "signal": 2,
-  "term": "Summer 2027",
-  "title": "Database Engineer Intern - Summer 2027",
-  "type": "bigtech",
-  "url": "https://www.amazon.jobs/en/jobs/10590290/database-engineer-intern-summer-2027"
  }
 ]
