@@ -2,6 +2,26 @@
  {
   "backers": [
    "Andreessen Horowitz",
+   "Bessemer Ventures",
+   "GV",
+   "Bessemer Venture Partners"
+  ],
+  "company": "Waymo",
+  "first_seen": "2026-12-08T20:38:12Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Vb",
+  "location": "Mountain View, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Machine Learning Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Vb"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
    "Sequoia Capital",
    "CRV"
   ],
@@ -8013,22 +8033,5 @@
   "title": "Security Consulting Engineer I Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/Zg"
- },
- {
-  "backers": [
-   "Sequoia Capital"
-  ],
-  "company": "Domino Data Lab",
-  "first_seen": "2026-10-29T17:25:16Z",
-  "fit": 2,
-  "id": "url:app.careerpuck.com/job-board/domino-data-lab/job/7992534",
-  "location": "New York City, New York",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "2027",
-  "title": "Forward Deployed Engineer, Intern - Campus Recruiting 2027",
-  "type": "startup",
-  "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992534"
  }
 ]
