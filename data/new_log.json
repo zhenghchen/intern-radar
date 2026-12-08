@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Accel"
+  ],
+  "company": "LinkedIn",
+  "first_seen": "2026-12-08T21:29:44Z",
+  "fit": 1,
+  "id": "sr:744000166069249",
+  "location": "Sunnyvale, CA, US",
+  "posted_at": "2026-12-08T21:25:38Z",
+  "score": 4,
+  "signal": 3,
+  "term": "Summer 2027",
+  "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+  "type": "bigtech",
+  "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"
+ },
+ {
+  "backers": [
    "Andreessen Horowitz",
    "Bessemer Ventures",
    "GV",
@@ -8018,20 +8035,5 @@
   "title": "Intern - Software Engineer, Connectivity (NTD)",
   "type": "bigtech",
   "url": "https://careers.nintendo.com/?gh_jid=4472147009"
- },
- {
-  "backers": [],
-  "company": "Cisco",
-  "first_seen": "2026-10-29T18:07:02Z",
-  "fit": 1,
-  "id": "url:go.vansh.nyc/Zg",
-  "location": "Research Triangle Park, NC",
-  "posted_at": null,
-  "score": 3,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Security Consulting Engineer I Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/Zg"
  }
 ]
