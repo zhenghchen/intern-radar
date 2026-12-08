@@ -1,6 +1,51 @@
 [
  {
   "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-08T19:45:13Z",
+  "fit": 2,
+  "id": "amazon:10622148",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-08T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-08T19:45:13Z",
+  "fit": 2,
+  "id": "amazon:10622149",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-08T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-08T19:45:13Z",
+  "fit": 2,
+  "id": "amazon:10622153",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-08T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern"
+ },
+ {
+  "backers": [],
   "company": "MongoDB",
   "first_seen": "2026-12-08T13:56:50Z",
   "fit": 2,
@@ -7983,52 +8028,5 @@
   "title": "Software Quality Assurance Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/YA"
- },
- {
-  "backers": [],
-  "company": "HP Inc.",
-  "first_seen": "2026-10-29T02:12:02Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/Yz",
-  "location": "San Francisco, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Systems Intern, IQ",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/Yz"
- },
- {
-  "backers": [],
-  "company": "HP",
-  "first_seen": "2026-10-29T01:00:47Z",
-  "fit": 3,
-  "id": "wd:hp:uni4801",
-  "location": "San Francisco, California, United States of America",
-  "posted_at": "2026-10-29T01:00:47Z",
-  "score": 5,
-  "signal": 2,
-  "term": "",
-  "title": "Software Systems Intern",
-  "type": "bigtech",
-  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Intern_UNI4801-1"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "LinkedIn",
-  "first_seen": "2026-10-28T22:46:10Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/Y5",
-  "location": "Mountain View, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Software Engineer Intern, First Play",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/Y5"
  }
 ]
