@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Accel"
+  ],
+  "company": "LinkedIn",
+  "first_seen": "2026-12-08T22:09:45Z",
+  "fit": 1,
+  "id": "url:go.vansh.nyc/1Vf",
+  "location": "Sunnyvale, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Information Security Engineering Intern, Detection and Response",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Vf"
+ },
+ {
+  "backers": [
    "Andreessen Horowitz",
    "Sequoia Capital",
    "CRV"
@@ -8022,22 +8039,5 @@
   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
   "type": "bigtech",
   "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "DocuSign",
-  "first_seen": "2026-10-29T19:01:38Z",
-  "fit": 2,
-  "id": "url:careers.docusign.com/jobs/30597",
-  "location": "Seattle, Washington",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "",
-  "title": "Software Engineer Intern",
-  "type": "other",
-  "url": "https://careers.docusign.com/jobs/30597?lang=en-us"
  }
 ]
