@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-08T23:39:18Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1Vm",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1Vm"
+ },
+ {
+  "backers": [],
   "company": "Western Digital",
   "first_seen": "2026-12-08T23:29:21Z",
   "fit": -2,
@@ -8024,20 +8039,5 @@
   "title": "AI Systems Software Engineer Intern",
   "type": "bigtech",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-29T23:02:14Z",
-  "fit": 3,
-  "id": "wd:nvidia:jr2028607",
-  "location": "Redmond, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer 2027",
-  "title": "Compiler Software Engineer Intern",
-  "type": "bigtech",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607"
  }
 ]
