@@ -2,6 +2,25 @@
  {
   "backers": [
    "Andreessen Horowitz",
+   "Sequoia Capital",
+   "CRV"
+  ],
+  "company": "Mercury",
+  "first_seen": "2026-12-08T20:22:11Z",
+  "fit": 2,
+  "id": "gh:6284031004",
+  "location": "New York, NY or San Francisco, CA",
+  "posted_at": "2026-12-08T20:22:15Z",
+  "score": 6,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Software Engineering Intern - Summer 2027",
+  "type": "startup",
+  "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
    "Bessemer Ventures",
    "GV",
    "Bessemer Venture Partners"
@@ -8011,22 +8030,5 @@
   "title": "Forward Deployed Engineer, Intern - Campus Recruiting 2027",
   "type": "startup",
   "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992534"
- },
- {
-  "backers": [
-   "Sequoia Capital"
-  ],
-  "company": "Domino Data Lab",
-  "first_seen": "2026-10-29T17:25:16Z",
-  "fit": 2,
-  "id": "url:app.careerpuck.com/job-board/domino-data-lab/job/7992560",
-  "location": "New York City, New York",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "2027",
-  "title": "Software Engineer, Intern - Campus Recruiting 2027",
-  "type": "startup",
-  "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992560"
  }
 ]
