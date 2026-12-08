@@ -1,5 +1,25 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz",
+   "Bessemer Ventures",
+   "GV",
+   "Bessemer Venture Partners"
+  ],
+  "company": "Waymo",
+  "first_seen": "2026-12-08T20:04:54Z",
+  "fit": 2,
+  "id": "gh:8464008",
+  "location": "Mountain View, California",
+  "posted_at": "2026-12-08T20:02:42Z",
+  "score": 6,
+  "signal": 4,
+  "term": "2027",
+  "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+  "type": "bigtech",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+ },
+ {
   "backers": [],
   "company": "Amazon",
   "first_seen": "2026-12-08T19:50:13Z",
@@ -8008,25 +8028,5 @@
   "title": "Software Engineer, Intern - Campus Recruiting 2027",
   "type": "startup",
   "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992560"
- },
- {
-  "backers": [
-   "Andreessen Horowitz",
-   "Lightspeed",
-   "Thrive Capital",
-   "General Catalyst"
-  ],
-  "company": "Anduril Industries",
-  "first_seen": "2026-10-29T17:25:16Z",
-  "fit": 0,
-  "id": "gh:5278662007",
-  "location": "Santa Ana, California, United States",
-  "posted_at": "2026-10-28T20:44:48Z",
-  "score": 4,
-  "signal": 4,
-  "term": "Winter 2027",
-  "title": "Winter 2027 Library Science Co-op",
-  "type": "bigtech",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278662007?gh_jid=5278662007"
  }
 ]
