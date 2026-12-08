@@ -4,6 +4,23 @@
    "NEA"
   ],
   "company": "ByteDance",
+  "first_seen": "2026-12-08T03:00:46Z",
+  "fit": 4,
+  "id": "url:jobs.bytedance.com/en/position/7714139341548554501/detail",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+  "type": "bigtech",
+  "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail"
+ },
+ {
+  "backers": [
+   "NEA"
+  ],
+  "company": "ByteDance",
   "first_seen": "2026-12-08T02:15:41Z",
   "fit": 4,
   "id": "url:go.vansh.nyc/1UD",
@@ -8015,20 +8032,5 @@
   "title": "Software Engineer Intern (First Play)  - Summer 2027 (Mountain View, CA)",
   "type": "bigtech",
   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158394370"
- },
- {
-  "backers": [],
-  "company": "Amazon",
-  "first_seen": "2026-10-28T21:38:39Z",
-  "fit": 2,
-  "id": "amazon:10591833",
-  "location": "North Reading, Massachusetts, USA",
-  "posted_at": "2026-10-28T00:00:00Z",
-  "score": 4,
-  "signal": 2,
-  "term": "2027",
-  "title": "2027 Applied Science Internship - Robotics - United States",
-  "type": "bigtech",
-  "url": "https://www.amazon.jobs/en/jobs/10591833/2027-applied-science-internship-robotics-united-states"
  }
 ]
