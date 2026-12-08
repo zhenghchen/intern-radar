@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-08T23:54:06Z",
+  "fit": 0,
+  "id": "amazon:10623992",
+  "location": "Seattle, Washington, USA",
+  "posted_at": "2026-12-08T00:00:00Z",
+  "score": 2,
+  "signal": 2,
+  "term": "",
+  "title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-08T23:39:18Z",
   "fit": 2,
   "id": "url:go.vansh.nyc/1Vm",
@@ -8024,20 +8039,5 @@
   "title": "Compiler Software Engineer Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/102"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-29T23:02:14Z",
-  "fit": 4,
-  "id": "wd:nvidia:jr2027170",
-  "location": "Austin, TX",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer 2027",
-  "title": "AI Systems Software Engineer Intern",
-  "type": "bigtech",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170"
  }
 ]
