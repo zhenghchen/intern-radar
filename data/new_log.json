@@ -7,6 +7,26 @@
    "Bessemer Venture Partners"
   ],
   "company": "Waymo",
+  "first_seen": "2026-12-09T20:11:28Z",
+  "fit": 4,
+  "id": "url:go.vansh.nyc/1W7",
+  "location": "Mountain View, CA",
+  "posted_at": null,
+  "score": 8,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Infrastructure Software Engineer Intern, Simulation",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1W7"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
+   "Bessemer Ventures",
+   "GV",
+   "Bessemer Venture Partners"
+  ],
+  "company": "Waymo",
   "first_seen": "2026-12-09T19:38:50Z",
   "fit": 4,
   "id": "gh:8465430",
@@ -8027,22 +8047,5 @@
   "title": "AI Labs Summer Internship, Emerging Talent",
   "type": "bigtech",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "DocuSign",
-  "first_seen": "2026-10-30T15:43:07Z",
-  "fit": 2,
-  "id": "url:uscareers-docusign.icims.com/jobs/30597/software-engineer-intern/job",
-  "location": "Seattle, WA, USA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "",
-  "title": "Software Engineer Intern",
-  "type": "other",
-  "url": "https://uscareers-docusign.icims.com/jobs/30597/software-engineer-intern/job"
  }
 ]
