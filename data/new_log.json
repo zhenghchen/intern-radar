@@ -1,5 +1,35 @@
 [
  {
+  "backers": [],
+  "company": "Cisco",
+  "first_seen": "2026-12-09T23:36:10Z",
+  "fit": 3,
+  "id": "wd:cisco:2033704",
+  "location": "Fulton, Maryland, US",
+  "posted_at": "2026-12-09T23:36:11Z",
+  "score": 5,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer Data & AI I (Intern) – United States",
+  "type": "bigtech",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
+ },
+ {
+  "backers": [],
+  "company": "Cisco",
+  "first_seen": "2026-12-09T23:36:10Z",
+  "fit": 4,
+  "id": "wd:cisco:2033710",
+  "location": "2 Locations",
+  "posted_at": "2026-12-09T23:36:11Z",
+  "score": 6,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer Full Stack Backend I (Intern) – United States",
+  "type": "bigtech",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
+ },
+ {
   "backers": [
    "Andreessen Horowitz",
    "Bessemer Ventures",
@@ -8017,35 +8047,5 @@
   "title": "Intern - Software Engineer, Graphics (NTD)",
   "type": "bigtech",
   "url": "https://careers.nintendo.com/?gh_jid=4473550009"
- },
- {
-  "backers": [],
-  "company": "Salesforce",
-  "first_seen": "2026-10-30T18:13:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/10J",
-  "location": "San Francisco, CA; Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "AI Labs Intern, Emerging Talent",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/10J"
- },
- {
-  "backers": [],
-  "company": "Salesforce",
-  "first_seen": "2026-10-30T17:20:29Z",
-  "fit": 2,
-  "id": "wd:salesforce:jr366248",
-  "location": "2 Locations",
-  "posted_at": "2026-10-30T17:20:30Z",
-  "score": 4,
-  "signal": 2,
-  "term": "",
-  "title": "AI Labs Summer Internship, Emerging Talent",
-  "type": "bigtech",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248"
  }
 ]
