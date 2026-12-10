@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Accel"
+  ],
+  "company": "Celonis",
+  "first_seen": "2026-12-10T21:38:04Z",
+  "fit": 2,
+  "id": "gh:8225282003",
+  "location": "New York, US, New York",
+  "posted_at": "2026-12-10T21:37:52Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+  "type": "startup",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003"
+ },
+ {
   "backers": [],
   "company": "Salesforce",
   "first_seen": "2026-12-10T17:11:47Z",
@@ -8030,20 +8047,5 @@
   "title": "Enterprise Platform Technical Marketing Engineer Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/12a"
- },
- {
-  "backers": [],
-  "company": "Nintendo",
-  "first_seen": "2026-10-31T02:17:28Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/121",
-  "location": "Redmond, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Graphics",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/121"
  }
 ]
