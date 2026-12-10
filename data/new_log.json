@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Salesforce",
+  "first_seen": "2026-12-10T16:44:45Z",
+  "fit": 4,
+  "id": "wd:salesforce:jr364927",
+  "location": "2 Locations",
+  "posted_at": "2026-12-10T16:44:45Z",
+  "score": 6,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+  "type": "bigtech",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
+ },
+ {
+  "backers": [],
   "company": "Microsoft",
   "first_seen": "2026-12-10T01:02:13Z",
   "fit": 1,
@@ -8030,22 +8045,5 @@
   "title": "Intern - Software Engineer, Performance Tools (NTD)",
   "type": "bigtech",
   "url": "https://careers.nintendo.com/?gh_jid=4473568009"
- },
- {
-  "backers": [
-   "General Catalyst"
-  ],
-  "company": "Lila Sciences",
-  "first_seen": "2026-10-30T19:22:28Z",
-  "fit": 2,
-  "id": "gh:4469152009",
-  "location": "Cambridge, MA USA; San Francisco, CA USA",
-  "posted_at": "2026-10-30T19:22:34Z",
-  "score": 5,
-  "signal": 3,
-  "term": "Co-op",
-  "title": "Co-Op, AI-Driven Equation Discovery",
-  "type": "startup",
-  "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009"
  }
 ]
