@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "TikTok",
+  "first_seen": "2026-12-11T08:30:55Z",
+  "fit": 2,
+  "id": "url:lifeattiktok.com/search/7716921021072296245",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+  "type": "bigtech",
+  "url": "https://lifeattiktok.com/search/7716921021072296245"
+ },
+ {
+  "backers": [],
+  "company": "TikTok",
   "first_seen": "2026-12-11T04:08:52Z",
   "fit": 2,
   "id": "url:go.vansh.nyc/1XH",
@@ -8034,20 +8049,5 @@
   "title": "Developer and Performance Technology Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/12i"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-31T12:15:28Z",
-  "fit": 0,
-  "id": "url:go.vansh.nyc/12h",
-  "location": "Santa Clara, CA",
-  "posted_at": null,
-  "score": 2,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Autonomous Vehicles and Robotics Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/12h"
  }
 ]
