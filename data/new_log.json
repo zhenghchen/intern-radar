@@ -1,5 +1,24 @@
 [
  {
+  "backers": [
+   "Initialized",
+   "DCVC",
+   "SV Angel"
+  ],
+  "company": "Rescale",
+  "first_seen": "2026-12-11T22:08:46Z",
+  "fit": 4,
+  "id": "url:go.vansh.nyc/1Yq",
+  "location": "Remote; United States",
+  "posted_at": null,
+  "score": 7,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Software Engineer Intern, Agent Platform",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/1Yq"
+ },
+ {
   "backers": [],
   "company": "Amazon (AWS)",
   "first_seen": "2026-12-11T21:20:45Z",
@@ -8037,22 +8056,5 @@
   "title": "Software Engineering Intern",
   "type": "startup",
   "url": "https://go.vansh.nyc/12L"
- },
- {
-  "backers": [
-   "Accel"
-  ],
-  "company": "Arista Networks",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12B",
-  "location": "Remote; United States",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Software Engineer Intern, C/C++",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12B"
  }
 ]
