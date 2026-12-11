@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Genentech",
+  "first_seen": "2026-12-11T18:47:16Z",
+  "fit": 0,
+  "id": "wd:roche:202612-131033",
+  "location": "South San Francisco",
+  "posted_at": "2026-12-11T18:47:16Z",
+  "score": 2,
+  "signal": 2,
+  "term": "2027",
+  "title": "2027 Summer Intern - CS-CoE CBM-Ophthamology",
+  "type": "bigtech",
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CS-CoE-CBM-Ophthamology_202612-131033-1"
+ },
+ {
   "backers": [
    "Initialized",
    "DCVC",
@@ -8039,20 +8054,5 @@
   "title": "Software Engineer Intern, Performance Tools",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/12q"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-31T12:15:28Z",
-  "fit": 0,
-  "id": "url:go.vansh.nyc/12j",
-  "location": "Santa Clara, CA",
-  "posted_at": null,
-  "score": 2,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Deep Learning Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/12j"
  }
 ]
