@@ -1,5 +1,25 @@
 [
  {
+  "backers": [
+   "Initialized",
+   "DCVC",
+   "Y Combinator",
+   "SV Angel"
+  ],
+  "company": "Rescale",
+  "first_seen": "2026-12-11T17:21:33Z",
+  "fit": 4,
+  "id": "ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f",
+  "location": "Remote (United States); Remote",
+  "posted_at": "2026-12-11T17:18:04Z",
+  "score": 7,
+  "signal": 3,
+  "term": "",
+  "title": "Intern - Software Engineer, Agent Platform",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"
+ },
+ {
   "backers": [],
   "company": "TikTok",
   "first_seen": "2026-12-11T08:30:55Z",
@@ -8034,20 +8054,5 @@
   "title": "Deep Learning Intern",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/12j"
- },
- {
-  "backers": [],
-  "company": "NVIDIA",
-  "first_seen": "2026-10-31T12:15:28Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/12i",
-  "location": "Santa Clara, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Spring",
-  "title": "Developer and Performance Technology Intern",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/12i"
  }
 ]
