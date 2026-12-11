@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Amazon (AWS)",
+  "first_seen": "2026-12-11T21:20:45Z",
+  "fit": 1,
+  "id": "amazon:10627155",
+  "location": "Arlington, Virginia, USA",
+  "posted_at": "2026-12-11T00:00:00Z",
+  "score": 3,
+  "signal": 2,
+  "term": "",
+  "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services"
+ },
+ {
+  "backers": [],
   "company": "Genentech",
   "first_seen": "2026-12-11T18:47:16Z",
   "fit": 0,
@@ -8039,20 +8054,5 @@
   "title": "Software Engineer Intern, C/C++",
   "type": "startup",
   "url": "https://go.vansh.nyc/12B"
- },
- {
-  "backers": [],
-  "company": "Nintendo",
-  "first_seen": "2026-10-31T20:16:48Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/12q",
-  "location": "Redmond, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Performance Tools",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/12q"
  }
 ]
