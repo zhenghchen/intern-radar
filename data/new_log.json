@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-12T02:59:54Z",
+  "fit": 2,
+  "id": "url:tesla.com/careers/search/job/292724",
+  "location": "Fremont, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Product Engineer Intern - Applications Engineering",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/292724"
+ },
+ {
   "backers": [
    "Initialized",
    "DCVC",
@@ -8039,22 +8054,5 @@
   "title": "Engineering Intern, AI Consulting Associate Program (AI CAP)",
   "type": "startup",
   "url": "https://go.vansh.nyc/12O"
- },
- {
-  "backers": [
-   "Andreessen Horowitz"
-  ],
-  "company": "Cowboy Space",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12L",
-  "location": "San Carlos, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Software Engineering Intern",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12L"
  }
 ]
