@@ -974,6 +974,9 @@
    "name": "Peec",
    "src": "common crawl"
   },
+  "Pelico": {
+   "name": "Pelico"
+  },
   "Perchwell": {
    "name": "Perchwell"
   },
@@ -39670,6 +39673,9 @@
   "echodynecorp": {
    "name": "Echodyne"
   },
+  "echodyneinternships": {
+   "name": "Echodyne"
+  },
   "ecjobb": {
    "name": "CarGurus"
   },
@@ -49021,7 +49027,7 @@
   "sila": {
    "hq": null,
    "name": "Sila",
-   "one_liner": "Agentic Messenger",
+   "one_liner": "",
    "team_size": 2,
    "yc": "Winter 2026"
   },
@@ -50304,7 +50310,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-11T02:51:58Z",
+ "updated": "2026-12-12T02:27:40Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53025,7 +53031,7 @@
    ],
    "name": "Airtime",
    "stage": "Growth",
-   "team_size": 49,
+   "team_size": 47,
    "vcs": [
     "GV",
     "Sequoia Capital"
@@ -53882,12 +53888,13 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Enterprise Software",
+    "Productivity",
+    "SaaS"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 425,
+   "team_size": 7,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -54294,6 +54301,7 @@
     "Technology"
    ],
    "name": "Ambient",
+   "stage": "Series C",
    "vcs": [
     "SV Angel"
    ]
@@ -56554,11 +56562,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -57906,7 +57914,7 @@
     "Software"
    ],
    "name": "Aven",
-   "stage": "Series E",
+   "stage": "Other",
    "vcs": [
     "Notable Capital"
    ]
@@ -58785,7 +58793,7 @@
     "Biotech/Pharma"
    ],
    "name": "Benchling",
-   "stage": "series_f",
+   "stage": "Growth",
    "team_size": 801,
    "vcs": [
     "Thrive Capital",
@@ -64970,11 +64978,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI"
+    "AI",
+    "Insurance"
    ],
    "name": "Corridor",
-   "stage": "Series A",
-   "team_size": 35,
+   "stage": "Seed funded",
+   "team_size": 13,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -64988,11 +64997,13 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Productivity"
+    "Enterprise Software",
+    "Marketing and Advertising",
+    "SaaS"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 112,
+   "team_size": 17,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -66420,11 +66431,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67234,7 +67246,7 @@
    ],
    "name": "Digits",
    "stage": "Growth",
-   "team_size": 87,
+   "team_size": 89,
    "vcs": [
     "GV"
    ]
@@ -67787,7 +67799,8 @@
   "dream": {
    "investors": [
     "Bain Capital",
-    "Bain Ventures"
+    "Bain Ventures",
+    "TechAviv"
    ],
    "markets": [
     "Computer & Network Security",
@@ -67795,7 +67808,7 @@
    ],
    "name": "Dream",
    "stage": "Growth",
-   "team_size": 182,
+   "team_size": 401,
    "vcs": [
     "Bain Capital Ventures"
    ]
@@ -70823,11 +70836,13 @@
    ],
    "markets": [
     "Blockchain",
-    "Computer & Network Security"
+    "Security",
+    "Wallet",
+    "Web3"
    ],
    "name": "Fireblocks",
-   "stage": "Growth",
-   "team_size": 968,
+   "stage": "Series A",
+   "team_size": 347,
    "vcs": [
     "Sequoia Capital",
     "First Round Capital"
@@ -71978,7 +71993,7 @@
    ],
    "name": "Freed",
    "stage": "Series A",
-   "team_size": 145,
+   "team_size": 132,
    "vcs": [
     "Sequoia Capital"
    ]
@@ -73440,7 +73455,7 @@
    ],
    "name": "Grafana Labs",
    "stage": "Growth",
-   "team_size": 1909,
+   "team_size": 1974,
    "vcs": [
     "Lightspeed",
     "Sequoia Capital"
@@ -73648,10 +73663,10 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -76856,7 +76871,8 @@
    "investors": [
     "Prospect",
     "Sequoia Capital",
-    "TechAviv"
+    "TechAviv",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Cybersecurity",
@@ -77818,7 +77834,7 @@
     "Video Games"
    ],
    "name": "k-ID",
-   "stage": "Series A",
+   "stage": "Venture",
    "team_size": 50,
    "vcs": [
     "Lightspeed",
@@ -79375,11 +79391,12 @@
     "Contrary"
    ],
    "markets": [
-    "Telecommunications"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Lightyear",
-   "stage": "Growth",
-   "team_size": 75,
+   "stage": "Series A",
+   "team_size": 95,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -80329,6 +80346,14 @@
    "team_size": 33,
    "vcs": [
     "Union Square Ventures"
+   ]
+  },
+  "lyellimmunopharma": {
+   "investors": [],
+   "name": "Lyell Immunopharma",
+   "stage": "ipo",
+   "vcs": [
+    "8VC"
    ]
   },
   "lyft": {
@@ -87110,7 +87135,8 @@
   "oyo": {
    "investors": [
     "Lightspeed",
-    "Sequoia Capital India"
+    "Sequoia Capital India",
+    "SoftBank Vision Fund"
    ],
    "markets": [
     "Leisure, Travel & Tourism"
@@ -88147,6 +88173,14 @@
    "team_size": 12,
    "vcs": [
     "GV"
+   ]
+  },
+  "pelico": {
+   "investors": [],
+   "name": "Pelico",
+   "stage": "series_unknown",
+   "vcs": [
+    "General Catalyst"
    ]
   },
   "pendo": {
@@ -91914,7 +91948,7 @@
    ],
    "name": "Remote",
    "stage": "Growth",
-   "team_size": 20853,
+   "team_size": 21041,
    "vcs": [
     "Sequoia Capital",
     "General Catalyst",
@@ -94589,11 +94623,12 @@
     "GV"
    ],
    "markets": [
-    "Consumer"
+    "Consumer Services",
+    "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
    "stage": "Growth",
-   "team_size": 120,
+   "team_size": 160,
    "vcs": [
     "Sequoia Capital",
     "GV",
@@ -95643,7 +95678,7 @@
     "Research"
    ],
    "name": "Skild AI",
-   "stage": "series_c",
+   "stage": "Growth",
    "team_size": 78,
    "vcs": [
     "Felicis",
@@ -97731,6 +97766,7 @@
    ],
    "name": "Stipple Bio",
    "stage": "Seed funded",
+   "team_size": 20,
    "vcs": [
     "GV"
    ]
@@ -98235,7 +98271,8 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Renewables & Environment"
+    "AI",
+    "Automation & Robotics"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -99755,7 +99792,8 @@
   },
   "terrasecurity": {
    "investors": [
-    "Felicis"
+    "Felicis",
+    "TechAviv"
    ],
    "markets": [
     "AI",
@@ -99763,7 +99801,7 @@
    ],
    "name": "Terra Security",
    "stage": "Series A",
-   "team_size": 58,
+   "team_size": 91,
    "vcs": [
     "Felicis"
    ]
@@ -101837,7 +101875,8 @@
   "unframeai": {
    "investors": [
     "Bessemer Ventures",
-    "Highland Europe"
+    "Highland Europe",
+    "TechAviv"
    ],
    "markets": [
     "AI",
@@ -104615,14 +104654,15 @@
   "wonderful": {
    "investors": [
     "Bessemer Ventures",
-    "IVP"
+    "IVP",
+    "TechAviv"
    ],
    "markets": [
     "AI"
    ],
    "name": "Wonderful",
    "stage": "Growth",
-   "team_size": 790,
+   "team_size": 950,
    "vcs": [
     "Bessemer Venture Partners"
    ]
@@ -107768,6 +107808,9 @@
   },
   "dukeenergy.wd1.myworkdayjobs.com|dukeenergy|search": {
    "name": "Duke Energy"
+  },
+  "dulyhealthandcare.wd1.myworkdayjobs.com|dulyhealthandcare|Duly": {
+   "name": "Duly Health and Care"
   },
   "dutchbros.wd1.myworkdayjobs.com|dutchbros|DBShops": {
    "name": "Dutch Bros"
@@ -111044,6 +111087,9 @@
   },
   "theclaremontcolleges.wd1.myworkdayjobs.com|theclaremontcolleges|CMC_Staff": {
    "name": "Claremont McKenna College"
+  },
+  "theclearinghouse.wd108.myworkdayjobs.com|theclearinghouse|TheClearingHouse": {
+   "name": "The Clearing House"
   },
   "thecsp.wd5.myworkdayjobs.com|thecsp|CSP": {
    "name": "The Composites Solution Partner (CSP)"
@@ -114972,7 +115018,7 @@
    "hit": null
   },
   "clickpad": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "clickpe": {
@@ -116412,7 +116458,7 @@
    "hit": "ashby:duffel"
   },
   "dukesell": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "duplo": {
@@ -116860,7 +116906,7 @@
    "hit": null
   },
   "ernd": {
-   "at": "2026-11-27T18:55:59Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "erudifi": {
@@ -117364,7 +117410,7 @@
    "hit": "ashby:fleetworks"
   },
   "fleety": {
-   "at": "2026-11-27T18:55:59Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "fleetzero": {
@@ -117864,7 +117910,7 @@
    "hit": null
   },
   "general-aviation-company": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "general-context-labs": {
@@ -119424,7 +119470,7 @@
    "hit": null
   },
   "jinko": {
-   "at": "2026-11-27T18:55:59Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "jitter": {
@@ -122108,7 +122154,7 @@
    "hit": null
   },
   "nuum-robotics": {
-   "at": "2026-11-27T18:56:02Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "nuvocargo": {
@@ -122644,7 +122690,7 @@
    "hit": null
   },
   "orikata-bio-pbc": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "ornadyne": {
@@ -122732,7 +122778,7 @@
    "hit": null
   },
   "outworld-labs": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:41Z",
    "hit": null
   },
   "overdrive-health": {
@@ -125000,7 +125046,7 @@
    "hit": null
   },
   "routant": {
-   "at": "2026-11-27T18:55:59Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "routerplus": {
@@ -126956,7 +127002,7 @@
    "hit": null
   },
   "tago-health": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:41Z",
    "hit": null
   },
   "tagsafe": {
@@ -128620,7 +128666,7 @@
    "hit": null
   },
   "volaren": {
-   "at": "2026-11-27T18:56:00Z",
+   "at": "2026-12-12T02:26:40Z",
    "hit": null
   },
   "volaren-inc": {
