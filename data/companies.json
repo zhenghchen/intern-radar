@@ -2954,7 +2954,7 @@
   "boom": {
    "hq": "Denver, CO, USA; Englewood, CO, USA",
    "name": "Boom",
-   "one_liner": "Economically and environmentally sustainable supersonic travel",
+   "one_liner": "Supersonic passenger airliners and supersonic power turbines ",
    "team_size": 227,
    "yc": "Winter 2016"
   },
@@ -3247,7 +3247,7 @@
   "candidhealth": {
    "hq": "San Francisco, CA, USA",
    "name": "Candid Health",
-   "one_liner": "The autonomous revenue cycle management platform.",
+   "one_liner": "The autonomous revenue cycle management platform that eliminates work.",
    "team_size": 200,
    "yc": "Winter 2020"
   },
@@ -4331,10 +4331,10 @@
    "src": "common crawl"
   },
   "curri": {
-   "hq": "Los Angeles, CA, USA",
+   "hq": "Ventura, CA, USA",
    "name": "Curri",
-   "one_liner": "Construction & industrial logistics platform.",
-   "team_size": 104,
+   "one_liner": "Moving the world's goods with speed, intelligence, and trust.",
+   "team_size": 300,
    "yc": "Summer 2019"
   },
   "cursor": {
@@ -4732,7 +4732,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "d_model",
    "one_liner": "Look inside the model",
-   "team_size": 20,
+   "team_size": 30,
    "yc": "Summer 2024"
   },
   "docebo": {
@@ -5461,7 +5461,7 @@
    "hq": "New York City, NY, USA",
    "name": "Fernstone",
    "one_liner": "AI-native insurance brokerage. ",
-   "team_size": 5,
+   "team_size": 7,
    "yc": "Fall 2025"
   },
   "ferocia": {
@@ -5567,8 +5567,8 @@
   "firecrawl": {
    "hq": "San Francisco, CA, USA",
    "name": "Firecrawl",
-   "one_liner": "Building the library for superintelligence.",
-   "team_size": 3,
+   "one_liner": "The open knowledge economy for AI.",
+   "team_size": 46,
    "yc": "Summer 2022"
   },
   "firetiger": {
@@ -6795,8 +6795,8 @@
   "hightouch": {
    "hq": "San Francisco, CA, USA",
    "name": "Hightouch",
-   "one_liner": "The leading Composable CDP and AI Decisioning platform",
-   "team_size": 200,
+   "one_liner": "The AI harness for marketing",
+   "team_size": 800,
    "yc": "Summer 2019"
   },
   "hiive": {
@@ -7218,7 +7218,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Infisical",
    "one_liner": "Security infrastructure for developers and agents",
-   "team_size": 70,
+   "team_size": 85,
    "yc": "Winter 2023"
   },
   "inflectionio": {
@@ -7304,8 +7304,12 @@
    "name": "Integrate"
   },
   "intelligence": {
+   "hq": "San Francisco, CA, USA",
    "name": "Intelligence",
-   "src": "common crawl"
+   "one_liner": "Bringing humanity to intelligence. Creators of DesignArena.",
+   "src": "common crawl",
+   "team_size": 10,
+   "yc": "Summer 2025"
   },
   "interface": {
    "name": "Interface",
@@ -11197,7 +11201,7 @@
    "name": "Render",
    "one_liner": "AI CMO that puts marketing on autopilot",
    "src": "common crawl",
-   "team_size": 3,
+   "team_size": 4,
    "yc": "Winter 2027"
   },
   "repeatbuilders": {
@@ -11462,7 +11466,7 @@
   "salient": {
    "hq": "San Francisco, CA, USA",
    "name": "Salient",
-   "one_liner": "AI Servicing for Auto Lenders",
+   "one_liner": "AI Servicing for Lenders",
    "team_size": 40,
    "yc": "Winter 2023"
   },
@@ -12040,8 +12044,8 @@
   "stepful": {
    "hq": "New York City, NY, USA",
    "name": "Stepful",
-   "one_liner": "Online Training for Healthcare Jobs",
-   "team_size": 100,
+   "one_liner": "Healthcare Workforce Training System",
+   "team_size": 120,
    "yc": "Summer 2021"
   },
   "stilta": {
@@ -12192,7 +12196,7 @@
   "sygaldry-technologies": {
    "hq": "Ann Arbor, MI, USA",
    "name": "Sygaldry Technologies",
-   "one_liner": "quantum-accelerated AI servers",
+   "one_liner": "quantum-powered AI servers",
    "src": "common crawl",
    "team_size": null,
    "yc": "Spring 2025"
@@ -12245,7 +12249,7 @@
    "name": "Takt"
   },
   "taktile": {
-   "hq": "Berlin, Berlin, Germany",
+   "hq": "New York City, NY, USA",
    "name": "Taktile",
    "one_liner": "Taktile is the Agentic Decision Platform for banking and insurance.",
    "team_size": 150,
@@ -12328,8 +12332,8 @@
   "tennr": {
    "hq": "New York City, NY, USA",
    "name": "Tennr",
-   "one_liner": "Fast, Transparent Patient Experiences",
-   "team_size": 205,
+   "one_liner": "Frictionless patient flow",
+   "team_size": 302,
    "yc": "Winter 2023"
   },
   "tenor": {
@@ -12830,7 +12834,7 @@
   "vapi": {
    "hq": "San Francisco, CA, USA",
    "name": "Vapi",
-   "one_liner": "Voice AI for developers.",
+   "one_liner": "Agents for CX",
    "team_size": 50,
    "yc": "Winter 2021"
   },
@@ -35807,8 +35811,8 @@
   "alpaca": {
    "hq": "San Francisco, CA, USA; San Mateo, CA, USA; Remote",
    "name": "Alpaca",
-   "one_liner": "API-first stock and crypto brokerage platform",
-   "team_size": 150,
+   "one_liner": "Agent-first brokerage and clearing infrastructure",
+   "team_size": 550,
    "yc": "Winter 2019"
   },
   "alpha9oncology": {
@@ -40952,8 +40956,8 @@
   "gusto": {
    "hq": "San Francisco, CA, USA",
    "name": "Gusto",
-   "one_liner": "Provides growing businesses with everything to take care of their team",
-   "team_size": 2400,
+   "one_liner": "Growing the small business economy with technology and heart",
+   "team_size": 3000,
    "yc": "Winter 2012"
   },
   "gyde": {
@@ -41664,7 +41668,7 @@
    "hq": "Los Angeles, CA, USA",
    "name": "Inversion Space",
    "one_liner": "Turning space into a transportation layer for Earth",
-   "team_size": 28,
+   "team_size": 100,
    "yc": "Summer 2021"
   },
   "invisibletech": {
@@ -50310,7 +50314,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-12T02:27:40Z",
+ "updated": "2026-12-13T01:13:39Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53420,7 +53424,7 @@
     "Fintech"
    ],
    "name": "Aleph",
-   "stage": "Growth",
+   "stage": "series_b",
    "team_size": 107,
    "vcs": [
     "Khosla Ventures",
@@ -56562,11 +56566,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 113,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -58762,7 +58766,7 @@
     "Transportation"
    ],
    "name": "Bem",
-   "stage": "Seed",
+   "stage": "Series A",
    "vcs": [
     "Uncork Capital"
    ]
@@ -60234,13 +60238,12 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Consumer",
-    "Delivery Services",
-    "Transportation"
+    "Automotive",
+    "Climate"
    ],
    "name": "Bolt",
-   "stage": "Growth",
-   "team_size": 16357,
+   "stage": "Series A",
+   "team_size": 243,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -66431,12 +66434,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67273,11 +67275,12 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "AI"
+    "E-Learning",
+    "Education Management"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 65,
+   "team_size": 5,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -69808,6 +69811,16 @@
    "team_size": 248,
    "vcs": [
     "First Round Capital"
+   ]
+  },
+  "evolvtechnology": {
+   "investors": [],
+   "name": "Evolv Technology",
+   "stage": "ipo",
+   "vcs": [
+    "General Catalyst",
+    "Lux Capital",
+    "DCVC"
    ]
   },
   "evoxtherapeutics": {
@@ -73663,10 +73676,10 @@
     "GV"
    ],
    "markets": [
-    "Automotive",
-    "Mobility",
-    "Renewables & Environment",
-    "Transportation"
+    "Banking",
+    "Financial Services",
+    "Fintech",
+    "Payments"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -76583,7 +76596,7 @@
   "instana": {
    "investors": [],
    "name": "Instana",
-   "stage": "acquisition",
+   "stage": "series_unknown",
    "vcs": [
     "Accel"
    ]
@@ -77494,7 +77507,7 @@
     "Prediction Markets"
    ],
    "name": "Kalshi",
-   "stage": "Growth",
+   "stage": "Series A",
    "team_size": 661,
    "vcs": [
     "Sequoia Capital",
@@ -77834,7 +77847,7 @@
     "Video Games"
    ],
    "name": "k-ID",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 50,
    "vcs": [
     "Lightspeed",
@@ -86293,7 +86306,7 @@
    ],
    "name": "Operant AI",
    "stage": "Series A",
-   "team_size": 43,
+   "team_size": 40,
    "vcs": [
     "Felicis"
    ]
@@ -88832,12 +88845,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Fintech",
-    "SaaS"
+    "Computer Hardware",
+    "Telecommunications"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 447,
+   "team_size": 417,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -113658,7 +113671,7 @@
    "hit": null
   },
   "bayworks": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "bby": {
@@ -113699,6 +113712,10 @@
   },
   "beesafe-ai": {
    "at": "2026-12-06T17:51:16Z",
+   "hit": null
+  },
+  "before-health": {
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "beglaubigtde": {
@@ -116442,7 +116459,7 @@
    "hit": null
   },
   "dualizer": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "duckie": {
@@ -116450,7 +116467,7 @@
    "hit": null
   },
   "duet-machines": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "duffel": {
@@ -119218,7 +119235,7 @@
    "hit": null
   },
   "instabox": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:21Z",
    "hit": null
   },
   "instacrops": {
@@ -120322,7 +120339,7 @@
    "hit": null
   },
   "limnion": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "limrun": {
@@ -122714,7 +122731,7 @@
    "hit": null
   },
   "osmaura": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "osmind": {
@@ -124670,7 +124687,7 @@
    "hit": null
   },
   "repovive": {
-   "at": "2026-11-28T17:30:34Z",
+   "at": "2026-12-13T01:08:20Z",
    "hit": null
   },
   "reprompt": {
