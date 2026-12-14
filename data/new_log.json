@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz"
+  ],
+  "company": "Heron Power",
+  "first_seen": "2026-12-14T21:51:41Z",
+  "fit": 4,
+  "id": "ashby:heron-power:db650c10-6375-4fdf-a246-6e32f47c819f",
+  "location": "Scotts Valley",
+  "posted_at": "2026-12-14T21:46:27Z",
+  "score": 7,
+  "signal": 3,
+  "term": "",
+  "title": "Intern, Software Engineering, Connected Systems",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f"
+ },
+ {
   "backers": [],
   "company": "Salesforce",
   "first_seen": "2026-12-14T21:26:51Z",
@@ -8031,22 +8048,5 @@
   "title": "Data Acquisition Software Engineering Co-op",
   "type": "startup",
   "url": "https://go.vansh.nyc/13M"
- },
- {
-  "backers": [
-   "Khosla Ventures"
-  ],
-  "company": "Rhoda AI",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/13n",
-  "location": "Mountain View, CA",
-  "posted_at": null,
-  "score": 7,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Rhoda Platform",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/13n"
  }
 ]
