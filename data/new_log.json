@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Salesforce",
+  "first_seen": "2026-12-14T21:26:51Z",
+  "fit": 2,
+  "id": "wd:salesforce:jr372300",
+  "location": "New York - New York",
+  "posted_at": "2026-12-14T21:26:51Z",
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Summer 2027 Intern - AI Builder",
+  "type": "bigtech",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
+ },
+ {
+  "backers": [],
+  "company": "Salesforce",
   "first_seen": "2026-12-14T20:53:50Z",
   "fit": 2,
   "id": "wd:salesforce:jr372293",
@@ -8033,23 +8048,5 @@
   "title": "Software Engineer Intern, Rhoda Platform",
   "type": "startup",
   "url": "https://go.vansh.nyc/13n"
- },
- {
-  "backers": [
-   "Initialized",
-   "NEA"
-  ],
-  "company": "Patreon",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/13j",
-  "location": "New York, NY",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Software Engineering Intern",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/13j"
  }
 ]
