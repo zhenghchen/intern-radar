@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Salesforce",
+  "first_seen": "2026-12-14T22:11:43Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/209",
+  "location": "New York, NY",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "AI Builder Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/209"
+ },
+ {
   "backers": [
    "Andreessen Horowitz"
   ],
@@ -8031,22 +8046,5 @@
   "title": "Platform Software Engineering Co-op",
   "type": "startup",
   "url": "https://go.vansh.nyc/13N"
- },
- {
-  "backers": [
-   "Andreessen Horowitz"
-  ],
-  "company": "Zus Health",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/13M",
-  "location": "Boston, MA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Spring",
-  "title": "Data Acquisition Software Engineering Co-op",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/13M"
  }
 ]
