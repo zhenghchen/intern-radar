@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Salesforce",
+  "first_seen": "2026-12-14T20:53:50Z",
+  "fit": 2,
+  "id": "wd:salesforce:jr372293",
+  "location": "New York - New York",
+  "posted_at": "2026-12-14T20:53:50Z",
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Summer 2027 Intern - AI Builder",
+  "type": "bigtech",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1"
+ },
+ {
   "backers": [
    "Accel",
    "Andreessen Horowitz"
@@ -8036,23 +8051,5 @@
   "title": "Software Engineering Intern",
   "type": "startup",
   "url": "https://go.vansh.nyc/13j"
- },
- {
-  "backers": [
-   "Andreessen Horowitz",
-   "Felicis"
-  ],
-  "company": "Genesis Molecular AI",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12U",
-  "location": "San Mateo, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Software Engineer Intern",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12U"
  }
 ]
