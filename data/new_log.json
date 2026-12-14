@@ -1,5 +1,35 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-14T23:29:05Z",
+  "fit": 1,
+  "id": "url:tesla.com/careers/search/job/292993",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 3,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Content Integration Engineer Intern - Vehicle Firmware",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/292993"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-14T23:29:05Z",
+  "fit": 4,
+  "id": "url:tesla.com/careers/search/job/283996",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Embedded Software Engineer Intern - High Voltage Systems",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/283996"
+ },
+ {
   "backers": [
    "Andreessen Horowitz"
   ],
@@ -8014,37 +8044,5 @@
   "title": "Machine Learning Engineer Intern, AML-Engine-Orchestration",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/144"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/143",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Global Traffic Architecture",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/143"
- },
- {
-  "backers": [],
-  "company": "Microsoft",
-  "first_seen": "2026-11-01T07:08:19Z",
-  "fit": 3,
-  "id": "ef:apply.careers.microsoft.com:1970393556922930",
-  "location": "United States, Washington, Redmond",
-  "posted_at": "2026-11-01T07:00:00Z",
-  "score": 5,
-  "signal": 2,
-  "term": "",
-  "title": "Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
-  "type": "bigtech",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556922930"
  }
 ]
