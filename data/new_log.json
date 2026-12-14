@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz"
+  ],
+  "company": "Heron Power",
+  "first_seen": "2026-12-14T22:43:25Z",
+  "fit": 4,
+  "id": "url:go.vansh.nyc/20f",
+  "location": "Scotts Valley, CA",
+  "posted_at": null,
+  "score": 7,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Software Engineering Intern, Connected Systems",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/20f"
+ },
+ {
   "backers": [],
   "company": "Salesforce",
   "first_seen": "2026-12-14T22:11:43Z",
@@ -8029,22 +8046,5 @@
   "title": "Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
   "type": "bigtech",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922930"
- },
- {
-  "backers": [
-   "Andreessen Horowitz"
-  ],
-  "company": "Zus Health",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/13N",
-  "location": "Boston, MA",
-  "posted_at": null,
-  "score": 7,
-  "signal": 3,
-  "term": "Winter",
-  "title": "Platform Software Engineering Co-op",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/13N"
  }
 ]
