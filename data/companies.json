@@ -6523,7 +6523,7 @@
   "haladir": {
    "hq": "San Francisco, CA, USA",
    "name": "Haladir",
-   "one_liner": "Operational Intelligence for Global Logistics",
+   "one_liner": "Deploying Frontier AI Into the Core of Global Logistics",
    "team_size": 4,
    "yc": "Winter 2026"
   },
@@ -12802,7 +12802,7 @@
   "valkai": {
    "hq": "New York City, NY, USA",
    "name": "Valkai",
-   "one_liner": "Valkai is an AI-powered workspace designed for life sciences teams",
+   "one_liner": "Valkai builds agent systems for the life sciences",
    "src": "common crawl",
    "team_size": 17,
    "yc": "Winter 2025"
@@ -38561,7 +38561,7 @@
   "checkr": {
    "hq": "San Francisco, CA, USA",
    "name": "Checkr",
-   "one_liner": "People infrastructure for the future of work",
+   "one_liner": "The data platform to verify identity and credentials",
    "team_size": 800,
    "yc": "Summer 2014"
   },
@@ -50314,7 +50314,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-13T01:13:39Z",
+ "updated": "2026-12-14T01:02:21Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51081,7 +51081,7 @@
     "Wearables"
    ],
    "name": "Aatmunn",
-   "stage": "Other",
+   "stage": "Private Equity",
    "vcs": [
     "General Catalyst"
    ]
@@ -51165,13 +51165,18 @@
   "abbycare": {
    "investors": [],
    "markets": [
+    "Artificial Intelligence (AI)",
+    "Data & Analytics",
     "Educational and Training Services (B2C)",
     "Health Care",
     "Home Health Care",
     "Medical",
-    "Other Healthcare Services"
+    "Other Healthcare Services",
+    "Science and Engineering",
+    "Software"
    ],
    "name": "Abby Care",
+   "stage": "Series C",
    "vcs": [
     "Thrive Capital",
     "Khosla Ventures"
@@ -52572,21 +52577,18 @@
   "agora": {
    "investors": [],
    "markets": [
-    "B2B",
-    "Business Intelligence",
-    "Data Management",
-    "Enterprise Software",
+    "Financial Exchanges",
     "Financial Services",
+    "Financial Software",
     "Fintech",
     "Information Technology",
-    "PropTech",
-    "Real Estate",
-    "Real Estate Investment",
+    "Lending and Investments",
+    "Other Financial Services",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series B",
+   "stage": "Series A",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -55679,18 +55681,17 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Application Software",
-    "Financial Management",
-    "Financial Services",
-    "Financial Software",
-    "Fintech",
-    "Funding Platform",
-    "Lending and Investments",
-    "Other Financial Services",
-    "Platform",
-    "SaaS",
-    "Software",
-    "Specialized Finance"
+    "Boating",
+    "Electric Vehicles",
+    "Industrial",
+    "Manufacturing",
+    "Manufacturing & Industrial",
+    "Marine",
+    "Marine Transportation",
+    "Sports",
+    "Transportation",
+    "Transportation, Logistics, Supply Chain and Storage",
+    "Water Transportation"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -55987,7 +55988,7 @@
     "Software Development Applications"
    ],
    "name": "ardent",
-   "stage": "Pre Seed",
+   "stage": "Other",
    "vcs": [
     "Uncork Capital"
    ]
@@ -56566,11 +56567,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -60238,11 +60239,12 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Automotive",
-    "Climate"
+    "Consumer",
+    "Delivery Services",
+    "Transportation"
    ],
    "name": "Bolt",
-   "stage": "Series A",
+   "stage": "Growth",
    "team_size": 243,
    "vcs": [
     "Union Square Ventures",
@@ -73676,10 +73678,10 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -78855,13 +78857,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Climate",
-    "Energy Transition",
-    "Renewables & Environment"
+    "Enterprise Software",
+    "Retail",
+    "SaaS"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 111,
+   "team_size": 408,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -79404,12 +79406,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -88845,12 +88846,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Computer Hardware",
-    "Telecommunications"
+    "Fintech",
+    "SaaS"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 417,
+   "team_size": 447,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -89825,6 +89826,14 @@
    "team_size": 3292,
    "vcs": [
     "Bain Capital Ventures"
+   ]
+  },
+  "powerus": {
+   "investors": [],
+   "name": "PowerUs",
+   "stage": "series_a",
+   "vcs": [
+    "General Catalyst"
    ]
   },
   "pramaanalabs": {
@@ -98284,8 +98293,7 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -100674,7 +100682,7 @@
     "AI"
    ],
    "name": "Town",
-   "stage": "Venture",
+   "stage": "Series A",
    "vcs": [
     "First Round Capital",
     "Andreessen Horowitz"
@@ -112287,7 +112295,7 @@
    "hit": null
   },
   "agi-deployment-company": {
-   "at": "2026-11-29T17:46:32Z",
+   "at": "2026-12-14T00:51:42Z",
    "hit": null
   },
   "agilemd": {
@@ -113863,7 +113871,7 @@
    "hit": null
   },
   "biomes": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:42Z",
    "hit": null
   },
   "biorender": {
@@ -115275,7 +115283,7 @@
    "hit": null
   },
   "colony": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:41Z",
    "hit": null
   },
   "coloop": {
@@ -115527,7 +115535,7 @@
    "hit": null
   },
   "corgi": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:41Z",
    "hit": null
   },
   "corgi-insurance": {
@@ -116570,6 +116578,10 @@
    "at": "2026-12-06T17:51:17Z",
    "hit": null
   },
+  "edenhq": {
+   "at": "2026-12-14T00:51:44Z",
+   "hit": null
+  },
   "edexia": {
    "at": "2026-12-05T18:02:12Z",
    "hit": null
@@ -116815,7 +116827,7 @@
    "hit": null
   },
   "enhanced-radar": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:43Z",
    "hit": null
   },
   "enjamb-labs": {
@@ -126431,7 +126443,7 @@
    "hit": null
   },
   "standard-gaussian": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:41Z",
    "hit": null
   },
   "standard-machines": {
@@ -126999,7 +127011,7 @@
    "hit": null
   },
   "taanai": {
-   "at": "2026-11-29T17:46:26Z",
+   "at": "2026-12-14T00:51:41Z",
    "hit": null
   },
   "tab": {
