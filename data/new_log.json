@@ -1,6 +1,24 @@
 [
  {
   "backers": [
+   "Accel",
+   "Andreessen Horowitz"
+  ],
+  "company": "Skydio",
+  "first_seen": "2026-12-14T19:01:51Z",
+  "fit": 2,
+  "id": "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
+  "location": "San Mateo, California, United States; Remote",
+  "posted_at": "2026-12-14T19:01:34Z",
+  "score": 6,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Wireless Software Engineer Intern - Summer 2027",
+  "type": "bigtech",
+  "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"
+ },
+ {
+  "backers": [
    "Lightspeed"
   ],
   "company": "Intel",
@@ -8035,23 +8053,5 @@
   "title": "Member of Technical Staff Intern",
   "type": "startup",
   "url": "https://go.vansh.nyc/12Q"
- },
- {
-  "backers": [
-   "Accel",
-   "Insight Partners"
-  ],
-  "company": "DriveWealth",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12P",
-  "location": "Chicago, IL",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Product Owner Intern, AI Consulting Associate Program (AI CAP)",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12P"
  }
 ]
