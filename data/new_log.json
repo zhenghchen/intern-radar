@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Intel",
+  "first_seen": "2026-12-14T18:35:41Z",
+  "fit": 2,
+  "id": "wd:intel:jr0290009",
+  "location": "US, Oregon, Hillsboro",
+  "posted_at": "2026-12-14T18:35:42Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Software Engineer Undergraduate Intern",
+  "type": "bigtech",
+  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-12T02:59:54Z",
@@ -8036,23 +8053,5 @@
   "title": "Product Owner Intern, AI Consulting Associate Program (AI CAP)",
   "type": "startup",
   "url": "https://go.vansh.nyc/12P"
- },
- {
-  "backers": [
-   "Accel",
-   "Insight Partners"
-  ],
-  "company": "DriveWealth",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12O",
-  "location": "Chicago, IL",
-  "posted_at": null,
-  "score": 6,
-  "signal": 4,
-  "term": "Summer",
-  "title": "Engineering Intern, AI Consulting Associate Program (AI CAP)",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12O"
  }
 ]
