@@ -5,6 +5,24 @@
    "Andreessen Horowitz"
   ],
   "company": "Skydio",
+  "first_seen": "2026-12-14T19:42:08Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/1ZW",
+  "location": "San Mateo, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Wireless Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/1ZW"
+ },
+ {
+  "backers": [
+   "Accel",
+   "Andreessen Horowitz"
+  ],
+  "company": "Skydio",
   "first_seen": "2026-12-14T19:01:51Z",
   "fit": 2,
   "id": "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
@@ -8036,22 +8054,5 @@
   "title": "Software Engineer Intern",
   "type": "startup",
   "url": "https://go.vansh.nyc/12U"
- },
- {
-  "backers": [
-   "General Catalyst"
-  ],
-  "company": "Dryft",
-  "first_seen": "2026-11-01T00:17:12Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/12Q",
-  "location": "San Francisco, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 3,
-  "term": "Summer",
-  "title": "Member of Technical Staff Intern",
-  "type": "startup",
-  "url": "https://go.vansh.nyc/12Q"
  }
 ]
