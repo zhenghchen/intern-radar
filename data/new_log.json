@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Meta",
+  "first_seen": "2026-12-15T19:28:19Z",
+  "fit": 2,
+  "id": "url:metacareers.com/jobs/1209043004893414",
+  "location": "Redmond, WA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Research Science Intern - Optimization and ML",
+  "type": "bigtech",
+  "url": "https://www.metacareers.com/jobs/1209043004893414"
+ },
+ {
   "backers": [
    "Andreessen Horowitz"
   ],
@@ -8028,22 +8043,5 @@
   "title": "Software Engineer Intern, Relational Database",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14d"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14c",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Data Lake Infrastructure & Data Analytics Research Engineer Intern, AML-Ark-US",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14c"
  }
 ]
