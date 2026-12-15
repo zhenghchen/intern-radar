@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-15T20:33:44Z",
+  "fit": 4,
+  "id": "url:tesla.com/careers/search/job/293013",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern - SI Infrastructure",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/293013"
+ },
+ {
+  "backers": [],
   "company": "Meta",
   "first_seen": "2026-12-15T19:28:19Z",
   "fit": 2,
@@ -8026,22 +8041,5 @@
   "title": "Production System Engineer Project Intern, Server DevOps",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14e"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/14d",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Relational Database",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14d"
  }
 ]
