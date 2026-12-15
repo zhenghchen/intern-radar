@@ -1,5 +1,40 @@
 [
  {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Intel",
+  "first_seen": "2026-12-15T00:34:12Z",
+  "fit": 1,
+  "id": "wd:intel:jr0290066",
+  "location": "Santa Clara, CA; Hillsboro, OR; Folsom, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 3,
+  "term": "",
+  "title": "Firmware Development Undergraduate Engineer Intern",
+  "type": "bigtech",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066"
+ },
+ {
+  "backers": [
+   "Accel",
+   "Andreessen Horowitz"
+  ],
+  "company": "Skydio",
+  "first_seen": "2026-12-15T00:34:12Z",
+  "fit": 1,
+  "id": "ashby:skydio:d0434556-f668-45f5-a20f-8cebc9565a52",
+  "location": "San Mateo, California, United States; Remote",
+  "posted_at": "2026-12-15T00:32:28Z",
+  "score": 5,
+  "signal": 4,
+  "term": "Summer 2027",
+  "title": "Camera Systems Engineering Intern - Summer 2027",
+  "type": "bigtech",
+  "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-14T23:29:05Z",
@@ -8010,39 +8045,5 @@
   "title": "Software Engineer Intern, Traffic Infrastructure",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/146"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/145",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Site Reliability Engineer Intern, Data Infra",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/145"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/144",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Intern, AML-Engine-Orchestration",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/144"
  }
 ]
