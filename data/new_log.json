@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Sequoia Capital"
+  ],
+  "company": "Collaborative Robotics",
+  "first_seen": "2026-12-15T21:50:52Z",
+  "fit": 4,
+  "id": "ashby:cobot:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+  "location": "Santa Clara",
+  "posted_at": "2026-12-15T21:47:36Z",
+  "score": 7,
+  "signal": 3,
+  "term": "",
+  "title": "SWE Intern, Platform",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a"
+ },
+ {
   "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-15T20:33:44Z",
@@ -8024,22 +8041,5 @@
   "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14f"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14e",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Production System Engineer Project Intern, Server DevOps",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14e"
  }
 ]
