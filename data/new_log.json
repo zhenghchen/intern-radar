@@ -1,6 +1,24 @@
 [
  {
   "backers": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "company": "CoBot",
+  "first_seen": "2026-12-15T22:10:29Z",
+  "fit": 4,
+  "id": "url:go.vansh.nyc/21H",
+  "location": "Santa Clara, CA",
+  "posted_at": null,
+  "score": 8,
+  "signal": 4,
+  "term": "Summer",
+  "title": "SWE Intern, Platform",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/21H"
+ },
+ {
+  "backers": [
    "Sequoia Capital"
   ],
   "company": "Collaborative Robotics",
@@ -8024,22 +8042,5 @@
   "title": "Software Engineer Intern, AML-Engine-Orchestration",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14g"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14f",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14f"
  }
 ]
