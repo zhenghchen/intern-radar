@@ -1,6 +1,23 @@
 [
  {
   "backers": [
+   "Andreessen Horowitz"
+  ],
+  "company": "ASI",
+  "first_seen": "2026-12-15T17:46:05Z",
+  "fit": 2,
+  "id": "ashby:airspace-intelligence.com:210a7893-d9e1-4f75-9efb-cbe7879ed018",
+  "location": "Boston, US",
+  "posted_at": "2026-12-15T17:42:28Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "Software Engineer Intern (Summer '27)",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018"
+ },
+ {
+  "backers": [
    "General Catalyst"
   ],
   "company": "Snap",
@@ -8028,22 +8045,5 @@
   "title": "Data Lake Infrastructure & Data Analytics Research Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14c"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14b",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Multi-Cloud CDN Data Platform Engineer Intern, Global Engineering CDN",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14b"
  }
 ]
