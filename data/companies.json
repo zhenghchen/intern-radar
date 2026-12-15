@@ -1367,6 +1367,9 @@
   "aescape": {
    "name": "Aescape"
   },
+  "aevius": {
+   "name": "Aevius Labs"
+  },
   "afference": {
    "name": "Afference",
    "src": "common crawl"
@@ -3047,8 +3050,8 @@
   "brettonai": {
    "hq": "San Francisco, CA, USA",
    "name": "Bretton AI",
-   "one_liner": "AI-native operations for the banks",
-   "team_size": 34,
+   "one_liner": "Frontier AI for Financial Services",
+   "team_size": 55,
    "yc": "Summer 2023"
   },
   "bridgeneurotech": {
@@ -7573,6 +7576,9 @@
   "k-id": {
    "name": "k-ID"
   },
+  "kafene": {
+   "name": "Kafene"
+  },
   "kairon-health": {
    "name": "Kairon Health",
    "src": "common crawl"
@@ -10110,7 +10116,7 @@
   "outset": {
    "hq": "San Francisco, CA, USA",
    "name": "Outset",
-   "one_liner": "AI-powered user interviews",
+   "one_liner": "The AI platform for understanding and simulating customers",
    "team_size": 120,
    "yc": "Summer 2023"
   },
@@ -11355,8 +11361,8 @@
   "rollstack": {
    "hq": "New York City, NY, USA; Remote",
    "name": "Rollstack",
-   "one_liner": "Automate data-driven slide decks and documents with AI",
-   "team_size": 30,
+   "one_liner": "The AI presentation platform for business reporting",
+   "team_size": 25,
    "yc": "Winter 2023"
   },
   "rowan": {
@@ -11547,6 +11553,9 @@
   "scribe": {
    "name": "Scribe",
    "src": "common crawl"
+  },
+  "se3": {
+   "name": "Se3 Labs"
   },
   "secfix": {
    "name": "Secfix",
@@ -12562,9 +12571,9 @@
    "name": "Trace Labs"
   },
   "tracer": {
-   "hq": "San Francisco, CA, USA",
+   "hq": "San Francisco, CA, USA; Remote",
    "name": "Tracer Cloud",
-   "one_liner": "Combining open-source AI models for better answers at lower cost",
+   "one_liner": "Building the next generation of post-training technology",
    "team_size": 1,
    "yc": "Summer 2026"
   },
@@ -40112,6 +40121,9 @@
    "name": "Faralloncapitalmanagementllc",
    "src": "common crawl"
   },
+  "farmcreditbankoftexas": {
+   "name": "Farm Credit Bank of Texas"
+  },
   "farmersmutualhailinsurancecompany": {
    "name": "Farmersmutualhailinsurancecompany",
    "src": "common crawl"
@@ -49312,6 +49324,9 @@
   "tutorintelligence": {
    "name": "Tutor Intelligence"
   },
+  "txse": {
+   "name": "TXSE"
+  },
   "unisoninfra": {
    "name": "Unison Infrastructure"
   },
@@ -49652,6 +49667,9 @@
   },
   "BoschGroup": {
    "name": "Robert Bosch Venture Capital"
+  },
+  "Boskalis": {
+   "name": "Boskalis"
   },
   "BostonEngineeringCorporation": {
    "name": "Boston Engineering"
@@ -50314,7 +50332,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-14T01:02:21Z",
+ "updated": "2026-12-15T06:41:44Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51403,7 +51421,7 @@
     "Video"
    ],
    "name": "Absurd",
-   "stage": "Seed",
+   "stage": "Pre Seed",
    "vcs": [
     "SV Angel"
    ]
@@ -52577,18 +52595,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -53894,13 +53915,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Productivity",
-    "SaaS"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 425,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -54057,7 +54077,7 @@
     "Technology"
    ],
    "name": "Alta",
-   "stage": "Seed",
+   "stage": "Series A",
    "vcs": [
     "Menlo Ventures"
    ]
@@ -56107,6 +56127,7 @@
     "Aerospace",
     "Electronic Components",
     "Energy",
+    "Energy Infrastructure",
     "Hardware",
     "Natural Resources",
     "Science and Engineering",
@@ -56269,7 +56290,7 @@
     "Software"
    ],
    "name": "Armadin",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "Menlo Ventures"
    ]
@@ -56567,11 +56588,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 113,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -59961,6 +59982,14 @@
    "name": "Blue Ocean Smart System",
    "vcs": [
     "NEA"
+   ]
+  },
+  "blueorigin": {
+   "investors": [],
+   "name": "BLUE ORIGIN",
+   "stage": "private_equity",
+   "vcs": [
+    "Accel"
    ]
   },
   "bluepha": {
@@ -64706,6 +64735,14 @@
     "Union Square Ventures"
    ]
   },
+  "constelli": {
+   "investors": [],
+   "name": "Constelli",
+   "stage": "series_unknown",
+   "vcs": [
+    "General Catalyst"
+   ]
+  },
   "contextualai": {
    "investors": [
     "Bain Capital",
@@ -64983,12 +65020,11 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI",
-    "Insurance"
+    "AI"
    ],
    "name": "Corridor",
-   "stage": "Seed funded",
-   "team_size": 13,
+   "stage": "Series A",
+   "team_size": 35,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -66436,11 +66472,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67277,12 +67314,11 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "E-Learning",
-    "Education Management"
+    "AI"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 5,
+   "team_size": 65,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -73678,10 +73714,10 @@
     "GV"
    ],
    "markets": [
-    "Automotive",
-    "Mobility",
-    "Renewables & Environment",
-    "Transportation"
+    "Banking",
+    "Financial Services",
+    "Fintech",
+    "Payments"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -74098,7 +74134,7 @@
    ],
    "name": "Gusto",
    "stage": "Growth",
-   "team_size": 4473,
+   "team_size": 7887,
    "vcs": [
     "Felicis",
     "GV",
@@ -74399,7 +74435,7 @@
    ],
    "name": "Harvey",
    "stage": "Growth",
-   "team_size": 2241,
+   "team_size": 2322,
    "vcs": [
     "Lightspeed",
     "GV",
@@ -77509,7 +77545,7 @@
     "Prediction Markets"
    ],
    "name": "Kalshi",
-   "stage": "Series A",
+   "stage": "Growth",
    "team_size": 661,
    "vcs": [
     "Sequoia Capital",
@@ -79406,11 +79442,12 @@
     "Contrary"
    ],
    "markets": [
-    "Telecommunications"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Lightyear",
-   "stage": "Growth",
-   "team_size": 75,
+   "stage": "Series A",
+   "team_size": 95,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -82579,7 +82616,7 @@
    ],
    "name": "Modal Labs",
    "stage": "series_c",
-   "team_size": 256,
+   "team_size": 302,
    "vcs": [
     "Bain Capital Ventures",
     "General Catalyst",
@@ -91060,7 +91097,8 @@
    "team_size": 561,
    "vcs": [
     "Felicis",
-    "Union Square Ventures"
+    "Union Square Ventures",
+    "Andreessen Horowitz"
    ]
   },
   "radiantsecurity": {
@@ -94033,6 +94071,14 @@
    "team_size": 241,
    "vcs": [
     "Bessemer Venture Partners"
+   ]
+  },
+  "se3labs": {
+   "investors": [],
+   "name": "Se3 Labs",
+   "stage": "seed",
+   "vcs": [
+    "Accel"
    ]
   },
   "seamai": {
@@ -98293,7 +98339,8 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Renewables & Environment"
+    "AI",
+    "Automation & Robotics"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -100682,7 +100729,7 @@
     "AI"
    ],
    "name": "Town",
-   "stage": "Series A",
+   "stage": "Venture",
    "vcs": [
     "First Round Capital",
     "Andreessen Horowitz"
@@ -103293,7 +103340,7 @@
     "Peer to Peer Marketplace"
    ],
    "name": "Vinted",
-   "stage": "other",
+   "stage": "Growth",
    "team_size": 4661,
    "vcs": [
     "Lightspeed",
@@ -106966,6 +107013,9 @@
   "bloomenergy.wd1.myworkdayjobs.com|bloomenergy|bloomenergycareers": {
    "name": "Bloom Energy"
   },
+  "blueorigin.wd5.myworkdayjobs.com|blueorigin|BlueOrigin": {
+   "name": "BLUE ORIGIN"
+  },
   "blueorigin.wd5.myworkdayjobs.com|blueorigin|blueorigin": {
    "name": "Blue Origin"
   },
@@ -107424,6 +107474,9 @@
   },
   "clarivate.wd3.myworkdayjobs.com|clarivate|Clarivate_Careers": {
    "name": "Clarivate"
+  },
+  "clark.wd503.myworkdayjobs.com|clark|clarkexternal": {
+   "name": "Clark Construction"
   },
   "clearesult.wd1.myworkdayjobs.com|clearesult|CLEAResult_External_Careers": {
    "name": "CLEAResult"
@@ -108607,6 +108660,9 @@
   "holmanautogroup.wd1.myworkdayjobs.com|holmanautogroup|HolmanEnterprisesCareers": {
    "name": "Holman"
   },
+  "holycross.wd12.myworkdayjobs.com|holycross|careers": {
+   "name": "College of the Holy Cross"
+  },
   "homedepot.wd5.myworkdayjobs.com|homedepot|CareerDepotCanada": {
    "name": "The Home Depot"
   },
@@ -108627,6 +108683,9 @@
   },
   "hpe.wd5.myworkdayjobs.com|hpe|Jobsathpe": {
    "name": "Juniper Networks"
+  },
+  "hpe.wd5.myworkdayjobs.com|hpe|WFMathpe": {
+   "name": "Hewlett Packard Enterprise"
   },
   "hpe.wd5.myworkdayjobs.com|hpe|acjobsite": {
    "name": "Hewlett Packard Enterprise"
@@ -109018,6 +109077,9 @@
   "kauai.wd1.myworkdayjobs.com|kauai|Kauai_External_Career_Site": {
    "name": "County of Kauai"
   },
+  "kauffman.wd1.myworkdayjobs.com|kauffman|External": {
+   "name": "Ewing Marion Kauffman Foundation"
+  },
   "kbpbrands.wd1.myworkdayjobs.com|kbpbrands|Careers": {
    "name": "KBP Brands"
   },
@@ -109171,6 +109233,9 @@
   "likewize.wd1.myworkdayjobs.com|likewize|External": {
    "name": "Likewize"
   },
+  "lilly.wd115.myworkdayjobs.com|lilly|cmp": {
+   "name": "Lilly USA"
+  },
   "lilly.wd5.myworkdayjobs.com|lilly|CMP": {
    "name": "Lilly USA"
   },
@@ -109319,6 +109384,9 @@
    "name": "Markel Group, Inc."
   },
   "marmon.wd501.myworkdayjobs.com|marmon|Marmon_Careers": {
+   "name": "Marmon Holdings"
+  },
+  "marmon.wd501.myworkdayjobs.com|marmon|Marmon_Internships": {
    "name": "Marmon Holdings"
   },
   "marmon.wd501.myworkdayjobs.com|marmon|Marmon_MSIP_Internships": {
@@ -109924,6 +109992,9 @@
   "onedigital.wd5.myworkdayjobs.com|onedigital|onedigital": {
    "name": "OneDigital"
   },
+  "onedigital.wd504.myworkdayjobs.com|onedigital|OneDigital": {
+   "name": "OneDigital"
+  },
   "onehealthineers.wd3.myworkdayjobs.com|onehealthineers|SHSJB": {
    "name": "Varian"
   },
@@ -110084,6 +110155,9 @@
    "name": "PayPal"
   },
   "peak6group.wd1.myworkdayjobs.com|peak6group|CapMan": {
+   "name": "PEAK6"
+  },
+  "peak6group.wd1.myworkdayjobs.com|peak6group|PEAK6": {
    "name": "PEAK6"
   },
   "peak6group.wd1.myworkdayjobs.com|peak6group|apexfintechsolutions": {
@@ -110304,6 +110378,9 @@
   },
   "qbe.wd3.myworkdayjobs.com|qbe|qbe-careers": {
    "name": "QBE Insurance"
+  },
+  "qnity.wd503.myworkdayjobs.com|qnity|Jobs": {
+   "name": "Qnity"
   },
   "qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts": {
    "name": "QTS"
@@ -110779,6 +110856,9 @@
   "snapchat.wd1.myworkdayjobs.com|snapchat|snap": {
    "name": "Snap"
   },
+  "snapchat.wd1.myworkdayjobs.com|snapchat|sourced": {
+   "name": "Snap"
+  },
   "snapfinance.wd1.myworkdayjobs.com|snapfinance|snap_external_careers": {
    "name": "Snap Finance"
   },
@@ -111201,6 +111281,9 @@
   },
   "toyota.wd503.myworkdayjobs.com|toyota|tmna": {
    "name": "Toyota"
+  },
+  "tp.wd107.myworkdayjobs.com|tp|TP-ICAP": {
+   "name": "TP-ICAP"
   },
   "tplink.wd503.myworkdayjobs.com|tplink|External": {
    "name": "TP-Link Systems"
@@ -113207,7 +113290,7 @@
    "hit": null
   },
   "asterline": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:12Z",
    "hit": null
   },
   "asteroid": {
@@ -114395,7 +114478,7 @@
    "hit": null
   },
   "caladh": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:02Z",
    "hit": null
   },
   "calii": {
@@ -114735,7 +114818,7 @@
    "hit": null
   },
   "central-blue": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:02Z",
    "hit": null
   },
   "centralcoms": {
@@ -115459,7 +115542,7 @@
    "hit": null
   },
   "contourholdings": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:02Z",
    "hit": null
   },
   "contraforce": {
@@ -119663,7 +119746,7 @@
    "hit": null
   },
   "kanopy": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:01Z",
    "hit": null
   },
   "kapa-ai": {
@@ -125191,7 +125274,7 @@
    "hit": null
   },
   "ryhla": {
-   "at": "2026-11-30T22:29:44Z",
+   "at": "2026-12-15T06:35:01Z",
    "hit": null
   },
   "ryse": {
@@ -125464,6 +125547,10 @@
   },
   "sculpt": {
    "at": "2026-12-05T18:01:29Z",
+   "hit": null
+  },
+  "sculpta": {
+   "at": "2026-12-15T06:35:01Z",
    "hit": null
   },
   "se3-labs": {
