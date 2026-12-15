@@ -1,6 +1,40 @@
 [
  {
   "backers": [
+   "General Catalyst"
+  ],
+  "company": "Snap",
+  "first_seen": "2026-12-15T06:06:31Z",
+  "fit": 2,
+  "id": "wd:snapchat:h127swemlei",
+  "location": "LA; Bellevue, WA; Sunnyvale, CA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 3,
+  "term": "Summer 2027",
+  "title": "Machine Learning Engineer Intern",
+  "type": "bigtech",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI"
+ },
+ {
+  "backers": [
+   "General Catalyst"
+  ],
+  "company": "Snap",
+  "first_seen": "2026-12-15T06:06:31Z",
+  "fit": 2,
+  "id": "wd:snapchat:h127swei",
+  "location": "LA; NYC; Bellevue, WA; Sunnyvale, CA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 3,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern - Summer 2027",
+  "type": "bigtech",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI"
+ },
+ {
+  "backers": [
    "Lightspeed"
   ],
   "company": "Intel",
@@ -8011,39 +8045,5 @@
   "title": "Multi-Cloud CDN Data Platform Engineer Intern, Global Engineering CDN",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14b"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/14a",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Project Intern, Developer Infrastructure",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14a"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/149",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/149"
  }
 ]
