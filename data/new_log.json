@@ -4,6 +4,23 @@
    "Lightspeed"
   ],
   "company": "Intel",
+  "first_seen": "2026-12-15T01:11:41Z",
+  "fit": 1,
+  "id": "url:go.vansh.nyc/20J",
+  "location": "Santa Clara, CA; Hillsboro, OR; Folsom, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Firmware Development Undergraduate Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/20J"
+ },
+ {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Intel",
   "first_seen": "2026-12-15T00:34:12Z",
   "fit": 1,
   "id": "wd:intel:jr0290066",
@@ -8028,22 +8045,5 @@
   "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/147"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/146",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Traffic Infrastructure",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/146"
  }
 ]
