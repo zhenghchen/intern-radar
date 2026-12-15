@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-15T23:41:39Z",
+  "fit": 2,
+  "id": "amazon:10622146",
+  "location": "San Francisco, California, USA",
+  "posted_at": "2026-12-15T00:00:00Z",
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineering Intern",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern"
+ },
+ {
   "backers": [
    "General Catalyst",
    "Khosla Ventures"
@@ -8025,22 +8040,5 @@
   "title": "Data Lake Infrastructure & Data Analytics Research Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14h"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14g",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, AML-Engine-Orchestration",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14g"
  }
 ]
