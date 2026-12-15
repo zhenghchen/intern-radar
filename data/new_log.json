@@ -4,6 +4,23 @@
    "Lightspeed"
   ],
   "company": "Intel",
+  "first_seen": "2026-12-15T05:17:07Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/211",
+  "location": "Hillsboro, OR",
+  "posted_at": null,
+  "score": 5,
+  "signal": 3,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/211"
+ },
+ {
+  "backers": [
+   "Lightspeed"
+  ],
+  "company": "Intel",
   "first_seen": "2026-12-15T01:11:41Z",
   "fit": 1,
   "id": "url:go.vansh.nyc/20J",
@@ -8028,22 +8045,5 @@
   "title": "Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/149"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/147",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/147"
  }
 ]
