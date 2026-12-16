@@ -1,5 +1,37 @@
 [
  {
+  "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-16T00:43:48Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/225",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/225"
+ },
+ {
+  "backers": [
+   "Sequoia Capital"
+  ],
+  "company": "Collaborative Robotics",
+  "first_seen": "2026-12-16T00:43:48Z",
+  "fit": 2,
+  "id": "ashby:cobot:413b33ca-8093-484e-9fc7-a434ed1e2686",
+  "location": "Santa Clara",
+  "posted_at": "2026-12-16T00:40:48Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
+ },
+ {
   "backers": [
    "Sequoia Capital"
   ],
@@ -8006,39 +8038,5 @@
   "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14m"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14l",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Software Engineer Intern, CIS Knowledge Bank",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14l"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14k",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Global Payment - Risk & Compliance",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14k"
  }
 ]
