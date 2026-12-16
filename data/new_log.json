@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Amazon",
+  "first_seen": "2026-12-16T20:15:08Z",
+  "fit": 0,
+  "id": "amazon:10631376",
+  "location": "Boston, Massachusetts, USA",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "score": 2,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+  "type": "bigtech",
+  "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"
+ },
+ {
+  "backers": [],
   "company": "TikTok",
   "first_seen": "2026-12-16T20:00:11Z",
   "fit": 2,
@@ -8019,22 +8034,5 @@
   "title": "Software Engineer Intern, Global Payment Infra and SRE",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14z"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14y",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Network Software Development Engineer Intern, Network Switch",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14y"
  }
 ]
