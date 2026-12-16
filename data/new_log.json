@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Microsoft",
+  "first_seen": "2026-12-16T21:08:51Z",
+  "fit": 1,
+  "id": "ef:apply.careers.microsoft.com:1970393557114594",
+  "location": "United States, Washington, Redmond",
+  "posted_at": "2026-12-16T21:00:40Z",
+  "score": 3,
+  "signal": 2,
+  "term": "",
+  "title": "Security Research: Internship Opportunities, SPEAR Team",
+  "type": "bigtech",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594"
+ },
+ {
+  "backers": [],
   "company": "Amazon",
   "first_seen": "2026-12-16T20:41:21Z",
   "fit": 0,
@@ -8015,22 +8030,5 @@
   "title": "Security Software Engineer Project Intern, Network Security",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14B"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14A",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Project Intern, Security-Data",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14A"
  }
 ]
