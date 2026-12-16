@@ -1,6 +1,26 @@
 [
  {
   "backers": [
+   "Thrive Capital",
+   "General Catalyst",
+   "Andreessen Horowitz",
+   "Lux Capital"
+  ],
+  "company": "Anduril",
+  "first_seen": "2026-12-16T21:43:01Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/22Z",
+  "location": "Washington, DC",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Software Engineer Intern, Connected Warfare",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/22Z"
+ },
+ {
+  "backers": [
    "Andreessen Horowitz",
    "Lightspeed",
    "Contrary"
@@ -8015,22 +8035,5 @@
   "title": "Site Reliability Engineer Intern, Data Infra",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14D"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14C",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Project Intern, Security-Data",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14C"
  }
 ]
