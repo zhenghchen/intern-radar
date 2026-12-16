@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "TikTok",
+  "first_seen": "2026-12-16T20:00:11Z",
+  "fit": 2,
+  "id": "url:lifeattiktok.com/search/7670281449669790005",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern - Video-on-Demand Algorithm",
+  "type": "bigtech",
+  "url": "https://lifeattiktok.com/search/7670281449669790005"
+ },
+ {
+  "backers": [],
   "company": "Meta",
   "first_seen": "2026-12-16T19:33:49Z",
   "fit": 0,
@@ -8021,22 +8036,5 @@
   "title": "Network Software Development Engineer Intern, Network Switch",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14y"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14x",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Network Software Development Engineer Intern, Network Observation",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14x"
  }
 ]
