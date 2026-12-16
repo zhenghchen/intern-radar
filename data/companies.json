@@ -43090,6 +43090,9 @@
   "neo4j": {
    "name": "Neo4j"
   },
+  "neptunemedical": {
+   "name": "Neptune Medical"
+  },
   "neptunenorth": {
    "name": "Neptune North"
   },
@@ -46521,6 +46524,9 @@
    "name": "Triplelift",
    "src": "common crawl"
   },
+  "triplepointllp": {
+   "name": "Triple Point"
+  },
   "trove": {
    "name": "Trove",
    "src": "common crawl"
@@ -49548,6 +49554,9 @@
   },
   "quantinuum": {
    "name": "Quantinuum"
+  },
+  "xentral": {
+   "name": "Xentral"
   }
  },
  "smartrecruiters": {
@@ -49811,6 +49820,9 @@
   },
   "HarvardUniversity": {
    "name": "Harvard University"
+  },
+  "HenryFordHealth1": {
+   "name": "Henry Ford Health"
   },
   "HireVue": {
    "name": "HireVue"
@@ -50332,7 +50344,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-15T06:41:44Z",
+ "updated": "2026-12-16T04:23:45Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -52595,21 +52607,18 @@
   "agora": {
    "investors": [],
    "markets": [
-    "B2B",
-    "Business Intelligence",
-    "Data Management",
-    "Enterprise Software",
+    "Financial Exchanges",
     "Financial Services",
+    "Financial Software",
     "Fintech",
     "Information Technology",
-    "PropTech",
-    "Real Estate",
-    "Real Estate Investment",
+    "Lending and Investments",
+    "Other Financial Services",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series B",
+   "stage": "Series A",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -53402,10 +53411,12 @@
     "NFT"
    ],
    "name": "Alchemy",
+   "stage": "Growth",
    "team_size": 354,
    "vcs": [
     "Uncork Capital",
-    "Lightspeed"
+    "Lightspeed",
+    "Andreessen Horowitz"
    ]
   },
   "alector": {
@@ -54436,7 +54447,7 @@
     "Software"
    ],
    "name": "Amperity",
-   "stage": "series_d",
+   "stage": "Series D",
    "vcs": [
     "Madrona Venture Group",
     "General Catalyst"
@@ -54947,14 +54958,15 @@
     "Lightspeed",
     "Mana Ventures",
     "MIT Alumni Startups",
-    "HOF Capital"
+    "HOF Capital",
+    "Fifty Years"
    ],
    "markets": [
     "AI",
     "Research"
    ],
    "name": "Anthropic",
-   "stage": "Growth",
+   "stage": "Public",
    "team_size": 6584,
    "vcs": [
     "Menlo Ventures",
@@ -55208,7 +55220,8 @@
    "stage": "Growth",
    "team_size": 345,
    "vcs": [
-    "CRV"
+    "CRV",
+    "Andreessen Horowitz"
    ]
   },
   "apiiro": {
@@ -55687,6 +55700,19 @@
    "team_size": 36,
    "vcs": [
     "First Round Capital"
+   ]
+  },
+  "arboretumlifesciences": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Biotech/Pharma"
+   ],
+   "name": "Arboretum LifeSciences",
+   "team_size": 27,
+   "vcs": [
+    "GV"
    ]
   },
   "arbornetworks": {
@@ -59366,7 +59392,7 @@
     "Security"
    ],
    "name": "BitGo",
-   "stage": "ipo",
+   "stage": "Ipo",
    "team_size": 128,
    "vcs": [
     "Craft Ventures",
@@ -62229,6 +62255,21 @@
     "Accel"
    ]
   },
+  "causallabs": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI",
+    "Research"
+   ],
+   "name": "Causal Labs",
+   "stage": "Seed funded",
+   "team_size": 26,
+   "vcs": [
+    "Union Square Ventures"
+   ]
+  },
   "ccp": {
    "investors": [
     "Andreessen Horowitz",
@@ -64105,7 +64146,8 @@
     "Battery Ventures",
     "Contrary",
     "South Park Commons",
-    "HOF Capital"
+    "HOF Capital",
+    "IVP"
    ],
    "markets": [
     "AI",
@@ -65038,13 +65080,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -66472,12 +66512,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67290,6 +67329,20 @@
    "team_size": 89,
    "vcs": [
     "GV"
+   ]
+  },
+  "dimensional": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI",
+    "Automation & Robotics"
+   ],
+   "name": "Dimensional",
+   "team_size": 22,
+   "vcs": [
+    "Union Square Ventures"
    ]
   },
   "dinii": {
@@ -68712,7 +68765,8 @@
    "investors": [
     "StartX",
     "Union Square Ventures",
-    "Voyager Ventures"
+    "Voyager Ventures",
+    "Fifty Years"
    ],
    "markets": [
     "Chemicals",
@@ -70629,6 +70683,14 @@
     "Battery Ventures"
    ]
   },
+  "fictiv": {
+   "investors": [],
+   "name": "Fictiv",
+   "stage": "acquisition",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "fiddlerai": {
    "investors": [
     "Lightspeed",
@@ -71147,7 +71209,7 @@
    ],
    "name": "Fleet AI",
    "stage": "Series A",
-   "team_size": 105,
+   "team_size": 111,
    "vcs": [
     "Bain Capital Ventures"
    ]
@@ -71899,11 +71961,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Fintech"
+    "Health, Wellness and Fitness"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 119,
+   "team_size": 148,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -71996,7 +72058,8 @@
     "Felicis",
     "Balderton Capital",
     "Lightspeed",
-    "Oxford Science Enterprises"
+    "Oxford Science Enterprises",
+    "CapitalG"
    ],
    "markets": [
     "AI"
@@ -73714,10 +73777,10 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -76620,7 +76683,8 @@
    "stage": "Growth",
    "team_size": 25209,
    "vcs": [
-    "Sequoia Capital"
+    "Sequoia Capital",
+    "Andreessen Horowitz"
    ]
   },
   "instalilyai": {
@@ -76634,9 +76698,21 @@
   "instana": {
    "investors": [],
    "name": "Instana",
-   "stage": "series_unknown",
+   "stage": "acquisition",
    "vcs": [
     "Accel"
+   ]
+  },
+  "instance": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "Biotech/Pharma"
+   ],
+   "name": "Instance",
+   "vcs": [
+    "Union Square Ventures"
    ]
   },
   "instawork": {
@@ -77491,6 +77567,19 @@
     "Andreessen Horowitz"
    ]
   },
+  "kairospower": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Oil & Energy"
+   ],
+   "name": "Kairos Power",
+   "team_size": 431,
+   "vcs": [
+    "GV"
+   ]
+  },
   "kaizenlabs": {
    "investors": [
     "Andreessen Horowitz",
@@ -77885,7 +77974,7 @@
     "Video Games"
    ],
    "name": "k-ID",
-   "stage": "Series A",
+   "stage": "Venture",
    "team_size": 50,
    "vcs": [
     "Lightspeed",
@@ -78424,6 +78513,19 @@
     "Insight Partners"
    ]
   },
+  "kradleai": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI"
+   ],
+   "name": "Kradle.ai",
+   "team_size": 7,
+   "vcs": [
+    "Union Square Ventures"
+   ]
+  },
   "krea": {
    "investors": [],
    "name": "Krea",
@@ -78893,13 +78995,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -79414,7 +79516,7 @@
    ],
    "name": "LightSource",
    "stage": "Series A",
-   "team_size": 60,
+   "team_size": 59,
    "vcs": [
     "Bain Capital Ventures",
     "Lightspeed"
@@ -79442,12 +79544,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -80301,6 +80402,20 @@
    "team_size": 5,
    "vcs": [
     "NEA"
+   ]
+  },
+  "luminoah": {
+   "investors": [
+    "GV",
+    "Robin Hood"
+   ],
+   "markets": [
+    "Medical Devices"
+   ],
+   "name": "Luminoah",
+   "stage": "Growth",
+   "vcs": [
+    "GV"
    ]
   },
   "luna": {
@@ -83689,7 +83804,7 @@
     "TechAviv"
    ],
    "markets": [
-    "E-Learning"
+    "AI"
    ],
    "name": "Nas Company",
    "stage": "Series A",
@@ -87407,6 +87522,20 @@
     "Bain Capital Ventures"
    ]
   },
+  "panandina": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "Energy",
+    "Renewables & Environment"
+   ],
+   "name": "Panandina",
+   "team_size": 53,
+   "vcs": [
+    "Union Square Ventures"
+   ]
+  },
   "pangea": {
    "investors": [
     "Decibel Partners",
@@ -87868,6 +87997,19 @@
    "vcs": [
     "Initialized Capital",
     "GV"
+   ]
+  },
+  "pascalresearch": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "Fintech",
+    "Prediction Markets"
+   ],
+   "name": "Pascal Research",
+   "vcs": [
+    "Union Square Ventures"
    ]
   },
   "passport": {
@@ -91447,7 +91589,7 @@
     "Developer Tools"
    ],
    "name": "Reactor",
-   "team_size": 14,
+   "team_size": 18,
    "vcs": [
     "Lightspeed"
    ]
@@ -92042,7 +92184,7 @@
    ],
    "name": "Render",
    "stage": "Growth",
-   "team_size": 242,
+   "team_size": 251,
    "vcs": [
     "Bessemer Venture Partners"
    ]
@@ -94575,14 +94717,15 @@
   "sentra": {
    "investors": [
     "Bessemer Ventures",
-    "Myriad Venture Partners"
+    "Myriad Venture Partners",
+    "TechAviv"
    ],
    "markets": [
-    "Security"
+    "Computer & Network Security"
    ],
    "name": "Sentra",
    "stage": "Growth",
-   "team_size": 209,
+   "team_size": 226,
    "vcs": [
     "Bessemer Venture Partners"
    ]
@@ -98339,8 +98482,7 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -98832,6 +98974,21 @@
    "name": "Synack",
    "stage": "Growth",
    "team_size": 253,
+   "vcs": [
+    "GV"
+   ]
+  },
+  "synapsehealth": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Digital Health",
+    "Hospital & Health Care"
+   ],
+   "name": "Synapse Health",
+   "stage": "Growth",
+   "team_size": 399,
    "vcs": [
     "GV"
    ]
@@ -99356,6 +99513,20 @@
    "stage": "private_equity",
    "vcs": [
     "Khosla Ventures"
+   ]
+  },
+  "tasklet": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI"
+   ],
+   "name": "Tasklet",
+   "stage": "Growth",
+   "team_size": 15,
+   "vcs": [
+    "Union Square Ventures"
    ]
   },
   "taster": {
@@ -100486,11 +100657,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "Entertainment",
-    "Video Games"
+    "Enterprise Software",
+    "Fintech",
+    "Payments",
+    "SaaS"
    ],
    "name": "Toast",
-   "team_size": 18,
+   "team_size": 7864,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -100508,7 +100681,7 @@
     "AI/ML"
    ],
    "name": "Together AI",
-   "stage": "series_c",
+   "stage": "Growth",
    "team_size": 445,
    "vcs": [
     "NEA",
@@ -100830,7 +101003,7 @@
    ],
    "name": "Trajectory",
    "stage": "Series A",
-   "team_size": 17,
+   "team_size": 26,
    "vcs": [
     "Bain Capital Ventures"
    ]
@@ -103177,6 +103350,14 @@
     "Bain Capital Ventures"
    ]
   },
+  "vevotherapeutics": {
+   "investors": [],
+   "name": "Vevo Therapeutics",
+   "stage": "series_unknown",
+   "vcs": [
+    "General Catalyst"
+   ]
+  },
   "veza": {
    "investors": [
     "GV",
@@ -104705,11 +104886,11 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Research"
+    "Delivery Services",
+    "Food & Beverages"
    ],
    "name": "Wonder",
-   "stage": "series_d",
+   "stage": "Growth",
    "team_size": 10266,
    "vcs": [
     "NEA",
@@ -105927,7 +106108,8 @@
     "GV",
     "Paradigm xyz",
     "Sequoia Capital",
-    "SoftBank Vision Fund"
+    "SoftBank Vision Fund",
+    "Fifty Years"
    ],
    "markets": [
     "Consumer",
@@ -109473,6 +109655,9 @@
   "mcw.wd503.myworkdayjobs.com|mcw|ExternalCareers": {
    "name": "Medical College of Wisconsin"
   },
+  "mdtkangaroo.wd108.myworkdayjobs.com|mdtkangaroo|MiniMedCareers": {
+   "name": "MiniMed"
+  },
   "mecca.wd3.myworkdayjobs.com|mecca|careers": {
    "name": "MECCA"
   },
@@ -111332,6 +111517,9 @@
   },
   "trimedx.wd1.myworkdayjobs.com|trimedx|TMX": {
    "name": "TRIMEDX"
+  },
+  "trinityhealth.wd1.myworkdayjobs.com|trinityhealth|jobs": {
+   "name": "Trinity Health"
   },
   "trinitylifesciences.wd108.myworkdayjobs.com|trinitylifesciences|Trinity": {
    "name": "Trinity Life Sciences"
