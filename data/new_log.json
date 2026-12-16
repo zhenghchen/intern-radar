@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "Meta",
+  "first_seen": "2026-12-16T19:33:49Z",
+  "fit": 0,
+  "id": "url:metacareers.com/jobs/1019098644606906",
+  "location": "Menlo Park, CA",
+  "posted_at": null,
+  "score": 2,
+  "signal": 2,
+  "term": "",
+  "title": "Robotics Intern",
+  "type": "bigtech",
+  "url": "https://www.metacareers.com/jobs/1019098644606906"
+ },
+ {
   "backers": [
    "Andreessen Horowitz",
    "Lightspeed",
@@ -8023,22 +8038,5 @@
   "title": "Network Software Development Engineer Intern, Network Observation",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14x"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 1,
-  "id": "url:go.vansh.nyc/14w",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 3,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Self-Built Engineer Intern, CDN Platform",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14w"
  }
 ]
