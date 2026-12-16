@@ -1,5 +1,24 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz",
+   "Lightspeed",
+   "Contrary"
+  ],
+  "company": "Anduril Industries",
+  "first_seen": "2026-12-16T19:07:23Z",
+  "fit": -2,
+  "id": "gh:5296461007",
+  "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+  "posted_at": "2026-12-16T19:02:57Z",
+  "score": 2,
+  "signal": 4,
+  "term": "2027",
+  "title": "2027 Product Sourcing Engineer Intern",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007"
+ },
+ {
   "backers": [],
   "company": "TikTok",
   "first_seen": "2026-12-16T16:37:15Z",
@@ -8021,22 +8040,5 @@
   "title": "Self-Built Engineer Intern, CDN Platform",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14w"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14v",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Network Security Software Engineer Intern, Security Engineering",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14v"
  }
 ]
