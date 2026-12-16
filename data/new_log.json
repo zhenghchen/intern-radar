@@ -1,5 +1,20 @@
 [
  {
+  "backers": [],
+  "company": "NVIDIA",
+  "first_seen": "2026-12-16T04:19:55Z",
+  "fit": 2,
+  "id": "wd:nvidia:jr2031426",
+  "location": "2 Locations",
+  "posted_at": "2026-12-16T04:19:55Z",
+  "score": 4,
+  "signal": 2,
+  "term": "2027",
+  "title": "AI Acceleration and Optimization Intern - 2027",
+  "type": "bigtech",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426"
+ },
+ {
   "backers": [
    "General Catalyst",
    "Khosla Ventures"
@@ -8025,22 +8040,5 @@
   "title": "Site Reliability Engineer Intern, Data Infra",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14t"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/14r",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "AI Infrastructure Engineer Intern, Compute Efficiency & Scheduling",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14r"
  }
 ]
