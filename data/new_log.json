@@ -1,5 +1,24 @@
 [
  {
+  "backers": [
+   "Andreessen Horowitz",
+   "Lightspeed",
+   "Contrary"
+  ],
+  "company": "Anduril Industries",
+  "first_seen": "2026-12-16T21:22:33Z",
+  "fit": 2,
+  "id": "gh:5275839007",
+  "location": "Washington, District of Columbia, United States",
+  "posted_at": "2026-12-16T21:16:08Z",
+  "score": 6,
+  "signal": 4,
+  "term": "2027",
+  "title": "2027 Software Engineer Intern - Connected Warfare",
+  "type": "bigtech",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"
+ },
+ {
   "backers": [],
   "company": "Microsoft",
   "first_seen": "2026-12-16T21:08:51Z",
@@ -8013,22 +8032,5 @@
   "title": "Software Engineer Project Intern, Security-Data",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14C"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14B",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Security Software Engineer Project Intern, Network Security",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14B"
  }
 ]
