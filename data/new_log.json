@@ -2,6 +2,21 @@
  {
   "backers": [],
   "company": "Amazon",
+  "first_seen": "2026-12-16T20:41:21Z",
+  "fit": 0,
+  "id": "url:go.vansh.nyc/22V",
+  "location": "Boston, MA",
+  "posted_at": null,
+  "score": 2,
+  "signal": 2,
+  "term": "Summer",
+  "title": "NLP Engineer Intern, Artificial General Intelligence",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/22V"
+ },
+ {
+  "backers": [],
+  "company": "Amazon",
   "first_seen": "2026-12-16T20:15:08Z",
   "fit": 0,
   "id": "amazon:10631376",
@@ -8017,22 +8032,5 @@
   "title": "Machine Learning Engineer Project Intern, Security-Data",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14A"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/14z",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Global Payment Infra and SRE",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14z"
  }
 ]
