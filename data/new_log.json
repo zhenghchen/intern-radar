@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "TikTok",
+  "first_seen": "2026-12-16T16:37:15Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/22F",
+  "location": "San Jose, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer",
+  "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+  "type": "bigtech",
+  "url": "https://go.vansh.nyc/22F"
+ },
+ {
+  "backers": [],
   "company": "NVIDIA",
   "first_seen": "2026-12-16T04:19:55Z",
   "fit": 2,
@@ -8023,22 +8038,5 @@
   "title": "Network Security Software Engineer Intern, Security Engineering",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14v"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14t",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Site Reliability Engineer Intern, Data Infra",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14t"
  }
 ]
