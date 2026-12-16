@@ -1,6 +1,78 @@
 [
  {
   "backers": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "company": "CoBot",
+  "first_seen": "2026-12-16T01:11:29Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/229",
+  "location": "Santa Clara, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "AI Research Engineer Intern",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/229"
+ },
+ {
+  "backers": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "company": "CoBot",
+  "first_seen": "2026-12-16T01:11:29Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/228",
+  "location": "Santa Clara, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "SWE Intern, Autonomy",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/228"
+ },
+ {
+  "backers": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "company": "CoBot",
+  "first_seen": "2026-12-16T01:11:29Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/227",
+  "location": "Santa Clara, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "SWE Intern, Autonomy - Rising Senior",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/227"
+ },
+ {
+  "backers": [
+   "General Catalyst",
+   "Khosla Ventures"
+  ],
+  "company": "CoBot",
+  "first_seen": "2026-12-16T01:11:29Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/226",
+  "location": "Santa Clara, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/226"
+ },
+ {
+  "backers": [
    "Sequoia Capital"
   ],
   "company": "Collaborative Robotics",
@@ -7970,73 +8042,5 @@
   "title": "AI Infrastructure Engineer Intern, Compute Efficiency & Scheduling",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14r"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14q",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14q"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14p",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Site Reliability Engineer Intern, Data Infra",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14p"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/14o",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "AI Infrastructure Engineer Intern, Compute Efficiency & Scheduling",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14o"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14n",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Global Payment",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14n"
  }
 ]
