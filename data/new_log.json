@@ -4,6 +4,40 @@
    "Sequoia Capital"
   ],
   "company": "Collaborative Robotics",
+  "first_seen": "2026-12-16T00:37:58Z",
+  "fit": 2,
+  "id": "ashby:cobot:bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
+  "location": "Santa Clara",
+  "posted_at": "2026-12-16T00:35:31Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "SWE Intern, Autonomy - Rising Senior",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
+ },
+ {
+  "backers": [
+   "Sequoia Capital"
+  ],
+  "company": "Collaborative Robotics",
+  "first_seen": "2026-12-16T00:37:58Z",
+  "fit": 2,
+  "id": "ashby:cobot:bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+  "location": "Santa Clara",
+  "posted_at": "2026-12-16T00:32:08Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "SWE Intern, Autonomy",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
+ },
+ {
+  "backers": [
+   "Sequoia Capital"
+  ],
+  "company": "Collaborative Robotics",
   "first_seen": "2026-12-16T00:31:32Z",
   "fit": 2,
   "id": "ashby:cobot:dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
@@ -8006,39 +8040,5 @@
   "title": "Software Engineer Intern, Global Payment - Risk & Compliance",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14k"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14j",
-  "location": "New York, NY",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Production System Engineer Project Intern, Server DevOps",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14j"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14i",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, AML-Engine-Orchestration",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14i"
  }
 ]
