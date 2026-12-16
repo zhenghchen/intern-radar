@@ -1,5 +1,22 @@
 [
  {
+  "backers": [
+   "Sequoia Capital"
+  ],
+  "company": "Collaborative Robotics",
+  "first_seen": "2026-12-16T00:51:01Z",
+  "fit": 2,
+  "id": "ashby:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27",
+  "location": "Santa Clara",
+  "posted_at": "2026-12-16T00:43:53Z",
+  "score": 5,
+  "signal": 3,
+  "term": "",
+  "title": "AI Research Engineer Intern",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27"
+ },
+ {
   "backers": [],
   "company": "Amazon",
   "first_seen": "2026-12-16T00:43:48Z",
@@ -8021,22 +8038,5 @@
   "title": "Software Engineer Intern, Global Payment",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/14n"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/14m",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14m"
  }
 ]
