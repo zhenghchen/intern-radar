@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "Apple",
+  "first_seen": "2026-12-17T03:06:38Z",
+  "fit": 2,
+  "id": "apple:200700397",
+  "location": "Pittsburgh, PA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "AI/ML Resident - Human Centered Machine Learning",
+  "type": "bigtech",
+  "url": "https://jobs.apple.com/en-us/details/200700397"
+ },
+ {
+  "backers": [],
   "company": "Tesla",
   "first_seen": "2026-12-17T02:35:43Z",
   "fit": 3,
@@ -8014,22 +8029,5 @@
   "title": "Software Development Engineer Intern, Network Automation",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/17M"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/17L",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Backend Development Engineer Intern, Infrastructure Platform Delivery",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/17L"
  }
 ]
