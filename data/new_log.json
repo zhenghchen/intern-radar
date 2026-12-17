@@ -1,6 +1,24 @@
 [
  {
   "backers": [
+   "Kleiner Perkins",
+   "Lightspeed"
+  ],
+  "company": "Handshake",
+  "first_seen": "2026-12-17T00:57:35Z",
+  "fit": 2,
+  "id": "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+  "location": "San Francisco, CA",
+  "posted_at": "2026-12-17T00:53:09Z",
+  "score": 6,
+  "signal": 4,
+  "term": "",
+  "title": "Software Engineer Intern",
+  "type": "startup",
+  "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774"
+ },
+ {
+  "backers": [
    "Thrive Capital",
    "General Catalyst",
    "Andreessen Horowitz",
@@ -8018,22 +8036,5 @@
   "title": "Security Engineering Project Intern, Watermark",
   "type": "bigtech",
   "url": "https://joinbytedance.com/search/7625759034518128901"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:02:07Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/14D",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Site Reliability Engineer Intern, Data Infra",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/14D"
  }
 ]
