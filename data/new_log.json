@@ -1,6 +1,21 @@
 [
  {
   "backers": [],
+  "company": "NVIDIA",
+  "first_seen": "2026-12-17T03:37:11Z",
+  "fit": 0,
+  "id": "wd:nvidia:jr2031938",
+  "location": "United States",
+  "posted_at": null,
+  "score": 2,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Technical Marketing Engineer Intern",
+  "type": "bigtech",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938"
+ },
+ {
+  "backers": [],
   "company": "Apple",
   "first_seen": "2026-12-17T03:06:38Z",
   "fit": 2,
@@ -8012,22 +8027,5 @@
   "title": "Machine Learning Engineer Intern, Brand Ads",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/17N"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/17M",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Development Engineer Intern, Network Automation",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/17M"
  }
 ]
