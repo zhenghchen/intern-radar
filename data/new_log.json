@@ -5,6 +5,24 @@
    "Lightspeed"
   ],
   "company": "Handshake",
+  "first_seen": "2026-12-17T02:11:09Z",
+  "fit": 2,
+  "id": "url:go.vansh.nyc/23r",
+  "location": "San Francisco, CA",
+  "posted_at": null,
+  "score": 6,
+  "signal": 4,
+  "term": "Summer",
+  "title": "Software Engineer Intern",
+  "type": "startup",
+  "url": "https://go.vansh.nyc/23r"
+ },
+ {
+  "backers": [
+   "Kleiner Perkins",
+   "Lightspeed"
+  ],
+  "company": "Handshake",
   "first_seen": "2026-12-17T00:57:35Z",
   "fit": 2,
   "id": "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
@@ -8019,22 +8037,5 @@
   "title": "Security Engineering Project Intern, Watermark",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/15F"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T08:49:12Z",
-  "fit": 1,
-  "id": "url:joinbytedance.com/search/7625759034518128901",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 3,
-  "signal": 2,
-  "term": "Winter",
-  "title": "Security Engineering Project Intern, Watermark",
-  "type": "bigtech",
-  "url": "https://joinbytedance.com/search/7625759034518128901"
  }
 ]
