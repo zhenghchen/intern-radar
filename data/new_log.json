@@ -1,5 +1,50 @@
 [
  {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-17T02:35:43Z",
+  "fit": 3,
+  "id": "url:tesla.com/careers/search/job/293242",
+  "location": "Bellevue, WA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Machine Learning Software Engineer Intern - Information Security",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/293242"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-17T02:35:43Z",
+  "fit": 2,
+  "id": "url:tesla.com/careers/search/job/293239",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/293239"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-17T02:35:43Z",
+  "fit": 3,
+  "id": "url:tesla.com/careers/search/job/289496",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 5,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Embedded Software Engineer Intern - Silicon Development",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/289496"
+ },
+ {
   "backers": [
    "Kleiner Perkins",
    "Lightspeed"
@@ -7986,56 +8031,5 @@
   "title": "Backend Development Engineer Intern, Infrastructure Platform Delivery",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/17L"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/17K",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Intern, AML-Engine-Orchestration",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/17K"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T09:08:36Z",
-  "fit": 3,
-  "id": "url:go.vansh.nyc/15G",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 5,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/15G"
- },
- {
-  "backers": [
-   "NEA"
-  ],
-  "company": "ByteDance",
-  "first_seen": "2026-11-01T09:08:36Z",
-  "fit": 1,
-  "id": "url:go.vansh.nyc/15F",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 3,
-  "signal": 2,
-  "term": "Winter",
-  "title": "Security Engineering Project Intern, Watermark",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/15F"
  }
 ]
