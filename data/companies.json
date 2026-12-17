@@ -155,6 +155,9 @@
    "name": "Ambrosia Energy",
    "src": "common crawl"
   },
+  "Amca": {
+   "name": "Amca"
+  },
   "American Terawatt": {
    "name": "American Terawatt",
    "src": "common crawl"
@@ -1787,7 +1790,7 @@
   "anglehealth": {
    "hq": "San Francisco, CA, USA",
    "name": "Angle Health",
-   "one_liner": "Health Insurance for Startups",
+   "one_liner": "AI-Native Healthcare Benefits & Insurance",
    "team_size": 100,
    "yc": "Winter 2020"
   },
@@ -4055,7 +4058,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Conduit",
    "one_liner": "AI Agents for Hospitality",
-   "team_size": 15,
+   "team_size": 24,
    "yc": "Winter 2024"
   },
   "conduit-health": {
@@ -5490,7 +5493,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Fieldguide",
    "one_liner": "Vertical AI for Audit & Advisory Firms",
-   "team_size": 200,
+   "team_size": 250,
    "yc": "Summer 2020"
   },
   "fieldmaterials": {
@@ -9894,8 +9897,8 @@
   "onechronos": {
    "hq": "New York City, NY, USA",
    "name": "OneChronos",
-   "one_liner": "The Smart Market Powering The Future",
-   "team_size": 75,
+   "one_liner": "High-fidelity markets for finance and the agentic economy.",
+   "team_size": 90,
    "yc": "Summer 2016"
   },
   "onecrew": {
@@ -11479,7 +11482,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Salient",
    "one_liner": "AI Servicing for Lenders",
-   "team_size": 40,
+   "team_size": 90,
    "yc": "Winter 2023"
   },
   "salonkee": {
@@ -43542,7 +43545,7 @@
    "hq": "New York City, NY, USA",
    "name": "Onshore",
    "one_liner": "AI for corporate tax",
-   "team_size": 60,
+   "team_size": 86,
    "yc": "Winter 2023"
   },
   "onxmaps": {
@@ -45948,6 +45951,9 @@
   },
   "summer": {
    "name": "Summer​"
+  },
+  "summer2027": {
+   "name": "Beta Technologies"
   },
   "summitpartnerslp": {
    "name": "Summit Partners"
@@ -50356,7 +50362,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-16T19:49:48Z",
+ "updated": "2026-12-17T16:06:56Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53938,12 +53944,13 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Enterprise Software",
+    "Productivity",
+    "SaaS"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 425,
+   "team_size": 7,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -54428,11 +54435,12 @@
     "Transportation"
    ],
    "name": "Amca",
-   "stage": "Series A",
+   "stage": "Venture",
    "team_size": 110,
    "vcs": [
     "Lux Capital",
-    "Lightspeed"
+    "Lightspeed",
+    "Andreessen Horowitz"
    ]
   },
   "amperity": {
@@ -55739,18 +55747,17 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Application Software",
-    "Financial Management",
-    "Financial Services",
-    "Financial Software",
-    "Fintech",
-    "Funding Platform",
-    "Lending and Investments",
-    "Other Financial Services",
-    "Platform",
-    "SaaS",
-    "Software",
-    "Specialized Finance"
+    "Boating",
+    "Electric Vehicles",
+    "Industrial",
+    "Manufacturing",
+    "Manufacturing & Industrial",
+    "Marine",
+    "Marine Transportation",
+    "Sports",
+    "Transportation",
+    "Transportation, Logistics, Supply Chain and Storage",
+    "Water Transportation"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56628,11 +56635,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 25,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -65533,7 +65540,7 @@
     "SaaS"
    ],
    "name": "Crossbeam",
-   "stage": "series_c",
+   "stage": "Growth",
    "team_size": 194,
    "vcs": [
     "First Round Capital",
@@ -66547,11 +66554,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -69666,7 +69674,7 @@
     "SaaS"
    ],
    "name": "Eve",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 405,
    "vcs": [
     "Lightspeed",
@@ -74436,11 +74444,12 @@
     "Workforce and Employment"
    ],
    "name": "Handshake",
-   "stage": "Growth",
+   "stage": "series_unknown",
    "team_size": 1,
    "vcs": [
     "Lightspeed",
-    "Kleiner Perkins"
+    "Kleiner Perkins",
+    "Notable Capital"
    ]
   },
   "happiestbaby": {
@@ -79324,7 +79333,7 @@
   "leolabs": {
    "investors": [],
    "name": "LeoLabs",
-   "stage": "series_b",
+   "stage": "other",
    "vcs": [
     "Insight Partners"
    ]
@@ -79895,7 +79904,7 @@
    ],
    "name": "Litify",
    "stage": "Growth",
-   "team_size": 179,
+   "team_size": 191,
    "vcs": [
     "Bessemer Venture Partners"
    ]
@@ -85137,6 +85146,14 @@
     "Andreessen Horowitz"
    ]
   },
+  "noryai": {
+   "investors": [],
+   "name": "Nory AI",
+   "stage": "series_b",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "noscrubs": {
    "investors": [
     "Initialized"
@@ -87332,7 +87349,7 @@
    ],
    "name": "Overview",
    "stage": "Series A",
-   "team_size": 88,
+   "team_size": 102,
    "vcs": [
     "Bain Capital Ventures",
     "GV"
@@ -87827,7 +87844,7 @@
    ],
    "name": "Paraform",
    "stage": "Growth",
-   "team_size": 199,
+   "team_size": 234,
    "vcs": [
     "Felicis"
    ]
@@ -91489,7 +91506,7 @@
     "Fintech"
    ],
    "name": "Ramp",
-   "stage": "other",
+   "stage": "series_g",
    "team_size": 12108,
    "vcs": [
     "Bessemer Venture Partners",
@@ -96073,6 +96090,14 @@
    "team_size": 22,
    "vcs": [
     "NEA"
+   ]
+  },
+  "slack": {
+   "investors": [],
+   "name": "Slack",
+   "stage": "acquisition",
+   "vcs": [
+    "Accel"
    ]
   },
   "slash": {
@@ -104974,12 +104999,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Delivery Services",
-    "Food & Beverages"
+    "Enterprise Software",
+    "Research"
    ],
    "name": "Wonder",
-   "stage": "Growth",
-   "team_size": 10266,
+   "stage": "Series A",
+   "team_size": 236,
    "vcs": [
     "NEA",
     "GV",
@@ -105345,7 +105370,7 @@
     "Biotech/Pharma"
    ],
    "name": "Xaira Therapeutics",
-   "stage": "series_a",
+   "stage": "Growth",
    "team_size": 189,
    "vcs": [
     "Lightspeed",
@@ -106204,7 +106229,7 @@
     "Transportation"
    ],
    "name": "Zipline",
-   "stage": "Growth",
+   "stage": "other",
    "team_size": 1723,
    "vcs": [
     "Felicis",
@@ -108279,6 +108304,9 @@
   "equifax.wd5.myworkdayjobs.com|equifax|external": {
    "name": "Equifax"
   },
+  "equiniti.wd3.myworkdayjobs.com|equiniti|Opportunities": {
+   "name": "Equiniti"
+  },
   "equinix.wd1.myworkdayjobs.com|equinix|External": {
    "name": "Equinix"
   },
@@ -110193,6 +110221,9 @@
   "nshe.wd1.myworkdayjobs.com|nshe|unlv-external": {
    "name": "University of Nevada, Las Vegas"
   },
+  "nshs.wd1.myworkdayjobs.com|nshs|ns-eeh": {
+   "name": "Endeavor Health"
+  },
   "ntrs.wd1.myworkdayjobs.com|ntrs|northerntrust": {
    "name": "Northern Trust"
   },
@@ -110460,6 +110491,9 @@
   "pg.wd5.myworkdayjobs.com|pg|1000": {
    "name": "Procter & Gamble (P&G)"
   },
+  "phigroup.wd12.myworkdayjobs.com|phigroup|phihealthcareers": {
+   "name": "PHI Air Medical"
+  },
   "philips.wd3.myworkdayjobs.com|philips|jobs-and-careers": {
    "name": "Philips"
   },
@@ -110676,6 +110710,9 @@
   "radiancetech.wd12.myworkdayjobs.com|radiancetech|Radiance_External": {
    "name": "Radiance Technologies"
   },
+  "radiosystemscorporation.wd501.myworkdayjobs.com|radiosystemscorporation|psbcareers": {
+   "name": "PetSafe Brands"
+  },
   "rakuten.wd1.myworkdayjobs.com|rakuten|Kobo": {
    "name": "Kobo"
   },
@@ -110822,6 +110859,9 @@
   },
   "richemont.wd3.myworkdayjobs.com|richemont|richemont": {
    "name": "Richemont"
+  },
+  "rideuta.wd12.myworkdayjobs.com|rideuta|uta": {
+   "name": "UTA"
   },
   "ringcentral.wd1.myworkdayjobs.com|ringcentral|RingCentral_Careers": {
    "name": "RingCentral"
@@ -112630,7 +112670,7 @@
    "hit": null
   },
   "agentmart": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "agentnoon": {
@@ -112642,7 +112682,7 @@
    "hit": null
   },
   "agentweb": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "ageospatial": {
@@ -112702,7 +112742,7 @@
    "hit": null
   },
   "ailit": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "aios": {
@@ -114775,6 +114815,10 @@
   },
   "calltree": {
    "at": "2026-12-05T18:02:16Z",
+   "hit": null
+  },
+  "calmea": {
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "camber-2": {
@@ -116886,7 +116930,7 @@
    "hit": null
   },
   "e2e": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "earendil-robotics": {
@@ -117010,7 +117054,7 @@
    "hit": null
   },
   "eightsend": {
-   "at": "2026-12-03T11:29:20Z",
+   "at": "2026-12-17T15:48:26Z",
    "hit": null
   },
   "ekho-labs": {
@@ -117338,7 +117382,7 @@
    "hit": null
   },
   "evardi": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "event-horizon-labs": {
@@ -117354,7 +117398,7 @@
    "hit": null
   },
   "everest": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "evergrove": {
@@ -117778,7 +117822,7 @@
    "hit": null
   },
   "flashdrive": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "flatx": {
@@ -118035,6 +118079,10 @@
   },
   "forever-labs": {
    "at": "2026-12-05T18:03:20Z",
+   "hit": null
+  },
+  "forfeit": {
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "forge": {
@@ -119526,7 +119574,7 @@
    "hit": null
   },
   "infinilearn": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "infinity": {
@@ -120110,7 +120158,7 @@
    "hit": null
   },
   "keiki": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "kelai": {
@@ -121490,7 +121538,7 @@
    "hit": null
   },
   "melso": {
-   "at": "2026-12-03T11:29:20Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "melty-gg": {
@@ -122554,7 +122602,7 @@
    "hit": null
   },
   "nutation-research": {
-   "at": "2026-12-03T11:29:20Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "nuum-robotics": {
@@ -124142,7 +124190,7 @@
    "hit": "ashby:posthog"
   },
   "postlet": {
-   "at": "2026-12-03T11:29:20Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "posturehealth-inc": {
@@ -124402,7 +124450,7 @@
    "hit": null
   },
   "protoflow-ai": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:13Z",
    "hit": null
   },
   "protonet": {
@@ -128934,7 +128982,7 @@
    "hit": null
   },
   "vespin": {
-   "at": "2026-12-03T11:29:19Z",
+   "at": "2026-12-17T15:48:24Z",
    "hit": null
   },
   "vespper": {
