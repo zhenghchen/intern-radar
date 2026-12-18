@@ -1198,6 +1198,9 @@
    "name": "Wonderful",
    "src": "common crawl"
   },
+  "Xterra%20AI": {
+   "name": "Xterra AI, Inc"
+  },
   "Zania": {
    "name": "Zania",
    "src": "common crawl"
@@ -3533,7 +3536,7 @@
    "hq": "Seattle, WA, USA",
    "name": "Chamber",
    "one_liner": "The AIOps Agent for ML Teams",
-   "team_size": 4,
+   "team_size": 2,
    "yc": "Winter 2026"
   },
   "chambercardio": {
@@ -5870,7 +5873,7 @@
    "hq": "New York City, NY, USA",
    "name": "Fortuna Health",
    "one_liner": "TurboTax for Medicaid",
-   "team_size": 29,
+   "team_size": 40,
    "yc": "Summer 2023"
   },
   "forum-ventures": {
@@ -11301,7 +11304,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Revyl",
    "one_liner": "Verification infrastructure for cloud agents",
-   "team_size": 16,
+   "team_size": 13,
    "yc": "Fall 2024"
   },
   "rezi": {
@@ -11316,6 +11319,9 @@
   },
   "rhoda-ai": {
    "name": "Rhoda AI"
+  },
+  "ria-money-transfer": {
+   "name": "Ria Money Transfer"
   },
   "rilla": {
    "name": "Rilla"
@@ -41435,7 +41441,7 @@
    "hq": "Los Angeles, CA, USA",
    "name": "Icarus",
    "one_liner": "Stratospheric birds for defense",
-   "team_size": 50,
+   "team_size": 70,
    "yc": "Fall 2025"
   },
   "iconcareers": {
@@ -47736,8 +47742,8 @@
   "canarytechnologies": {
    "hq": "New York City, NY, USA; San Francisco, CA, USA",
    "name": "Canary Technologies",
-   "one_liner": "Modernizing the hospitality tech stack. ",
-   "team_size": 150,
+   "one_liner": "The hospitality AI platform powering 20,000+ hotels worldwide",
+   "team_size": 450,
    "yc": "Summer 2018"
   },
   "canvasww": {
@@ -50283,6 +50289,9 @@
   "Vegrow": {
    "name": "VEGROW"
   },
+  "Veolia": {
+   "name": "Veolia"
+  },
   "VeoliaEnvironnementSA": {
    "name": "Veolia"
   },
@@ -50362,7 +50371,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-17T16:06:56Z",
+ "updated": "2026-12-18T15:59:26Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51027,6 +51036,23 @@
     "Thrive Capital"
    ]
   },
+  "a2zradiologyai": {
+   "investors": [],
+   "markets": [
+    "Artificial Intelligence (AI)",
+    "Data & Analytics",
+    "Health Care",
+    "Health Diagnostics",
+    "Information Technology",
+    "Science and Engineering",
+    "Software"
+   ],
+   "name": "A2z Radiology Ai",
+   "stage": "Seed",
+   "vcs": [
+    "Khosla Ventures"
+   ]
+  },
   "aalphabio": {
    "investors": [],
    "markets": [
@@ -51399,7 +51425,8 @@
     "Bessemer Venture Partners",
     "Union Square Ventures",
     "Lightspeed",
-    "Andreessen Horowitz"
+    "Andreessen Horowitz",
+    "Khosla Ventures"
    ]
   },
   "abstract": {
@@ -51626,9 +51653,26 @@
   },
   "accordance": {
    "investors": [],
+   "markets": [
+    "Accounting",
+    "Artificial Intelligence (AI)",
+    "Business/Productivity Software",
+    "Data & Analytics",
+    "Financial Management",
+    "Financial Services",
+    "Fintech",
+    "Other Financial Services",
+    "Professional Services",
+    "Science and Engineering",
+    "Software",
+    "Tax",
+    "Technology"
+   ],
    "name": "Accordance",
+   "stage": "Seed",
    "vcs": [
-    "Menlo Ventures"
+    "Menlo Ventures",
+    "General Catalyst"
    ]
   },
   "accredible": {
@@ -51657,6 +51701,33 @@
    "stage": "Series B",
    "vcs": [
     "Uncork Capital"
+   ]
+  },
+  "accurx": {
+   "investors": [],
+   "markets": [
+    "Application Software",
+    "Business/Productivity Software",
+    "Communication Software",
+    "Computer",
+    "Consumer Electronics",
+    "Hardware",
+    "Health Care",
+    "HealthTech",
+    "Information Technology",
+    "Internet",
+    "Internet Services",
+    "Other Healthcare Technology Systems",
+    "Software",
+    "Software Development",
+    "Technology",
+    "Technology And Computing",
+    "Telehealth"
+   ],
+   "name": "AccuRx",
+   "stage": "Series B",
+   "vcs": [
+    "Khosla Ventures"
    ]
   },
   "acelerate": {
@@ -52625,18 +52696,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -52781,6 +52855,21 @@
    "name": "AIM Intelligent Machines",
    "vcs": [
     "General Catalyst",
+    "Khosla Ventures"
+   ]
+  },
+  "aimlabs": {
+   "investors": [],
+   "markets": [
+    "Business/Productivity Software",
+    "Education",
+    "Entertainment Software",
+    "Gaming",
+    "Training",
+    "Video Games"
+   ],
+   "name": "AimLabs",
+   "vcs": [
     "Khosla Ventures"
    ]
   },
@@ -55747,17 +55836,18 @@
   "arc": {
    "investors": [],
    "markets": [
-    "Boating",
-    "Electric Vehicles",
-    "Industrial",
-    "Manufacturing",
-    "Manufacturing & Industrial",
-    "Marine",
-    "Marine Transportation",
-    "Sports",
-    "Transportation",
-    "Transportation, Logistics, Supply Chain and Storage",
-    "Water Transportation"
+    "Application Software",
+    "Financial Management",
+    "Financial Services",
+    "Financial Software",
+    "Fintech",
+    "Funding Platform",
+    "Lending and Investments",
+    "Other Financial Services",
+    "Platform",
+    "SaaS",
+    "Software",
+    "Specialized Finance"
    ],
    "name": "Arc",
    "stage": "Growth",
@@ -56635,11 +56725,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 25,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -57333,6 +57423,32 @@
     "Andreessen Horowitz"
    ]
   },
+  "atomwise": {
+   "investors": [],
+   "markets": [
+    "Analytics",
+    "Artificial Intelligence (AI)",
+    "Big Data",
+    "Biotechnology",
+    "Biotechnology Research",
+    "Data & Analytics",
+    "Drug Development",
+    "Drug Discovery",
+    "Health Care",
+    "Healthcare",
+    "Machine Learning",
+    "Medical",
+    "Pharmaceuticals",
+    "Science and Engineering",
+    "Software",
+    "Technology And Computing"
+   ],
+   "name": "Atomwise",
+   "stage": "Pre Seed",
+   "vcs": [
+    "DCVC"
+   ]
+  },
   "atrium": {
    "investors": [
     "First Round Capital"
@@ -57610,7 +57726,7 @@
     "Logistics and Supply Chain"
    ],
    "name": "Augury",
-   "stage": "series_f",
+   "stage": "Growth",
    "team_size": 348,
    "vcs": [
     "First Round Capital",
@@ -60037,7 +60153,8 @@
    "name": "BLUE ORIGIN",
    "stage": "private_equity",
    "vcs": [
-    "Accel"
+    "Accel",
+    "Khosla Ventures"
    ]
   },
   "bluepha": {
@@ -63487,12 +63604,13 @@
     "Developer Tools"
    ],
    "name": "ClickHouse",
-   "stage": "Growth",
+   "stage": "series_d",
    "team_size": 726,
    "vcs": [
     "Battery Ventures",
     "Bessemer Venture Partners",
-    "Lightspeed"
+    "Lightspeed",
+    "Khosla Ventures"
    ]
   },
   "clickup": {
@@ -65101,11 +65219,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI"
+    "AI",
+    "Insurance"
    ],
    "name": "Corridor",
-   "stage": "Series A",
-   "team_size": 35,
+   "stage": "Seed funded",
+   "team_size": 13,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -66554,12 +66673,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -73843,10 +73961,10 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -76766,7 +76884,7 @@
   "instana": {
    "investors": [],
    "name": "Instana",
-   "stage": "series_unknown",
+   "stage": "acquisition",
    "vcs": [
     "Accel"
    ]
@@ -77057,7 +77175,7 @@
    ],
    "name": "Isembard",
    "stage": "Series A",
-   "team_size": 31,
+   "team_size": 99,
    "vcs": [
     "Union Square Ventures"
    ]
@@ -79063,13 +79181,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -80185,7 +80303,8 @@
    "name": "Loop Health",
    "stage": "series_b",
    "vcs": [
-    "General Catalyst"
+    "General Catalyst",
+    "Khosla Ventures"
    ]
   },
   "loops": {
@@ -83835,6 +83954,13 @@
     "GV"
    ]
   },
+  "narahealth": {
+   "investors": [],
+   "name": " Nara Health",
+   "vcs": [
+    "Khosla Ventures"
+   ]
+  },
   "narmi": {
    "investors": [
     "NEA"
@@ -86236,6 +86362,14 @@
     "GV"
    ]
   },
+  "onepot": {
+   "investors": [],
+   "name": "onepot",
+   "stage": "seed",
+   "vcs": [
+    "Khosla Ventures"
+   ]
+  },
   "onera": {
    "investors": [
     "Bain Capital",
@@ -87683,7 +87817,7 @@
     "K-12 Education"
    ],
    "name": "Panorama Education",
-   "team_size": 393,
+   "team_size": 413,
    "vcs": [
     "Initialized Capital",
     "GV"
@@ -88966,7 +89100,8 @@
    "stage": "series_unknown",
    "vcs": [
     "Thrive Capital",
-    "Lux Capital"
+    "Lux Capital",
+    "Khosla Ventures"
    ]
   },
   "physicalpropertiestestersgroup": {
@@ -91516,7 +91651,8 @@
     "General Catalyst",
     "Thrive Capital",
     "Lux Capital",
-    "8VC"
+    "8VC",
+    "Khosla Ventures"
    ]
   },
   "range": {
@@ -91736,7 +91872,7 @@
   "rebuildmanufacturing": {
    "investors": [],
    "name": "Re:Build Manufacturing",
-   "stage": "series_unknown",
+   "stage": "private_equity",
    "vcs": [
     "General Catalyst"
    ]
@@ -93071,7 +93207,7 @@
     "Food & Beverages"
    ],
    "name": "Ripple Foods",
-   "stage": "series_unknown",
+   "stage": "Growth",
    "team_size": 57,
    "vcs": [
     "GV",
@@ -93149,6 +93285,14 @@
    "team_size": 33,
    "vcs": [
     "Lightspeed"
+   ]
+  },
+  "rivet": {
+   "investors": [],
+   "name": "Rivet",
+   "stage": "series_unknown",
+   "vcs": [
+    "Khosla Ventures"
    ]
   },
   "ro": {
@@ -94931,7 +95075,7 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
-   "stage": "Growth",
+   "stage": "Venture",
    "team_size": 160,
    "vcs": [
     "Sequoia Capital",
@@ -96532,6 +96676,19 @@
    "team_size": 740,
    "vcs": [
     "Battery Ventures",
+    "Union Square Ventures"
+   ]
+  },
+  "softlight": {
+   "investors": [
+    "Union Square Ventures"
+   ],
+   "markets": [
+    "AI"
+   ],
+   "name": "Softlight",
+   "team_size": 5,
+   "vcs": [
     "Union Square Ventures"
    ]
   },
@@ -98596,8 +98753,7 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
@@ -100506,7 +100662,7 @@
     "Cloud Services"
    ],
    "name": "ThoughtSpot",
-   "stage": "other",
+   "stage": "Growth",
    "team_size": 1775,
    "vcs": [
     "Lightspeed",
@@ -100803,6 +100959,14 @@
     "General Catalyst",
     "Lux Capital",
     "SV Angel"
+   ]
+  },
+  "tolkaaitherapeutics": {
+   "investors": [],
+   "name": "Tolka Ai Therapeutics",
+   "stage": "other",
+   "vcs": [
+    "Khosla Ventures"
    ]
   },
   "tollbit": {
@@ -101103,7 +101267,8 @@
    "vcs": [
     "Sequoia Capital",
     "Accel",
-    "Thrive Capital"
+    "Thrive Capital",
+    "Khosla Ventures"
    ]
   },
   "trajectory": {
@@ -103003,6 +103168,13 @@
    "stage": "other",
    "vcs": [
     "Insight Partners"
+   ]
+  },
+  "veeda": {
+   "investors": [],
+   "name": "Veeda ",
+   "vcs": [
+    "Khosla Ventures"
    ]
   },
   "veedio": {
@@ -105586,6 +105758,14 @@
     "NEA"
    ]
   },
+  "xterraai": {
+   "investors": [],
+   "name": "Xterra AI, Inc",
+   "stage": "other",
+   "vcs": [
+    "Khosla Ventures"
+   ]
+  },
   "yaysay": {
    "investors": [
     "Lightspeed"
@@ -106209,9 +106389,11 @@
     "Mechanical or Industrial Engineering"
    ],
    "name": "Zetwerk",
+   "stage": "ipo",
    "team_size": 2295,
    "vcs": [
-    "Lightspeed"
+    "Lightspeed",
+    "Khosla Ventures"
    ]
   },
   "zipline": {
@@ -107604,6 +107786,9 @@
   },
   "cc.wd3.myworkdayjobs.com|cc|ChanelCareers": {
    "name": "Chanel"
+  },
+  "ccc.wd5.myworkdayjobs.com|ccc|ccc_External": {
+   "name": "Altium Packaging"
   },
   "cccis.wd1.myworkdayjobs.com|cccis|broadbean_external": {
    "name": " CCC Intelligent Solutions"
@@ -109378,6 +109563,9 @@
   "kauffman.wd1.myworkdayjobs.com|kauffman|External": {
    "name": "Ewing Marion Kauffman Foundation"
   },
+  "kbi.wd5.myworkdayjobs.com|kbi|Kontoor": {
+   "name": "Kontoor Brands"
+  },
   "kbpbrands.wd1.myworkdayjobs.com|kbpbrands|Careers": {
    "name": "KBP Brands"
   },
@@ -109483,6 +109671,12 @@
   "lbg.wd3.myworkdayjobs.com|lbg|LBG_Careers": {
    "name": "Lloyds Bank"
   },
+  "learfield.wd5.myworkdayjobs.com|learfield|Learfield": {
+   "name": "Learfield"
+  },
+  "learfield.wd5.myworkdayjobs.com|learfield|SIDEARM": {
+   "name": "SIDEARM Sports"
+  },
   "legalshieldcorp.wd1.myworkdayjobs.com|legalshieldcorp|lsc": {
    "name": "PPLSI"
   },
@@ -109579,6 +109773,9 @@
   "llbean.wd1.myworkdayjobs.com|llbean|llbean_careers": {
    "name": "L.L.Bean"
   },
+  "lloyds.wd3.myworkdayjobs.com|lloyds|Lloyds-of-London": {
+   "name": "Lloyd's"
+  },
   "lmcu.wd5.myworkdayjobs.com|lmcu|lmcucareersite": {
    "name": "Lake Michigan Credit Union"
   },
@@ -109588,6 +109785,9 @@
   "lnw.wd5.myworkdayjobs.com|lnw|LightWonderExternalCareers": {
    "name": "Light & Wonder"
   },
+  "lnw.wd5.myworkdayjobs.com|lnw|SciPlayExternalCareersSite": {
+   "name": "SciPlay"
+  },
   "lnw.wd5.myworkdayjobs.com|lnw|lightwonderexternalcareers": {
    "name": "Light & Wonder"
   },
@@ -109596,6 +109796,9 @@
   },
   "lowes.wd5.myworkdayjobs.com|lowes|LWS_External_CS": {
    "name": "Lowe's "
+  },
+  "lozier.wd5.myworkdayjobs.com|lozier|lozier_careers": {
+   "name": "Lozier"
   },
   "lplfinancial.wd1.myworkdayjobs.com|lplfinancial|External": {
    "name": "LPL Financial Holdings"
@@ -114246,7 +114449,7 @@
    "hit": null
   },
   "bindwell": {
-   "at": "2026-11-07T15:42:51Z",
+   "at": "2026-12-18T15:44:44Z",
    "hit": null
   },
   "binks": {
@@ -123393,6 +123596,10 @@
    "at": "2026-12-05T18:01:03Z",
    "hit": null
   },
+  "pancake": {
+   "at": "2026-12-18T15:44:44Z",
+   "hit": null
+  },
   "pandai": {
    "at": "2026-12-05T18:01:18Z",
    "hit": null
@@ -123784,6 +123991,10 @@
   "phase-biolabs": {
    "at": "2026-10-23T23:56:02Z",
    "hit": "ashby:phasebiolabs"
+  },
+  "phase-robotics": {
+   "at": "2026-12-18T15:44:44Z",
+   "hit": null
   },
   "phases": {
    "at": "2026-12-05T18:02:26Z",
@@ -124436,6 +124647,10 @@
   "prospa": {
    "at": "2026-10-23T23:56:11Z",
    "hit": "greenhouse:prospa"
+  },
+  "protent": {
+   "at": "2026-12-18T15:44:44Z",
+   "hit": null
   },
   "protex-ai": {
    "at": "2026-12-05T18:03:38Z",
@@ -126171,6 +126386,10 @@
   },
   "shoobs": {
    "at": "2026-12-05T18:00:20Z",
+   "hit": null
+  },
+  "shoparoo-ai": {
+   "at": "2026-12-18T15:44:45Z",
    "hit": null
   },
   "shoptiques": {
