@@ -147,6 +147,10 @@
    "name": "Allwage",
    "src": "common crawl"
   },
+  "Alterra-Labs": {
+   "name": "Alterra Labs",
+   "src": "common crawl"
+  },
   "Altis Labs": {
    "name": "Altis Labs",
    "src": "common crawl"
@@ -187,6 +191,10 @@
   },
   "Applied": {
    "name": "Applied Compute"
+  },
+  "Applied Compute": {
+   "name": "Applied Compute",
+   "src": "common crawl"
   },
   "Aquant": {
    "name": "Aquant",
@@ -1224,6 +1232,10 @@
    "name": "A16Z New Media",
    "src": "common crawl"
   },
+  "aarden": {
+   "name": "Aarden",
+   "src": "common crawl"
+  },
   "aaru": {
    "name": "Aaru",
    "src": "common crawl"
@@ -1428,11 +1440,19 @@
    "name": "Agiholdings",
    "src": "common crawl"
   },
+  "agon": {
+   "name": "Agon",
+   "src": "common crawl"
+  },
   "agzen": {
    "name": "AgZen"
   },
   "ai-bio": {
    "name": "Substrate Bio"
+  },
+  "aiand": {
+   "name": "Aiand",
+   "src": "common crawl"
   },
   "aibidia": {
    "name": "Aibidia",
@@ -1709,6 +1729,10 @@
    "name": "American Turbines",
    "src": "common crawl"
   },
+  "americanadvanced": {
+   "name": "Americanadvanced",
+   "src": "common crawl"
+  },
   "americansupercritical": {
    "name": "Americansupercritical",
    "src": "common crawl"
@@ -1925,6 +1949,10 @@
   "applied": {
    "name": "Applied Intuition"
   },
+  "appliedgeometry": {
+   "name": "Appliedgeometry",
+   "src": "common crawl"
+  },
   "appliedlabs": {
    "name": "Appliedlabs",
    "src": "common crawl"
@@ -2077,6 +2105,10 @@
    "name": "Arrive",
    "src": "common crawl"
   },
+  "arsenals": {
+   "name": "Arsenals",
+   "src": "common crawl"
+  },
   "artafinance": {
    "name": "Artafinance",
    "src": "common crawl"
@@ -2178,6 +2210,10 @@
   },
   "assured": {
    "name": "Assured",
+   "src": "common crawl"
+  },
+  "assured-health": {
+   "name": "Assured Health",
    "src": "common crawl"
   },
   "astera": {
@@ -2335,6 +2371,10 @@
    "name": "Audiohook",
    "src": "common crawl"
   },
+  "aufinity-group": {
+   "name": "Aufinity Group",
+   "src": "common crawl"
+  },
   "augmodo": {
    "name": "Augmodo"
   },
@@ -2413,6 +2453,10 @@
   },
   "ava-labs": {
    "name": "Ava Labs",
+   "src": "common crawl"
+  },
+  "avalanchefusion": {
+   "name": "Avalanchefusion",
    "src": "common crawl"
   },
   "avantos": {
@@ -2498,6 +2542,10 @@
   },
   "ayosemi": {
    "name": "Ayo Semiconductor"
+  },
+  "aztec-labs": {
+   "name": "Aztec Labs",
+   "src": "common crawl"
   },
   "b2spin": {
    "name": "B2Spin",
@@ -2651,6 +2699,10 @@
    "team_size": 750,
    "yc": "Summer 2012"
   },
+  "benchsci": {
+   "name": "Benchsci",
+   "src": "common crawl"
+  },
   "benepass": {
    "hq": "New York City, NY, USA; New York, NY, USA",
    "name": "Benepass",
@@ -2727,12 +2779,20 @@
    "team_size": 15,
    "yc": "Winter 2026"
   },
+  "beyondsoft": {
+   "name": "Beyondsoft",
+   "src": "common crawl"
+  },
   "beyondsports": {
    "name": "Beyondsports",
    "src": "common crawl"
   },
   "bicara-therapeutics": {
    "name": "Bicara Therapeutics",
+   "src": "common crawl"
+  },
+  "bidgely-inc": {
+   "name": "Bidgely Inc",
    "src": "common crawl"
   },
   "biggergames": {
@@ -2769,6 +2829,10 @@
    "name": "Bio",
    "src": "common crawl"
   },
+  "biobox": {
+   "name": "Biobox",
+   "src": "common crawl"
+  },
   "biofire": {
    "name": "Biofire",
    "src": "common crawl"
@@ -2783,6 +2847,10 @@
    "one_liner": "Connect LinkedIn to your CRM to automate and track LinkedIn outreach.",
    "team_size": 2,
    "yc": "Summer 2021"
+  },
+  "birdwood": {
+   "name": "Birdwood",
+   "src": "common crawl"
   },
   "bite": {
    "name": "Bite",
@@ -2809,6 +2877,10 @@
   },
   "black-forest-labs": {
    "name": "Black Forest Labs",
+   "src": "common crawl"
+  },
+  "black-mountain-dynamics": {
+   "name": "Black Mountain Dynamics",
    "src": "common crawl"
   },
   "blackbird-labs-inc": {
@@ -2959,6 +3031,10 @@
   "boltz": {
    "name": "Boltz"
   },
+  "bondora": {
+   "name": "Bondora",
+   "src": "common crawl"
+  },
   "bonfireanalytics": {
    "name": "Bonfireanalytics",
    "src": "common crawl"
@@ -3039,6 +3115,10 @@
   },
   "breaker": {
    "name": "Breaker",
+   "src": "common crawl"
+  },
+  "breakmark": {
+   "name": "Breakmark",
    "src": "common crawl"
   },
   "bree": {
@@ -6938,6 +7018,9 @@
    "team_size": 2,
    "yc": "Fall 2026"
   },
+  "horizon-intelligence-labs": {
+   "name": "Horizon Intelligence Labs"
+  },
   "horizon3ai": {
    "name": "Horizon3Ai",
    "src": "common crawl"
@@ -10612,7 +10695,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Pivot Robotics",
    "one_liner": "AI for Robot Arms in Factories",
-   "team_size": 8,
+   "team_size": 10,
    "yc": "Winter 2024"
   },
   "pixelmatters": {
@@ -11138,6 +11221,9 @@
    "team_size": 30,
    "yc": "Winter 2024"
   },
+  "redwoodresearch": {
+   "name": "Redwood Research"
+  },
   "refine": {
    "hq": "San Francisco, CA, USA; Remote",
    "name": "refine",
@@ -11219,7 +11305,7 @@
    "name": "Render",
    "one_liner": "AI CMO that puts marketing on autopilot",
    "src": "common crawl",
-   "team_size": 4,
+   "team_size": 5,
    "yc": "Winter 2027"
   },
   "repeatbuilders": {
@@ -11247,7 +11333,7 @@
   "rescale": {
    "hq": "San Francisco, CA, USA",
    "name": "Rescale",
-   "one_liner": "High Performance Computing Built for the Cloud",
+   "one_liner": "The Digital Engineering Platform for the AI Era",
    "team_size": 250,
    "yc": "Winter 2012"
   },
@@ -11672,6 +11758,13 @@
    "one_liner": "The GPU Cloud Marketplace",
    "team_size": 22,
    "yc": "Summer 2023"
+  },
+  "shapescale": {
+   "hq": "San Francisco, CA, USA",
+   "name": "ShapeScale",
+   "one_liner": "3D body scanner for clinics, med spas, and gyms.",
+   "team_size": 7,
+   "yc": "Summer 2015"
   },
   "shasqi": {
    "hq": "San Francisco, CA, USA; Remote",
@@ -12934,7 +13027,7 @@
   "versemedical": {
    "hq": "New York City, NY, USA",
    "name": "Verse Medical",
-   "one_liner": "AI-enabled ordering for medical equipment & supplies",
+   "one_liner": "AI that that turns care plans into delivered care",
    "team_size": 250,
    "yc": "Summer 2018"
   },
@@ -13472,6 +13565,10 @@
    "at": "2026-11-24T20:14:51Z",
    "hit": false
   },
+  "ashby:aarden": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:aaru": {
    "at": "2026-11-24T20:14:51Z",
    "hit": true
@@ -13552,6 +13649,10 @@
    "at": "2026-10-24T03:14:34Z",
    "hit": true
   },
+  "ashby:adc": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
   "ashby:adclear": {
    "at": "2026-10-24T03:14:39Z",
    "hit": true
@@ -13624,6 +13725,10 @@
    "at": "2026-10-24T03:14:34Z",
    "hit": true
   },
+  "ashby:agon": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:agora": {
    "at": "2026-11-24T20:14:51Z",
    "hit": false
@@ -13631,6 +13736,10 @@
   "ashby:agreena": {
    "at": "2026-11-24T20:14:51Z",
    "hit": false
+  },
+  "ashby:aiand": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
   },
   "ashby:aibidia": {
    "at": "2026-10-24T03:14:39Z",
@@ -13808,6 +13917,10 @@
    "at": "2026-10-24T03:14:39Z",
    "hit": true
   },
+  "ashby:alterra-labs": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:altimate": {
    "at": "2026-10-24T03:14:34Z",
    "hit": true
@@ -13862,6 +13975,10 @@
   },
   "ashby:american-turbines": {
    "at": "2026-10-24T03:14:34Z",
+   "hit": true
+  },
+  "ashby:americanadvanced": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:americansupercritical": {
@@ -14040,6 +14157,14 @@
    "at": "2026-10-24T03:14:39Z",
    "hit": true
   },
+  "ashby:applied compute": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
+  "ashby:appliedgeometry": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:appliedlabs": {
    "at": "2026-10-24T03:14:39Z",
    "hit": true
@@ -14188,6 +14313,10 @@
    "at": "2026-10-24T03:14:34Z",
    "hit": true
   },
+  "ashby:arsenals": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:artafinance": {
    "at": "2026-10-24T03:14:39Z",
    "hit": true
@@ -14242,6 +14371,10 @@
   },
   "ashby:assured": {
    "at": "2026-10-24T03:14:34Z",
+   "hit": true
+  },
+  "ashby:assured-health": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:asteriai": {
@@ -14344,6 +14477,10 @@
    "at": "2026-10-24T03:14:39Z",
    "hit": false
   },
+  "ashby:aufinity-group": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:auger": {
    "at": "2026-10-24T03:14:39Z",
    "hit": false
@@ -14386,6 +14523,10 @@
   },
   "ashby:ava-labs": {
    "at": "2026-10-24T03:14:34Z",
+   "hit": true
+  },
+  "ashby:avalanchefusion": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:avantos": {
@@ -14458,6 +14599,10 @@
   },
   "ashby:ayblehealth": {
    "at": "2026-10-25T13:49:21Z",
+   "hit": true
+  },
+  "ashby:aztec-labs": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:azupay": {
@@ -14584,6 +14729,10 @@
    "at": "2026-10-24T03:14:40Z",
    "hit": true
   },
+  "ashby:beforepay": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
   "ashby:believer": {
    "at": "2026-10-24T03:14:34Z",
    "hit": true
@@ -14599,6 +14748,10 @@
   "ashby:bench": {
    "at": "2026-10-24T03:14:40Z",
    "hit": false
+  },
+  "ashby:benchsci": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
   },
   "ashby:benevity": {
    "at": "2026-10-24T03:14:34Z",
@@ -14656,6 +14809,10 @@
    "at": "2026-10-24T03:14:40Z",
    "hit": true
   },
+  "ashby:beyondsoft": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:beyondsports": {
    "at": "2026-10-24T03:14:40Z",
    "hit": true
@@ -14667,6 +14824,10 @@
   "ashby:biconomy": {
    "at": "2026-10-24T03:14:40Z",
    "hit": false
+  },
+  "ashby:bidgely-inc": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
   },
   "ashby:bifrost": {
    "at": "2026-10-24T03:14:34Z",
@@ -14696,6 +14857,10 @@
    "at": "2026-10-24T03:14:34Z",
    "hit": true
   },
+  "ashby:biobox": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:biofire": {
    "at": "2026-10-24T03:14:40Z",
    "hit": true
@@ -14706,6 +14871,10 @@
   },
   "ashby:bioscope ai": {
    "at": "2026-10-25T13:49:20Z",
+   "hit": true
+  },
+  "ashby:birdwood": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:bitcoin-talent-co": {
@@ -14738,6 +14907,10 @@
   },
   "ashby:black-forest-labs": {
    "at": "2026-10-24T03:14:34Z",
+   "hit": true
+  },
+  "ashby:black-mountain-dynamics": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:blackpoint cyber": {
@@ -14848,6 +15021,10 @@
    "at": "2026-10-24T03:14:40Z",
    "hit": true
   },
+  "ashby:bondora": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "ashby:bonfireanalytics": {
    "at": "2026-10-25T13:49:20Z",
    "hit": true
@@ -14914,6 +15091,10 @@
   },
   "ashby:breaker": {
    "at": "2026-10-25T13:49:21Z",
+   "hit": true
+  },
+  "ashby:breakmark": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "ashby:brelle": {
@@ -21668,6 +21849,14 @@
    "at": "2026-10-24T13:41:43Z",
    "hit": true
   },
+  "greenhouse:150bond": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
+  "greenhouse:174powerglobal": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
   "greenhouse:1800gotjunk": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
@@ -21704,6 +21893,10 @@
    "at": "2026-11-24T20:14:52Z",
    "hit": false
   },
+  "greenhouse:2026_summer_intern_program": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:240certification": {
    "at": "2026-10-24T13:41:43Z",
    "hit": true
@@ -21714,6 +21907,10 @@
   },
   "greenhouse:24hourhomecare": {
    "at": "2026-10-24T03:08:10Z",
+   "hit": true
+  },
+  "greenhouse:2kczech": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:2kmadrid": {
@@ -21766,6 +21963,10 @@
   },
   "greenhouse:4paws": {
    "at": "2026-10-24T13:41:44Z",
+   "hit": true
+  },
+  "greenhouse:4psnl": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:5364856uhdfnvbkldfnbhrpkdfgbdvtyhro": {
@@ -21904,6 +22105,10 @@
    "at": "2026-11-24T20:14:51Z",
    "hit": false
   },
+  "greenhouse:abelsontaylor": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:abilitypath": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
@@ -21936,6 +22141,10 @@
    "at": "2026-11-24T20:14:51Z",
    "hit": false
   },
+  "greenhouse:abovelending": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
   "greenhouse:abpartners": {
    "at": "2026-11-24T20:14:51Z",
    "hit": false
@@ -21944,12 +22153,20 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:absherconstruction": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:absolutesecurityintl": {
    "at": "2026-10-24T13:41:41Z",
    "hit": true
   },
   "greenhouse:absurdventures": {
    "at": "2026-10-24T13:41:41Z",
+   "hit": true
+  },
+  "greenhouse:academyofartsandtechnology": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:acadiapharmaceuticals": {
@@ -21967,6 +22184,10 @@
   "greenhouse:accela": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
+  },
+  "greenhouse:acceleratelearning": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
   },
   "greenhouse:accelerationpartners": {
    "at": "2026-10-24T03:08:10Z",
@@ -21988,6 +22209,10 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:accesssystemsserviceops": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:accordion": {
    "at": "2026-10-24T13:41:40Z",
    "hit": true
@@ -21995,6 +22220,10 @@
   "greenhouse:accreditedlabs": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
+  },
+  "greenhouse:accurx": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
   },
   "greenhouse:aceable": {
    "at": "2026-11-24T20:14:51Z",
@@ -22036,6 +22265,10 @@
    "at": "2026-10-24T13:41:40Z",
    "hit": true
   },
+  "greenhouse:acme": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:acmelock&door": {
    "at": "2026-11-24T20:14:51Z",
    "hit": true
@@ -22072,12 +22305,20 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:acsg": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:acsjobs": {
    "at": "2026-10-24T13:41:43Z",
    "hit": true
   },
   "greenhouse:act1federal": {
    "at": "2026-10-24T03:08:10Z",
+   "hit": true
+  },
+  "greenhouse:actblue": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:action": {
@@ -22092,6 +22333,10 @@
    "at": "2026-10-24T13:41:42Z",
    "hit": true
   },
+  "greenhouse:activelyai": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:actpowerservices": {
    "at": "2026-11-24T20:14:51Z",
    "hit": false
@@ -22103,6 +22348,10 @@
   "greenhouse:acutechgroupinc": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
+  },
+  "greenhouse:ada": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
   },
   "greenhouse:adams-engineers": {
    "at": "2026-11-24T20:14:51Z",
@@ -22120,12 +22369,28 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:adaptivefinancialconsulting": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:adaugeohealthcare": {
    "at": "2026-11-24T20:14:52Z",
    "hit": true
   },
+  "greenhouse:adcouncil": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:addatainitiative": {
    "at": "2026-11-24T20:14:51Z",
+   "hit": true
+  },
+  "greenhouse:addictivedesertdesigns": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
+  "greenhouse:adeedo": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:adelphigraduatecareers": {
@@ -22134,6 +22399,10 @@
   },
   "greenhouse:adelphivaluesproveuk": {
    "at": "2026-10-24T13:41:40Z",
+   "hit": true
+  },
+  "greenhouse:adfinternational": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:adhocteam": {
@@ -22158,6 +22427,10 @@
   },
   "greenhouse:administrative": {
    "at": "2026-10-24T03:08:10Z",
+   "hit": true
+  },
+  "greenhouse:admios": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:adpractitionersllc": {
@@ -22188,6 +22461,10 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:aegissortation": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:aegisventures": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
@@ -22210,6 +22487,10 @@
   },
   "greenhouse:aetion": {
    "at": "2026-11-24T20:14:51Z",
+   "hit": false
+  },
+  "greenhouse:aevum": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": false
   },
   "greenhouse:aevumcorporate": {
@@ -22244,12 +22525,20 @@
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
+  "greenhouse:affinipay": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:affinipay1": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
   "greenhouse:affinitiv": {
    "at": "2026-10-24T03:08:10Z",
+   "hit": true
+  },
+  "greenhouse:affle": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:afresh": {
@@ -22284,12 +22573,28 @@
    "at": "2026-10-24T13:41:41Z",
    "hit": true
   },
+  "greenhouse:agentsync": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
+  "greenhouse:ageoflearninginc": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
+  "greenhouse:agero": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:agibank": {
    "at": "2026-10-24T03:08:10Z",
    "hit": true
   },
   "greenhouse:agibankvagasfuturas": {
    "at": "2026-10-24T13:41:42Z",
+   "hit": true
+  },
+  "greenhouse:agilerobotsse": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:agilesix": {
@@ -22306,6 +22611,10 @@
   },
   "greenhouse:agilize": {
    "at": "2026-10-24T13:41:40Z",
+   "hit": true
+  },
+  "greenhouse:agilysys": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:agri-access": {
@@ -22436,6 +22745,10 @@
    "at": "2026-10-24T13:41:44Z",
    "hit": true
   },
+  "greenhouse:akayshaenergy": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:akersystems": {
    "at": "2026-10-24T13:41:39Z",
    "hit": true
@@ -22468,12 +22781,20 @@
    "at": "2026-10-24T13:41:42Z",
    "hit": true
   },
+  "greenhouse:akunacapital": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:alabamatitleloansinc": {
    "at": "2026-10-24T13:41:41Z",
    "hit": true
   },
   "greenhouse:alayacare": {
    "at": "2026-10-24T13:41:42Z",
+   "hit": true
+  },
+  "greenhouse:albertmackenziellp": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:alby": {
@@ -22512,6 +22833,10 @@
    "at": "2026-10-24T13:41:44Z",
    "hit": false
   },
+  "greenhouse:alixpartners": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": true
+  },
   "greenhouse:alkeus": {
    "at": "2026-10-24T13:41:43Z",
    "hit": true
@@ -22526,6 +22851,10 @@
   },
   "greenhouse:allbooked": {
    "at": "2026-10-24T13:41:39Z",
+   "hit": true
+  },
+  "greenhouse:allbright": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:allego": {
@@ -22578,6 +22907,14 @@
   },
   "greenhouse:allybehaviorcenters": {
    "at": "2026-10-24T13:41:42Z",
+   "hit": true
+  },
+  "greenhouse:alma31": {
+   "at": "2026-12-19T15:10:00Z",
+   "hit": false
+  },
+  "greenhouse:alnylampharmaceuticals": {
+   "at": "2026-12-19T15:10:00Z",
    "hit": true
   },
   "greenhouse:aloyoga": {
@@ -34792,6 +35129,10 @@
    "name": "14Technology",
    "src": "common crawl"
   },
+  "150bond": {
+   "name": "150Bond",
+   "src": "common crawl"
+  },
   "1800contacts": {
    "name": "1-800 Contacts"
   },
@@ -34805,6 +35146,10 @@
   },
   "1stavenuepower": {
    "name": "1Stavenuepower",
+   "src": "common crawl"
+  },
+  "2026_summer_intern_program": {
+   "name": "2026 Summer Intern Program",
    "src": "common crawl"
   },
   "21shares": {
@@ -34824,6 +35169,10 @@
   },
   "2k": {
    "name": "2K"
+  },
+  "2kczech": {
+   "name": "2Kczech",
+   "src": "common crawl"
   },
   "2kearlycareers": {
    "name": "2K"
@@ -34876,6 +35225,10 @@
   },
   "4paws": {
    "name": "4Paws",
+   "src": "common crawl"
+  },
+  "4psnl": {
+   "name": "4Psnl",
    "src": "common crawl"
   },
   "5364856uhdfnvbkldfnbhrpkdfgbdvtyhro": {
@@ -35166,6 +35519,10 @@
    "name": "Abclegalservices",
    "src": "common crawl"
   },
+  "abelsontaylor": {
+   "name": "Abelsontaylor",
+   "src": "common crawl"
+  },
   "abilitypath": {
    "name": "Abilitypath",
    "src": "common crawl"
@@ -35194,6 +35551,10 @@
    "name": "Abricareinc",
    "src": "common crawl"
   },
+  "absherconstruction": {
+   "name": "Absherconstruction",
+   "src": "common crawl"
+  },
   "absolicsinc": {
    "name": "Absolics"
   },
@@ -35203,6 +35564,10 @@
   },
   "absurdventures": {
    "name": "Absurdventures",
+   "src": "common crawl"
+  },
+  "academyofartsandtechnology": {
+   "name": "Academyofartsandtechnology",
    "src": "common crawl"
   },
   "acadiapharmaceuticals": {
@@ -35242,6 +35607,10 @@
   },
   "accesso": {
    "name": "Accesso",
+   "src": "common crawl"
+  },
+  "accesssystemsserviceops": {
+   "name": "Accesssystemsserviceops",
    "src": "common crawl"
   },
   "accordion": {
@@ -35297,6 +35666,10 @@
    "name": "Aclunj",
    "src": "common crawl"
   },
+  "acme": {
+   "name": "Acme",
+   "src": "common crawl"
+  },
   "acmelock&door": {
    "name": "Acmelock&Door",
    "src": "common crawl"
@@ -35325,6 +35698,10 @@
    "name": "Acryldata",
    "src": "common crawl"
   },
+  "acsg": {
+   "name": "Acsg",
+   "src": "common crawl"
+  },
   "acsjobs": {
    "name": "Acsjobs",
    "src": "common crawl"
@@ -35333,12 +35710,20 @@
    "name": "Act1Federal",
    "src": "common crawl"
   },
+  "actblue": {
+   "name": "Actblue",
+   "src": "common crawl"
+  },
   "action": {
    "name": "Action",
    "src": "common crawl"
   },
   "activate": {
    "name": "Activate",
+   "src": "common crawl"
+  },
+  "activelyai": {
+   "name": "Activelyai",
    "src": "common crawl"
   },
   "acuitymd": {
@@ -35371,8 +35756,16 @@
    "name": "Adaptivebiotechnologies",
    "src": "common crawl"
   },
+  "adaptivefinancialconsulting": {
+   "name": "Adaptivefinancialconsulting",
+   "src": "common crawl"
+  },
   "adaugeohealthcare": {
    "name": "Adaugeohealthcare",
+   "src": "common crawl"
+  },
+  "adcouncil": {
+   "name": "Adcouncil",
    "src": "common crawl"
   },
   "addatainitiative": {
@@ -35381,6 +35774,14 @@
   },
   "addepar1": {
    "name": "Addepar"
+  },
+  "addictivedesertdesigns": {
+   "name": "Addictivedesertdesigns",
+   "src": "common crawl"
+  },
+  "adeedo": {
+   "name": "Adeedo",
+   "src": "common crawl"
   },
   "adelphigraduatecareers": {
    "name": "Adelphigraduatecareers",
@@ -35391,6 +35792,10 @@
   },
   "adelphivaluesproveuk": {
    "name": "Adelphivaluesproveuk",
+   "src": "common crawl"
+  },
+  "adfinternational": {
+   "name": "Adfinternational",
    "src": "common crawl"
   },
   "adicettherapeuticsinc": {
@@ -35407,6 +35812,10 @@
   },
   "administrative": {
    "name": "Administrative",
+   "src": "common crawl"
+  },
+  "admios": {
+   "name": "Admios",
    "src": "common crawl"
   },
   "adswerveinc": {
@@ -35439,6 +35848,10 @@
   },
   "aechelontechnology": {
    "name": "Aechelontechnology",
+   "src": "common crawl"
+  },
+  "aegissortation": {
+   "name": "Aegissortation",
    "src": "common crawl"
   },
   "aegisventures": {
@@ -35475,6 +35888,10 @@
    "name": "Affinidi",
    "src": "common crawl"
   },
+  "affinipay": {
+   "name": "Affinipay",
+   "src": "common crawl"
+  },
   "affinipay1": {
    "name": "Affinipay1",
    "src": "common crawl"
@@ -35488,6 +35905,10 @@
   },
   "affirmedrxpbc": {
    "name": "AffirmedRx"
+  },
+  "affle": {
+   "name": "Affle",
+   "src": "common crawl"
   },
   "afresh": {
    "name": "Afresh",
@@ -35528,12 +35949,24 @@
    "name": "Agencywithin",
    "src": "common crawl"
   },
+  "ageoflearninginc": {
+   "name": "Ageoflearninginc",
+   "src": "common crawl"
+  },
+  "agero": {
+   "name": "Agero",
+   "src": "common crawl"
+  },
   "agibank": {
    "name": "Agibank",
    "src": "common crawl"
   },
   "agibankvagasfuturas": {
    "name": "Agibankvagasfuturas",
+   "src": "common crawl"
+  },
+  "agilerobotsse": {
+   "name": "Agilerobotsse",
    "src": "common crawl"
   },
   "agilesix": {
@@ -35546,6 +35979,10 @@
   },
   "agilize": {
    "name": "Agilize",
+   "src": "common crawl"
+  },
+  "agilysys": {
+   "name": "Agilysys",
    "src": "common crawl"
   },
   "agoda": {
@@ -35666,6 +36103,10 @@
    "name": "Ajboggs",
    "src": "common crawl"
   },
+  "akayshaenergy": {
+   "name": "Akayshaenergy",
+   "src": "common crawl"
+  },
   "akersystems": {
    "name": "Akersystems",
    "src": "common crawl"
@@ -35701,6 +36142,10 @@
    "name": "Akuity",
    "src": "common crawl"
   },
+  "akunacapital": {
+   "name": "Akunacapital",
+   "src": "common crawl"
+  },
   "akunacapitaloci": {
    "name": "Akuna Capital"
   },
@@ -35724,6 +36169,10 @@
    "one_liner": "Full-stack VLEO satellite missions",
    "team_size": 55,
    "yc": "Winter 2021"
+  },
+  "albertmackenziellp": {
+   "name": "Albertmackenziellp",
+   "src": "common crawl"
   },
   "alertmedia": {
    "name": "Alertmedia",
@@ -35756,6 +36205,10 @@
    "name": "Aligned",
    "src": "common crawl"
   },
+  "alixpartners": {
+   "name": "Alixpartners",
+   "src": "common crawl"
+  },
   "alkeus": {
    "name": "Alkeus",
    "src": "common crawl"
@@ -35769,6 +36222,10 @@
   },
   "allbooked": {
    "name": "Allbooked",
+   "src": "common crawl"
+  },
+  "allbright": {
+   "name": "Allbright",
    "src": "common crawl"
   },
   "allcareers": {
@@ -35827,6 +36284,10 @@
   },
   "alma": {
    "name": "Alma"
+  },
+  "alnylampharmaceuticals": {
+   "name": "Alnylampharmaceuticals",
+   "src": "common crawl"
   },
   "aloyoga": {
    "name": "Aloyoga",
@@ -39364,6 +39825,9 @@
    "name": "Democracypreppublicschools",
    "src": "common crawl"
   },
+  "densityai": {
+   "name": "DensityAI"
+  },
   "dept": {
    "name": "Dept",
    "src": "common crawl"
@@ -41820,7 +42284,7 @@
    "name": "Jumio"
   },
   "juno": {
-   "hq": "London, England, United Kingdom",
+   "hq": "San Francisco, CA, USA",
    "name": "Juno",
    "one_liner": "AI Health Assistant for Chronic Illness",
    "team_size": 4,
@@ -49656,6 +50120,9 @@
   "AntonPaar1": {
    "name": "Anton Paar"
   },
+  "ApexCleanEnergy": {
+   "name": "Apex Clean Energy"
+  },
   "AristaNetworks": {
    "name": "Arista Networks"
   },
@@ -50371,7 +50838,7 @@
    "name": "System Canada Technologies"
   }
  },
- "updated": "2026-12-18T15:59:26Z",
+ "updated": "2026-12-19T15:10:00Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -55577,7 +56044,7 @@
     "Transportation"
    ],
    "name": "Applied Intuition",
-   "stage": "Growth",
+   "stage": "other",
    "team_size": 1637,
    "vcs": [
     "Kleiner Perkins",
@@ -56725,11 +57192,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -60486,7 +60953,7 @@
    ],
    "name": "Boom Supersonic",
    "stage": "series_b",
-   "team_size": 358,
+   "team_size": 374,
    "vcs": [
     "Bessemer Venture Partners",
     "8VC"
@@ -66673,11 +67140,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -67528,11 +67996,12 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "AI"
+    "E-Learning",
+    "Education Management"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 65,
+   "team_size": 5,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -69792,7 +70261,7 @@
     "SaaS"
    ],
    "name": "Eve",
-   "stage": "Series A",
+   "stage": "Venture",
    "team_size": 405,
    "vcs": [
     "Lightspeed",
@@ -71391,7 +71860,7 @@
    ],
    "name": "Fleet AI",
    "stage": "Series A",
-   "team_size": 111,
+   "team_size": 109,
    "vcs": [
     "Bain Capital Ventures"
    ]
@@ -73961,14 +74430,14 @@
     "GV"
    ],
    "markets": [
-    "Automotive",
-    "Mobility",
-    "Renewables & Environment",
-    "Transportation"
+    "Banking",
+    "Financial Services",
+    "Fintech",
+    "Payments"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
-   "team_size": 21,
+   "team_size": 3,
    "vcs": [
     "Bessemer Venture Partners",
     "GV"
@@ -76884,7 +77353,7 @@
   "instana": {
    "investors": [],
    "name": "Instana",
-   "stage": "acquisition",
+   "stage": "series_unknown",
    "vcs": [
     "Accel"
    ]
@@ -79730,12 +80199,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -80810,7 +81278,7 @@
    ],
    "name": "Mach Industries",
    "stage": "series_c",
-   "team_size": 391,
+   "team_size": 474,
    "vcs": [
     "Sequoia Capital",
     "Khosla Ventures"
@@ -89088,7 +89556,7 @@
     "AI"
    ],
    "name": "Phonic",
-   "stage": "seed",
+   "stage": "Seed funded",
    "vcs": [
     "Lux Capital",
     "Felicis"
@@ -95075,7 +95543,7 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
-   "stage": "Venture",
+   "stage": "Growth",
    "team_size": 160,
    "vcs": [
     "Sequoia Capital",
@@ -98757,7 +99225,7 @@
    ],
    "name": "Sunday",
    "stage": "Growth",
-   "team_size": 241,
+   "team_size": 105,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -102509,10 +102977,11 @@
     "Fintech"
    ],
    "name": "UniSwap",
-   "stage": "Series A",
+   "stage": "Growth",
    "team_size": 249,
    "vcs": [
-    "Union Square Ventures"
+    "Union Square Ventures",
+    "Andreessen Horowitz"
    ]
   },
   "unitegenomics": {
@@ -106824,6 +107293,9 @@
   "ag.wd3.myworkdayjobs.com|ag|airbus": {
    "name": "Airbus"
   },
+  "aggreko.wd3.myworkdayjobs.com|aggreko|aggreko_careers_1": {
+   "name": "Aggreko"
+  },
   "agilent.wd5.myworkdayjobs.com|agilent|Agilent_Careers": {
    "name": "Agilent Technologies"
   },
@@ -108797,6 +109269,9 @@
   },
   "gaig.wd1.myworkdayjobs.com|gaig|National_Interstate_External": {
    "name": "National Interstate Insurance"
+  },
+  "galderma.wd3.myworkdayjobs.com|galderma|External": {
+   "name": "Galderma"
   },
   "gapinc.wd1.myworkdayjobs.com|gapinc|GAPINC": {
    "name": "GAP"
@@ -110862,6 +111337,9 @@
   "pultegroup.wd1.myworkdayjobs.com|pultegroup|PGI": {
    "name": "PulteGroup"
   },
+  "puma.wd502.myworkdayjobs.com|puma|jobs_at_puma": {
+   "name": "Puma"
+  },
   "pureinsurance.wd5.myworkdayjobs.com|pureinsurance|pure": {
    "name": "PURE Insurance"
   },
@@ -111125,6 +111603,9 @@
   },
   "rollsroyce.wd3.myworkdayjobs.com|rollsroyce|professional": {
    "name": "Rolls-Royce"
+  },
+  "rosendin.wd1.myworkdayjobs.com|rosendin|Careers": {
+   "name": "Rosendin"
   },
   "roswellpark.wd5.myworkdayjobs.com|roswellpark|ExternalCareers": {
    "name": "Roswell Park Comprehensive Cancer Center"
@@ -111803,6 +112284,9 @@
   },
   "tplink.wd503.myworkdayjobs.com|tplink|External": {
    "name": "TP-Link Systems"
+  },
+  "trafigura.wd3.myworkdayjobs.com|trafigura|TrafiguraCareerSite": {
+   "name": "Trafigura"
   },
   "transamerica.wd5.myworkdayjobs.com|transamerica|AEGONAM": {
    "name": "Aegon Asset Management"
@@ -112701,7 +113185,7 @@
    "hit": null
   },
   "adalat-ai": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "adam": {
@@ -112961,7 +113445,7 @@
    "hit": null
   },
   "aircaps-ai": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "airfordable": {
@@ -113417,7 +113901,7 @@
    "hit": null
   },
   "anywhere": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:13Z",
    "hit": null
   },
   "aoa-dx-inc": {
@@ -114105,7 +114589,7 @@
    "hit": null
   },
   "avout": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "avro-life-science": {
@@ -114149,7 +114633,7 @@
    "hit": null
   },
   "axiomat": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "axionorbital-space": {
@@ -114840,6 +115324,10 @@
    "at": "2026-12-05T18:03:57Z",
    "hit": null
   },
+  "brookset": {
+   "at": "2026-12-19T14:58:14Z",
+   "hit": null
+  },
   "brown-foods": {
    "at": "2026-12-05T18:03:40Z",
    "hit": null
@@ -115397,7 +115885,7 @@
    "hit": null
   },
   "championeffect": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "championeffect-inc": {
@@ -117629,7 +118117,7 @@
    "hit": null
   },
   "evie": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "evolve-makers-of-podcast-app-and-rest": {
@@ -118217,7 +118705,7 @@
    "hit": null
   },
   "fluxcap": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "fly-io": {
@@ -118273,7 +118761,7 @@
    "hit": null
   },
   "foreshadow-industries": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "foresight": {
@@ -118593,7 +119081,7 @@
    "hit": null
   },
   "gentle-health": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "genuity": {
@@ -118937,7 +119425,7 @@
    "hit": null
   },
   "gru-space": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "grubmarket": {
@@ -119369,7 +119857,7 @@
    "hit": "greenhouse:hiro"
   },
   "hiro-industries": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "histowiz": {
@@ -121469,7 +121957,7 @@
    "hit": "ashby:mantle"
   },
   "mantle-machines": {
-   "at": "2026-12-04T17:55:33Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "mantys": {
@@ -122177,7 +122665,7 @@
    "hit": "ashby:modus"
   },
   "mogura": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:13Z",
    "hit": null
   },
   "moichor": {
@@ -123149,7 +123637,7 @@
    "hit": null
   },
   "openlake-technologies": {
-   "at": "2026-12-04T17:55:33Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "openlayer": {
@@ -123317,7 +123805,7 @@
    "hit": null
   },
   "organizely": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "orgo": {
@@ -124201,7 +124689,7 @@
    "hit": null
   },
   "plover-labs": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "ploy": {
@@ -124393,7 +124881,7 @@
    "hit": "lever:postera"
   },
   "posthaven": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "posthog": {
@@ -125049,7 +125537,7 @@
    "hit": null
   },
   "reason": {
-   "at": "2026-12-04T17:55:33Z",
+   "at": "2026-12-19T14:58:13Z",
    "hit": null
   },
   "reason-machines": {
@@ -125681,7 +126169,7 @@
    "hit": "greenhouse:roofr"
   },
   "rook-space": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:16Z",
    "hit": null
   },
   "roomstorm": {
@@ -126291,6 +126779,10 @@
   "shaped": {
    "at": "2026-12-05T18:01:24Z",
    "hit": null
+  },
+  "shapescale": {
+   "at": "2026-12-19T14:58:13Z",
+   "hit": "ashby:shapescale"
   },
   "sharpe": {
    "at": "2026-12-05T18:01:55Z",
@@ -127800,6 +128292,10 @@
    "at": "2026-12-05T18:03:25Z",
    "hit": null
   },
+  "taskhorse": {
+   "at": "2026-12-19T14:58:14Z",
+   "hit": null
+  },
   "tasklet-2": {
    "at": "2026-12-06T17:51:17Z",
    "hit": null
@@ -128369,7 +128865,7 @@
    "hit": null
   },
   "traceroot": {
-   "at": "2026-12-04T17:55:31Z",
+   "at": "2026-12-19T14:58:13Z",
    "hit": null
   },
   "traceroot-ai": {
@@ -128509,7 +129005,7 @@
    "hit": null
   },
   "trepo": {
-   "at": "2026-12-04T17:55:40Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "trestle-biotherapeutics": {
@@ -129137,7 +129633,7 @@
    "hit": null
   },
   "veriad": {
-   "at": "2026-11-22T17:07:55Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "veriff": {
@@ -129177,7 +129673,7 @@
    "hit": null
   },
   "versine": {
-   "at": "2026-12-04T17:55:32Z",
+   "at": "2026-12-19T14:58:14Z",
    "hit": null
   },
   "version-story-compare": {
