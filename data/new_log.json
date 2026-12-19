@@ -1,6 +1,88 @@
 [
  {
   "backers": [
+   "Accel"
+  ],
+  "company": "LinkedIn",
+  "first_seen": "2026-12-19T20:28:29Z",
+  "fit": 1,
+  "id": "url:linkedin.com/jobs/view/information-security-engineering-intern-detection-response-summer-2027-at-linkedin-4500066381",
+  "location": "Sunnyvale, CA, USA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 3,
+  "term": "Summer 2027",
+  "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+  "type": "bigtech",
+  "url": "https://www.linkedin.com/jobs/view/information-security-engineering-intern-detection-response-summer-2027-at-linkedin-4500066381"
+ },
+ {
+  "backers": [],
+  "company": "Tesla",
+  "first_seen": "2026-12-19T20:28:29Z",
+  "fit": 1,
+  "id": "url:tesla.com/careers/search/job/293527",
+  "location": "Palo Alto, CA",
+  "posted_at": null,
+  "score": 3,
+  "signal": 2,
+  "term": "Summer 2027",
+  "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+  "type": "bigtech",
+  "url": "https://www.tesla.com/careers/search/job/293527"
+ },
+ {
+  "backers": [],
+  "company": "Uber",
+  "first_seen": "2026-12-19T20:28:29Z",
+  "fit": 2,
+  "id": "url:iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
+  "location": "Seattle, WA; SF; Sunnyvale, CA",
+  "posted_at": null,
+  "score": 4,
+  "signal": 2,
+  "term": "",
+  "title": "Software Engineer Intern",
+  "type": "bigtech",
+  "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243"
+ },
+ {
+  "backers": [
+   "Andreessen Horowitz",
+   "Felicis"
+  ],
+  "company": "Exowatt",
+  "first_seen": "2026-12-19T20:28:29Z",
+  "fit": 4,
+  "id": "lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+  "location": "Austin, TX; Miami, FL",
+  "posted_at": "2026-12-19T11:43:28Z",
+  "score": 8,
+  "signal": 4,
+  "term": "Spring 2027",
+  "title": "Physical Systems & AI Spring Intern (Austin)",
+  "type": "startup",
+  "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e"
+ },
+ {
+  "backers": [
+   "Accel"
+  ],
+  "company": "GoFundMe",
+  "first_seen": "2026-12-19T20:28:29Z",
+  "fit": 4,
+  "id": "gh:8380612",
+  "location": "San Francisco, CA",
+  "posted_at": "2026-12-18T14:41:12Z",
+  "score": 7,
+  "signal": 3,
+  "term": "2027",
+  "title": "Infrastructure Security Intern (2027)",
+  "type": "startup",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612"
+ },
+ {
+  "backers": [
    "Lightspeed"
   ],
   "company": "Normalyze",
@@ -7962,80 +8044,5 @@
   "title": "Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure",
   "type": "bigtech",
   "url": "https://go.vansh.nyc/18u"
- },
- {
-  "backers": [],
-  "company": "TikTok",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/18t",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "AI Software Engineer Project Intern, Transaction Platform",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/18t"
- },
- {
-  "backers": [],
-  "company": "TikTok",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 4,
-  "id": "url:go.vansh.nyc/18s",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 6,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Software Engineer Intern, Recommendation Infra, Performance Efficiency",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/18s"
- },
- {
-  "backers": [],
-  "company": "TikTok",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/18r",
-  "location": "Seattle, WA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Intern, Global E-Commerce Search",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/18r"
- },
- {
-  "backers": [],
-  "company": "TikTok",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/18q",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Fall",
-  "title": "Software Engineer Intern, Search Architecture",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/18q"
- },
- {
-  "backers": [],
-  "company": "TikTok",
-  "first_seen": "2026-11-01T09:56:32Z",
-  "fit": 2,
-  "id": "url:go.vansh.nyc/18p",
-  "location": "San Jose, CA",
-  "posted_at": null,
-  "score": 4,
-  "signal": 2,
-  "term": "Summer",
-  "title": "Machine Learning Engineer Intern, Search Quality",
-  "type": "bigtech",
-  "url": "https://go.vansh.nyc/18p"
  }
 ]
