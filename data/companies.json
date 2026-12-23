@@ -1673,6 +1673,9 @@
    "name": "Alternativepayments",
    "src": "common crawl"
   },
+  "alterra-labs": {
+   "name": "Alterra Labs"
+  },
   "altimate": {
    "name": "Altimate",
    "src": "common crawl"
@@ -2069,7 +2072,7 @@
    "hq": "San Francisco, CA, USA",
    "name": "Arga Labs",
    "one_liner": "Full-stack infrastructure to test and train self-improving agents",
-   "team_size": 6,
+   "team_size": 7,
    "yc": "Spring 2026"
   },
   "argon-ai": {
@@ -3488,10 +3491,10 @@
    "yc": "Summer 2023"
   },
   "casco": {
-   "hq": null,
+   "hq": "San Francisco, CA, USA",
    "name": "Casco",
    "one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
-   "team_size": 10,
+   "team_size": 20,
    "yc": "Spring 2025"
   },
   "casium": {
@@ -7518,6 +7521,9 @@
   "ironcladhq": {
    "name": "Ironcladhq",
    "src": "common crawl"
+  },
+  "ironsite": {
+   "name": "Ironsite"
   },
   "isembard": {
    "name": "Isembard"
@@ -12056,6 +12062,9 @@
    "one_liner": "AI patent drafting, prosecution, litigation and more for legal teams.",
    "team_size": 70,
    "yc": "Summer 2023"
+  },
+  "sophos": {
+   "name": "Sophos"
   },
   "sorare": {
    "name": "Sorare"
@@ -39719,6 +39728,9 @@
    "name": "Cvx",
    "src": "common crawl"
   },
+  "cylndrstudios": {
+   "name": "CYLNDR Studios"
+  },
   "cyluscybersecurity": {
    "name": "Cyluscybersecurity",
    "src": "common crawl"
@@ -49393,7 +49405,7 @@
   "prosper": {
    "hq": "New York City, NY, USA",
    "name": "Prosper Funding",
-   "one_liner": "AI Phone Agents for Healthcare Operations",
+   "one_liner": "AI that turns patient demand into revenue growth",
    "team_size": 60,
    "yc": "Summer 2023"
   },
@@ -50931,9 +50943,12 @@
   },
   "systemCanadaTechnologies": {
    "name": "System Canada Technologies"
+  },
+  "techo-bloc": {
+   "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-22T16:43:28Z",
+ "updated": "2026-12-23T17:07:09Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53690,10 +53705,38 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Security"
+    "Advertising",
+    "Aerospace",
+    "Application Software",
+    "Biometrics",
+    "Biotechnology",
+    "Business/Productivity Software",
+    "Data & Analytics",
+    "Digital Identity",
+    "E-Commerce",
+    "Enterprise Software",
+    "Hospitality",
+    "Identity Management",
+    "Information Security",
+    "Information Technology",
+    "IT Services and IT Consulting",
+    "Mobile",
+    "Payments",
+    "Privacy",
+    "Privacy and Security",
+    "Retail",
+    "Science and Engineering",
+    "Security",
+    "Software",
+    "Technology",
+    "Technology And Computing",
+    "Transportation",
+    "Travel",
+    "Travel & Leisure",
+    "Travel & Tourism"
    ],
    "name": "Airside",
-   "stage": "Growth",
+   "stage": "Series B",
    "team_size": 12,
    "vcs": [
     "8VC",
@@ -56427,7 +56470,7 @@
     "Specialized Finance"
    ],
    "name": "Arc",
-   "stage": "Growth",
+   "stage": "Acquisition",
    "vcs": [
     "NFX",
     "Menlo Ventures",
@@ -57302,11 +57345,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -60102,9 +60145,39 @@
     "Pantera Capital"
    ],
    "markets": [
+    "Asset Management",
+    "Bitcoin",
+    "Blockchain",
+    "Blockchain and Cryptocurrency",
+    "Cryptocurrency",
+    "Custody",
+    "Cybersecurity",
+    "Data Storage",
+    "Digital Assets",
+    "Digital Currency",
+    "Digital Wallet",
+    "Enterprise Software",
+    "Finance",
     "Financial Services",
+    "Financial Software",
+    "Financing",
     "Fintech",
-    "Security"
+    "Information Security",
+    "Lending",
+    "Other Financial Services",
+    "Payments",
+    "Physical Security",
+    "Portfolio",
+    "Security",
+    "Settlement",
+    "Software",
+    "Staking",
+    "Storage",
+    "Tax",
+    "Technology",
+    "Trading",
+    "Virtual Currency",
+    "Wealth Management"
    ],
    "name": "BitGo",
    "stage": "Ipo",
@@ -60196,11 +60269,10 @@
   "bitwiseassetmanagement": {
    "investors": [],
    "markets": [
+    "Asset Management",
     "Blockchain",
     "Cryptocurrency",
-    "Financial Services",
-    "Payments",
-    "Software"
+    "Financial Services"
    ],
    "name": "Bitwise Asset Management",
    "vcs": [
@@ -60212,7 +60284,8 @@
    "name": "BlaBlaCar",
    "stage": "other",
    "vcs": [
-    "Insight Partners"
+    "Insight Partners",
+    "Accel"
    ]
   },
   "blackbird": {
@@ -61220,6 +61293,14 @@
    "team_size": 3,
    "vcs": [
     "Initialized Capital"
+   ]
+  },
+  "braintree": {
+   "investors": [],
+   "name": "Braintree",
+   "stage": "acquisition",
+   "vcs": [
+    "Accel"
    ]
   },
   "brale": {
@@ -63499,9 +63580,13 @@
     "South Park Commons"
    ],
    "markets": [
-    "AI",
-    "Digital Health",
-    "Hospital & Health Care"
+    "Artificial Intelligence (AI)",
+    "Data & Analytics",
+    "Enterprise Systems (Healthcare)",
+    "Health Care",
+    "Hospital",
+    "Science and Engineering",
+    "Software"
    ],
    "name": "Charta Health",
    "stage": "series_a",
@@ -65814,13 +65899,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -67249,12 +67332,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -70378,7 +70460,7 @@
     "SaaS"
    ],
    "name": "Eve",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 405,
    "vcs": [
     "Lightspeed",
@@ -71748,7 +71830,7 @@
     "Marketing and Advertising"
    ],
    "name": "Firefly",
-   "stage": "series_b",
+   "stage": "Growth",
    "team_size": 337,
    "vcs": [
     "GV",
@@ -72729,11 +72811,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Fintech"
+    "Health, Wellness and Fitness"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 119,
+   "team_size": 148,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -74547,10 +74629,10 @@
     "GV"
    ],
    "markets": [
-    "Banking",
-    "Financial Services",
-    "Fintech",
-    "Payments"
+    "Automotive",
+    "Mobility",
+    "Renewables & Environment",
+    "Transportation"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -78414,7 +78496,7 @@
     "Prediction Markets"
    ],
    "name": "Kalshi",
-   "stage": "Growth",
+   "stage": "Series A",
    "team_size": 661,
    "vcs": [
     "Sequoia Capital",
@@ -80332,12 +80414,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -82108,6 +82189,18 @@
    "team_size": 32,
    "vcs": [
     "NEA"
+   ]
+  },
+  "matter": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Mobile"
+   ],
+   "name": "Matter",
+   "vcs": [
+    "GV"
    ]
   },
   "matterlabs": {
@@ -89863,12 +89956,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Computer Hardware",
-    "Telecommunications"
+    "Fintech",
+    "SaaS"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 417,
+   "team_size": 447,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -92253,7 +92346,8 @@
     "Greylock Partners",
     "GV",
     "Lightspeed",
-    "Roanoke Regional Partnership"
+    "Roanoke Regional Partnership",
+    "WestCap"
    ],
    "markets": [
     "Fintech"
@@ -95693,7 +95787,7 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Sesame",
-   "stage": "Venture",
+   "stage": "Growth",
    "team_size": 160,
    "vcs": [
     "Sequoia Capital",
@@ -98621,6 +98715,20 @@
    "team_size": 156,
    "vcs": [
     "Sequoia Capital"
+   ]
+  },
+  "starthaven": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Computer & Network Security"
+   ],
+   "name": "StartHaven",
+   "stage": "Seed funded",
+   "team_size": 12,
+   "vcs": [
+    "GV"
    ]
   },
   "startree": {
@@ -101554,11 +101662,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "Entertainment",
-    "Video Games"
+    "Enterprise Software",
+    "Fintech",
+    "Payments",
+    "SaaS"
    ],
    "name": "Toast",
-   "team_size": 18,
+   "team_size": 7864,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -102496,7 +102606,8 @@
   },
   "truthsystems": {
    "investors": [
-    "Lightspeed"
+    "Lightspeed",
+    "Gradient Ventures"
    ],
    "markets": [
     "AI"
@@ -105805,12 +105916,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Research"
+    "Delivery Services",
+    "Food & Beverages"
    ],
    "name": "Wonder",
-   "stage": "Series A",
-   "team_size": 236,
+   "stage": "Growth",
+   "team_size": 10266,
    "vcs": [
     "NEA",
     "GV",
@@ -108402,6 +108513,9 @@
   },
   "carters.wd1.myworkdayjobs.com|carters|CartersCareers": {
    "name": "Carter's"
+  },
+  "castandcrew.wd503.myworkdayjobs.com|castandcrew|CastandCrew": {
+   "name": "Cast & Crew"
   },
   "cat.wd5.myworkdayjobs.com|cat|CaterpillarCareers": {
    "name": "Caterpillar Inc."
@@ -113185,7 +113299,7 @@
  },
  "yc_probe": {
   "0security": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:24Z",
    "hit": null
   },
   "10-by-10": {
@@ -113265,7 +113379,7 @@
    "hit": null
   },
   "a1base": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "a1zap-by-a1base": {
@@ -113533,7 +113647,7 @@
    "hit": null
   },
   "agentjam": {
-   "at": "2026-12-08T21:20:11Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "agentmart": {
@@ -115237,7 +115351,7 @@
    "hit": "ashby:blink"
   },
   "blinka": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "blitz": {
@@ -117129,7 +117243,7 @@
    "hit": "ashby:darwin"
   },
   "darwin-robotics": {
-   "at": "2026-12-08T21:20:10Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "dashlabs-ai": {
@@ -117169,7 +117283,7 @@
    "hit": "ashby:dataleap"
   },
   "datanode": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:23Z",
    "hit": null
   },
   "datasaur": {
@@ -118281,7 +118395,7 @@
    "hit": null
   },
   "everyapp": {
-   "at": "2026-12-08T21:20:10Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "evidence": {
@@ -118289,7 +118403,7 @@
    "hit": null
   },
   "evident-machines": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "evidently-ai": {
@@ -120249,7 +120363,7 @@
    "hit": null
   },
   "hyperbench": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "hyperbound": {
@@ -120809,7 +120923,7 @@
    "hit": null
   },
   "jog": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "joinlore": {
@@ -121913,7 +122027,7 @@
    "hit": null
   },
   "lumier": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "lumina": {
@@ -122445,7 +122559,7 @@
    "hit": null
   },
   "mendelia": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "mentalhappy": {
@@ -123653,7 +123767,7 @@
    "hit": null
   },
   "olympus-auto": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "oma-care": {
@@ -123809,7 +123923,7 @@
    "hit": null
   },
   "opencrawl": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "opencurriculum": {
@@ -123853,7 +123967,7 @@
    "hit": null
   },
   "openscale": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "opensea": {
@@ -123989,7 +124103,7 @@
    "hit": null
   },
   "ordo-labs": {
-   "at": "2026-12-08T21:20:11Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "organizely": {
@@ -124349,7 +124463,7 @@
    "hit": null
   },
   "paradev": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:23Z",
    "hit": null
   },
   "paragon": {
@@ -126672,6 +126786,10 @@
    "at": "2026-12-20T15:21:14Z",
    "hit": null
   },
+  "satorus-group": {
+   "at": "2026-12-23T16:35:22Z",
+   "hit": null
+  },
   "saturn": {
    "at": "2026-12-20T15:19:38Z",
    "hit": null
@@ -126681,7 +126799,7 @@
    "hit": null
   },
   "sauna": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "sava-trust-company": {
@@ -126785,7 +126903,7 @@
    "hit": null
   },
   "se3-labs": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "seabound": {
@@ -126881,7 +126999,7 @@
    "hit": null
   },
   "sensordev": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "sentient-os": {
@@ -126938,6 +127056,10 @@
   },
   "servo7": {
    "at": "2026-12-20T15:20:18Z",
+   "hit": null
+  },
+  "sesa": {
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "sf-tensor": {
@@ -127645,7 +127767,7 @@
    "hit": null
   },
   "spita-labs": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "splash-inc": {
@@ -128061,7 +128183,7 @@
    "hit": null
   },
   "summer-engine": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:23Z",
    "hit": null
   },
   "sunfarmer": {
@@ -128629,7 +128751,7 @@
    "hit": null
   },
   "terraferma": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "terrakotta": {
@@ -130073,7 +130195,7 @@
    "hit": null
   },
   "vorflux": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "vori": {
@@ -130381,7 +130503,7 @@
    "hit": null
   },
   "wingman-law": {
-   "at": "2026-12-08T21:20:09Z",
+   "at": "2026-12-23T16:35:22Z",
    "hit": null
   },
   "withasync": {
