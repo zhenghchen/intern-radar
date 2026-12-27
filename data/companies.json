@@ -40340,7 +40340,7 @@
   "elite": {
    "hq": "San Francisco, CA, USA",
    "name": "Elite",
-   "one_liner": "Healthcare AI",
+   "one_liner": "Super Intelligence for government and healthcare",
    "team_size": 2,
    "yc": "Summer 2026"
   },
@@ -40731,6 +40731,9 @@
   },
   "federato": {
    "name": "Federato"
+  },
+  "fedwritersinc": {
+   "name": "FedWriters"
   },
   "feedzai": {
    "name": "Feedzai",
@@ -50984,7 +50987,7 @@
    "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-26T16:06:50Z",
+ "updated": "2026-12-27T16:42:04Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53309,18 +53312,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -54658,13 +54664,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Productivity",
-    "SaaS"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 425,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -57358,7 +57363,7 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
    "stage": "Series A",
@@ -67314,11 +67319,12 @@
     "GV"
    ],
    "markets": [
-    "AI"
+    "Enterprise Software",
+    "SaaS"
    ],
    "name": "daydream",
-   "stage": "Seed funded",
-   "team_size": 59,
+   "stage": "Series A",
+   "team_size": 24,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -68177,12 +68183,11 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "E-Learning",
-    "Education Management"
+    "AI"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 5,
+   "team_size": 65,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -72802,11 +72807,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Health, Wellness and Fitness"
+    "Fintech"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 148,
+   "team_size": 119,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -79865,13 +79870,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Climate",
-    "Energy Transition",
-    "Renewables & Environment"
+    "Enterprise Software",
+    "Retail",
+    "SaaS"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 111,
+   "team_size": 408,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -89957,12 +89962,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Fintech",
-    "SaaS"
+    "Computer Hardware",
+    "Telecommunications"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 447,
+   "team_size": 417,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -101144,6 +101149,14 @@
     "Felicis"
    ]
   },
+  "testsigma": {
+   "investors": [],
+   "name": "Testsigma",
+   "stage": "series_a",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "tetrascience": {
    "investors": [
     "First Round Capital"
@@ -105924,12 +105937,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Delivery Services",
-    "Food & Beverages"
+    "Enterprise Software",
+    "Research"
    ],
    "name": "Wonder",
-   "stage": "Growth",
-   "team_size": 10266,
+   "stage": "Series A",
+   "team_size": 236,
    "vcs": [
     "NEA",
     "GV",
@@ -107931,6 +107944,9 @@
   "asuep.wd5.myworkdayjobs.com|asuep|ASUFoundation": {
    "name": "Arizona State University"
   },
+  "asuep.wd5.myworkdayjobs.com|asuep|skysonginnovations": {
+   "name": "Skysong Innovations"
+  },
   "asurion.wd5.myworkdayjobs.com|asurion|asurioncareers_us": {
    "name": "Asurion"
   },
@@ -109785,6 +109801,9 @@
   "greyco.wd108.myworkdayjobs.com|greyco|GTI": {
    "name": "Greystone"
   },
+  "greystar.wd1.myworkdayjobs.com|greystar|Campus": {
+   "name": "Greystar Worldwide"
+  },
   "greystar.wd1.myworkdayjobs.com|greystar|International_Career_Site": {
    "name": "Greystar Worldwide"
   },
@@ -110036,6 +110055,9 @@
   },
   "hyvee.wd1.myworkdayjobs.com|hyvee|HyVeeCareers": {
    "name": "Hy-Vee"
+  },
+  "hyvee.wd1.myworkdayjobs.com|hyvee|midwestheritagecareers": {
+   "name": "Midwest Heritage"
   },
   "ia.wd3.myworkdayjobs.com|ia|Professional": {
    "name": "iA Financial Group"
@@ -112914,6 +112936,9 @@
   "unisys.wd5.myworkdayjobs.com|unisys|External": {
    "name": "Unisys"
   },
+  "united.wd108.myworkdayjobs.com|united|Direct_Apply": {
+   "name": "United Airlines"
+  },
   "unitytech.wd1.myworkdayjobs.com|unitytech|Unity": {
    "name": "Unity"
   },
@@ -115226,7 +115251,7 @@
    "hit": null
   },
   "bayworks": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "bby": {
@@ -115270,7 +115295,7 @@
    "hit": null
   },
   "before-health": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "beglaubigtde": {
@@ -118030,7 +118055,7 @@
    "hit": null
   },
   "dualizer": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "duckie": {
@@ -118038,7 +118063,7 @@
    "hit": null
   },
   "duet-machines": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "duffel": {
@@ -120822,7 +120847,7 @@
    "hit": null
   },
   "instabox": {
-   "at": "2026-12-13T01:08:21Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "instacrops": {
@@ -121934,7 +121959,7 @@
    "hit": null
   },
   "limnion": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "limrun": {
@@ -124338,7 +124363,7 @@
    "hit": null
   },
   "osmaura": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "osmind": {
@@ -126306,7 +126331,7 @@
    "hit": null
   },
   "repovive": {
-   "at": "2026-12-13T01:08:20Z",
+   "at": "2026-12-27T16:08:07Z",
    "hit": null
   },
   "reprompt": {
