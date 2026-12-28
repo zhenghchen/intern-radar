@@ -40340,7 +40340,7 @@
   "elite": {
    "hq": "San Francisco, CA, USA",
    "name": "Elite",
-   "one_liner": "Super Intelligence for government and healthcare",
+   "one_liner": "SuperIntelligence for government and healthcare",
    "team_size": 2,
    "yc": "Summer 2026"
   },
@@ -50987,7 +50987,7 @@
    "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-27T16:42:04Z",
+ "updated": "2026-12-28T20:18:39Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -55162,7 +55162,7 @@
     "Transportation"
    ],
    "name": "Amca",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 110,
    "vcs": [
     "Lux Capital",
@@ -57363,11 +57363,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Fintech"
+    "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Series A",
-   "team_size": 25,
+   "stage": "Seed funded",
+   "team_size": 73,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -65542,7 +65542,7 @@
   "conductorai": {
    "investors": [],
    "name": "ConductorAI",
-   "stage": "Venture",
+   "stage": "series_unknown",
    "vcs": [
     "Lux Capital",
     "Andreessen Horowitz"
@@ -67319,12 +67319,11 @@
     "GV"
    ],
    "markets": [
-    "Enterprise Software",
-    "SaaS"
+    "AI"
    ],
    "name": "daydream",
-   "stage": "Series A",
-   "team_size": 24,
+   "stage": "Seed funded",
+   "team_size": 59,
    "vcs": [
     "First Round Capital",
     "GV"
@@ -94922,7 +94921,7 @@
     "AI/ML"
    ],
    "name": "Sarvam AI",
-   "stage": "Growth",
+   "stage": "series_b",
    "team_size": 322,
    "vcs": [
     "Lightspeed",
@@ -99494,11 +99493,12 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Renewables & Environment"
+    "AI",
+    "Automation & Robotics"
    ],
    "name": "Sunday",
    "stage": "Growth",
-   "team_size": 105,
+   "team_size": 241,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -113867,7 +113867,7 @@
    "hit": null
   },
   "agi-deployment-company": {
-   "at": "2026-12-14T00:51:42Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "agilemd": {
@@ -115447,7 +115447,7 @@
    "hit": null
   },
   "biomes": {
-   "at": "2026-12-14T00:51:42Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "biorender": {
@@ -116867,7 +116867,7 @@
    "hit": null
   },
   "colony": {
-   "at": "2026-12-14T00:51:41Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "coloop": {
@@ -117119,7 +117119,7 @@
    "hit": null
   },
   "corgi": {
-   "at": "2026-12-14T00:51:41Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "corgi-insurance": {
@@ -118415,7 +118415,7 @@
    "hit": null
   },
   "enhanced-radar": {
-   "at": "2026-12-14T00:51:43Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "enjamb-labs": {
@@ -128538,6 +128538,10 @@
    "at": "2026-12-20T15:21:27Z",
    "hit": null
   },
+  "swarmageddon": {
+   "at": "2026-12-28T19:59:37Z",
+   "hit": null
+  },
   "swayable": {
    "at": "2026-10-23T23:56:09Z",
    "hit": "greenhouse:swayable"
@@ -128667,7 +128671,7 @@
    "hit": null
   },
   "taanai": {
-   "at": "2026-12-14T00:51:41Z",
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "tab": {
@@ -129328,6 +129332,10 @@
   },
   "torpedo-therapeutics": {
    "at": "2026-12-20T15:21:30Z",
+   "hit": null
+  },
+  "torque": {
+   "at": "2026-12-28T19:59:37Z",
    "hit": null
   },
   "torus": {
