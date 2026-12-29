@@ -1634,6 +1634,9 @@
    "name": "Alloyriver",
    "src": "common crawl"
   },
+  "allpurpose": {
+   "name": "All Purpose"
+  },
   "allspice": {
    "name": "Allspice",
    "src": "common crawl"
@@ -2695,6 +2698,9 @@
   "bedrockocean": {
    "name": "Bedrockocean",
    "src": "common crawl"
+  },
+  "beli": {
+   "name": "Beli"
   },
   "believer": {
    "name": "Believer",
@@ -4131,6 +4137,9 @@
    "name": "Comun",
    "src": "common crawl"
   },
+  "concept": {
+   "name": "Concept"
+  },
   "concourse": {
    "hq": "New York City, NY, USA",
    "name": "Concourse",
@@ -4495,6 +4504,9 @@
   "cylinderhealth": {
    "name": "Cylinderhealth",
    "src": "common crawl"
+  },
+  "cypherpunk": {
+   "name": "Cypherpunk"
   },
   "cytix": {
    "name": "Cytix",
@@ -8684,7 +8696,7 @@
   "magicpatterns": {
    "hq": "San Francisco, CA, USA",
    "name": "Magic Patterns",
-   "one_liner": "The design layer of your software facotry. ",
+   "one_liner": "AI prototyping tool",
    "team_size": 10,
    "yc": "Winter 2023"
   },
@@ -9662,6 +9674,9 @@
   "newtonx": {
    "name": "Newtonx",
    "src": "common crawl"
+  },
+  "newtson": {
+   "name": "Newtson Industries"
   },
   "nexos-ai": {
    "name": "Nexos Ai",
@@ -10939,8 +10954,12 @@
    "name": "PressW"
   },
   "primary": {
+   "hq": "San Francisco, CA, USA",
    "name": "Primary",
-   "src": "common crawl"
+   "one_liner": "Manufacturing superintelligence.",
+   "src": "common crawl",
+   "team_size": 2,
+   "yc": "Summer 2025"
   },
   "primer": {
    "name": "Primer"
@@ -13457,6 +13476,9 @@
    "one_liner": "The AI Support Agent for Ecommerce",
    "team_size": 26,
    "yc": "Winter 2023"
+  },
+  "zable": {
+   "name": "Lendable"
   },
   "zapier": {
    "hq": "San Francisco, CA, USA; Mountain View, CA, USA; Remote",
@@ -46786,6 +46808,9 @@
   "tebra": {
    "name": "Tebra"
   },
+  "techary": {
+   "name": "Techary"
+  },
   "techholding": {
    "name": "Techholding",
    "src": "common crawl"
@@ -50620,6 +50645,9 @@
   "NorthwesternMedicine": {
    "name": "Northwestern Medicine"
   },
+  "OurNationalConversation": {
+   "name": "Our National Conversation"
+  },
   "OxfamAmerica2": {
    "name": "Oxfam International"
   },
@@ -50987,7 +51015,7 @@
    "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-28T20:18:39Z",
+ "updated": "2026-12-29T17:33:00Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -54664,12 +54692,13 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Enterprise Software",
+    "Productivity",
+    "SaaS"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 425,
+   "team_size": 7,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -55162,7 +55191,7 @@
     "Transportation"
    ],
    "name": "Amca",
-   "stage": "Series A",
+   "stage": "Growth",
    "team_size": 110,
    "vcs": [
     "Lux Capital",
@@ -57366,8 +57395,8 @@
     "Leisure, Travel & Tourism"
    ],
    "name": "Ascend",
-   "stage": "Seed funded",
-   "team_size": 73,
+   "stage": "Series A",
+   "team_size": 25,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -61458,6 +61487,14 @@
     "Felicis"
    ]
   },
+  "brickbolt": {
+   "investors": [],
+   "name": "Brick&Bolt",
+   "stage": "series_a",
+   "vcs": [
+    "Accel"
+   ]
+  },
   "bridgeneurotech": {
    "investors": [],
    "name": "Bridge Neurotech ",
@@ -65542,7 +65579,7 @@
   "conductorai": {
    "investors": [],
    "name": "ConductorAI",
-   "stage": "series_unknown",
+   "stage": "Venture",
    "vcs": [
     "Lux Capital",
     "Andreessen Horowitz"
@@ -65866,11 +65903,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "AI"
+    "AI",
+    "Insurance"
    ],
    "name": "Corridor",
-   "stage": "Series A",
-   "team_size": 35,
+   "stage": "Seed funded",
+   "team_size": 13,
    "vcs": [
     "Felicis",
     "Bain Capital Ventures"
@@ -68182,11 +68220,12 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "AI"
+    "E-Learning",
+    "Education Management"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 65,
+   "team_size": 5,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -70455,7 +70494,7 @@
     "SaaS"
    ],
    "name": "Eve",
-   "stage": "Venture",
+   "stage": "Series A",
    "team_size": 405,
    "vcs": [
     "Lightspeed",
@@ -72806,11 +72845,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Fintech"
+    "Health, Wellness and Fitness"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 119,
+   "team_size": 148,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -78693,6 +78732,18 @@
     "Costanoa Ventures"
    ]
   },
+  "kernel": {
+   "investors": [
+    "Lightspeed"
+   ],
+   "markets": [
+    "AI"
+   ],
+   "name": "KERNEL",
+   "vcs": [
+    "Lightspeed"
+   ]
+  },
   "ketryx": {
    "investors": [
     "E14 Fund",
@@ -84235,6 +84286,18 @@
     "Bain Capital Ventures"
    ]
   },
+  "mstackai": {
+   "investors": [
+    "Lightspeed"
+   ],
+   "markets": [
+    "AI"
+   ],
+   "name": "Mstack AI",
+   "vcs": [
+    "Lightspeed"
+   ]
+  },
   "mstackchemicals": {
    "investors": [
     "Lightspeed"
@@ -85194,6 +85257,18 @@
    "team_size": 140,
    "vcs": [
     "Battery Ventures"
+   ]
+  },
+  "neurosterix": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Biotech/Pharma"
+   ],
+   "name": "Neurosterix",
+   "vcs": [
+    "GV"
    ]
   },
   "newenterpriseassociates": {
@@ -87412,6 +87487,20 @@
    "team_size": 40,
    "vcs": [
     "Bessemer Venture Partners"
+   ]
+  },
+  "oportun": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "Financial Services",
+    "Fintech"
+   ],
+   "name": "Oportun",
+   "team_size": 3811,
+   "vcs": [
+    "GV"
    ]
   },
   "opower": {
@@ -101685,11 +101774,13 @@
     "Lightspeed"
    ],
    "markets": [
-    "Entertainment",
-    "Video Games"
+    "Enterprise Software",
+    "Fintech",
+    "Payments",
+    "SaaS"
    ],
    "name": "Toast",
-   "team_size": 18,
+   "team_size": 7864,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -105937,12 +106028,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Research"
+    "Delivery Services",
+    "Food & Beverages"
    ],
    "name": "Wonder",
-   "stage": "Series A",
-   "team_size": 236,
+   "stage": "Growth",
+   "team_size": 10266,
    "vcs": [
     "NEA",
     "GV",
@@ -112489,6 +112580,9 @@
   "swbc.wd1.myworkdayjobs.com|swbc|swbccareers": {
    "name": "SWBC"
   },
+  "swbc.wd1.myworkdayjobs.com|swbc|swivel": {
+   "name": "SWBC"
+  },
   "swib.wd12.myworkdayjobs.com|swib|ext": {
    "name": "State of Wisconsin Investment Board"
   },
@@ -112937,6 +113031,9 @@
    "name": "Unisys"
   },
   "united.wd108.myworkdayjobs.com|united|Direct_Apply": {
+   "name": "United Airlines"
+  },
+  "united.wd108.myworkdayjobs.com|united|United_Airlines": {
    "name": "United Airlines"
   },
   "unitytech.wd1.myworkdayjobs.com|unitytech|Unity": {
@@ -114510,6 +114607,10 @@
    "at": "2026-12-20T15:19:22Z",
    "hit": null
   },
+  "archean-sciences": {
+   "at": "2026-12-29T17:13:02Z",
+   "hit": null
+  },
   "archform": {
    "at": "2026-12-20T15:19:09Z",
    "hit": null
@@ -114779,7 +114880,7 @@
    "hit": null
   },
   "asterline": {
-   "at": "2026-12-15T06:35:12Z",
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "asteroid": {
@@ -115975,7 +116076,7 @@
    "hit": null
   },
   "caladh": {
-   "at": "2026-12-15T06:35:02Z",
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "calii": {
@@ -116319,7 +116420,7 @@
    "hit": null
   },
   "central-blue": {
-   "at": "2026-12-15T06:35:02Z",
+   "at": "2026-12-29T17:13:02Z",
    "hit": null
   },
   "centralcoms": {
@@ -116676,6 +116777,10 @@
   },
   "cloudcruise": {
    "at": "2026-12-20T15:19:34Z",
+   "hit": null
+  },
+  "cloudfield": {
+   "at": "2026-12-29T17:13:02Z",
    "hit": null
   },
   "cloudglue": {
@@ -117043,7 +117148,7 @@
    "hit": null
   },
   "contourholdings": {
-   "at": "2026-12-15T06:35:02Z",
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "contraforce": {
@@ -119538,6 +119643,10 @@
    "at": "2026-12-26T15:41:14Z",
    "hit": null
   },
+  "general-context": {
+   "at": "2026-12-29T17:13:03Z",
+   "hit": null
+  },
   "general-context-labs": {
    "at": "2026-12-21T18:55:31Z",
    "hit": null
@@ -120272,6 +120381,10 @@
   },
   "hexclave": {
    "at": "2026-12-20T15:19:37Z",
+   "hit": null
+  },
+  "hexera": {
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "hey-telo": {
@@ -121271,7 +121384,7 @@
    "hit": null
   },
   "kanopy": {
-   "at": "2026-12-15T06:35:01Z",
+   "at": "2026-12-29T17:13:02Z",
    "hit": null
   },
   "kapa-ai": {
@@ -126475,7 +126588,7 @@
    "hit": null
   },
   "reworkd": {
-   "at": "2026-12-05T18:01:33Z",
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "rex-fit": {
@@ -126823,7 +126936,7 @@
    "hit": null
   },
   "ryhla": {
-   "at": "2026-12-15T06:35:01Z",
+   "at": "2026-12-29T17:13:01Z",
    "hit": null
   },
   "ryse": {
@@ -127103,7 +127216,7 @@
    "hit": null
   },
   "sculpta": {
-   "at": "2026-12-15T06:35:01Z",
+   "at": "2026-12-29T17:13:02Z",
    "hit": null
   },
   "se3-labs": {
