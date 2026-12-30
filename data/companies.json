@@ -51015,7 +51015,7 @@
    "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-29T17:33:00Z",
+ "updated": "2026-12-30T17:49:18Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -53340,21 +53340,18 @@
   "agora": {
    "investors": [],
    "markets": [
-    "B2B",
-    "Business Intelligence",
-    "Data Management",
-    "Enterprise Software",
+    "Financial Exchanges",
     "Financial Services",
+    "Financial Software",
     "Fintech",
     "Information Technology",
-    "PropTech",
-    "Real Estate",
-    "Real Estate Investment",
+    "Lending and Investments",
+    "Other Financial Services",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series B",
+   "stage": "Series A",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -57392,11 +57389,11 @@
     "Bessemer Ventures"
    ],
    "markets": [
-    "Leisure, Travel & Tourism"
+    "Fintech"
    ],
    "name": "Ascend",
    "stage": "Series A",
-   "team_size": 25,
+   "team_size": 113,
    "vcs": [
     "Felicis",
     "First Round Capital",
@@ -60185,6 +60182,20 @@
     "Sequoia Capital"
    ]
   },
+  "bites": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "AI",
+    "Delivery Services",
+    "Food & Beverages"
+   ],
+   "name": "Bites",
+   "vcs": [
+    "GV"
+   ]
+  },
   "bitgo": {
    "investors": [
     "Bain Capital",
@@ -61100,11 +61111,12 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Automotive",
-    "Climate"
+    "Consumer",
+    "Delivery Services",
+    "Transportation"
    ],
    "name": "Bolt",
-   "stage": "Series A",
+   "stage": "Growth",
    "team_size": 243,
    "vcs": [
     "Union Square Ventures",
@@ -65922,13 +65934,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -67385,7 +67395,8 @@
   "daylightsecurity": {
    "investors": [
     "Bain Capital",
-    "Bain Ventures"
+    "Bain Ventures",
+    "TechAviv"
    ],
    "markets": [
     "AI",
@@ -70494,7 +70505,7 @@
     "SaaS"
    ],
    "name": "Eve",
-   "stage": "Series A",
+   "stage": "Venture",
    "team_size": 405,
    "vcs": [
     "Lightspeed",
@@ -71519,7 +71530,7 @@
   "fervoenergy": {
    "investors": [],
    "name": "Fervo Energy",
-   "stage": "ipo",
+   "stage": "pre_seed",
    "vcs": [
     "DCVC"
    ]
@@ -72845,11 +72856,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Health, Wellness and Fitness"
+    "Fintech"
    ],
    "name": "Found",
    "stage": "Growth",
-   "team_size": 148,
+   "team_size": 119,
    "vcs": [
     "GV",
     "Lightspeed",
@@ -74150,6 +74161,14 @@
    "team_size": 32,
    "vcs": [
     "NEA"
+   ]
+  },
+  "glydways": {
+   "investors": [],
+   "name": "Glydways",
+   "stage": "series_c",
+   "vcs": [
+    "Khosla Ventures"
    ]
   },
   "goat": {
@@ -79776,6 +79795,19 @@
     "Bessemer Venture Partners"
    ]
   },
+  "launchpoint": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "AI",
+    "Marketing and Advertising"
+   ],
+   "name": "Launchpoint",
+   "vcs": [
+    "GV"
+   ]
+  },
   "laurel": {
    "investors": [
     "01 Advisors",
@@ -79920,13 +79952,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -80469,12 +80501,11 @@
     "Contrary"
    ],
    "markets": [
-    "Financial Services",
-    "Fintech"
+    "Telecommunications"
    ],
    "name": "Lightyear",
-   "stage": "Series A",
-   "team_size": 95,
+   "stage": "Growth",
+   "team_size": 75,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -81031,10 +81062,11 @@
     "SaaS"
    ],
    "name": "Loop",
-   "stage": "Growth",
+   "stage": "series_c",
    "team_size": 289,
    "vcs": [
-    "CRV"
+    "CRV",
+    "8VC"
    ]
   },
   "loophealth": {
@@ -90050,12 +90082,12 @@
     "South Park Commons"
    ],
    "markets": [
-    "Computer Hardware",
-    "Telecommunications"
+    "Fintech",
+    "SaaS"
    ],
    "name": "Pilot",
    "stage": "Growth",
-   "team_size": 417,
+   "team_size": 447,
    "vcs": [
     "Union Square Ventures",
     "Sequoia Capital"
@@ -92100,6 +92132,20 @@
    "team_size": 12,
    "vcs": [
     "Sequoia Capital"
+   ]
+  },
+  "quinn": {
+   "investors": [
+    "GV"
+   ],
+   "markets": [
+    "AI",
+    "Enterprise Software",
+    "SaaS"
+   ],
+   "name": "Quinn",
+   "vcs": [
+    "GV"
    ]
   },
   "quinyx": {
@@ -99053,6 +99099,20 @@
     "First Round Capital"
    ]
   },
+  "sterlinglabs": {
+   "investors": [
+    "Lightspeed"
+   ],
+   "markets": [
+    "Financial Services",
+    "Fintech",
+    "Investment Management"
+   ],
+   "name": "Sterling Labs",
+   "vcs": [
+    "Lightspeed"
+   ]
+  },
   "stickies": {
    "investors": [
     "Lightspeed"
@@ -99582,12 +99642,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
-   "team_size": 241,
+   "team_size": 105,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -106903,6 +106962,18 @@
    "team_size": 182,
    "vcs": [
     "Sequoia Capital"
+   ]
+  },
+  "zagbio": {
+   "investors": [
+    "Lightspeed"
+   ],
+   "markets": [
+    "Biotech/Pharma"
+   ],
+   "name": "Zag Bio",
+   "vcs": [
+    "Lightspeed"
    ]
   },
   "zaijia": {
@@ -119365,6 +119436,10 @@
   },
   "forever-labs": {
    "at": "2026-12-20T15:21:17Z",
+   "hit": null
+  },
+  "forevr": {
+   "at": "2026-12-30T16:58:56Z",
    "hit": null
   },
   "forfeit": {
