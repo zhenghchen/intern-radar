@@ -51024,7 +51024,7 @@
    "name": "Techo-Bloc"
   }
  },
- "updated": "2026-12-31T17:25:18Z",
+ "updated": "2027-01-01T17:36:01Z",
  "vc_companies": {
   "1001ai": {
    "investors": [],
@@ -51102,14 +51102,6 @@
     "Lightspeed"
    ],
    "markets": [
-    "Communities",
-    "Community and Lifestyle",
-    "Computer",
-    "Consumer Electronics",
-    "Gaming",
-    "Hardware",
-    "Media & Entertainment",
-    "Software",
     "Video Games"
    ],
    "name": "1047 Games",
@@ -51261,17 +51253,10 @@
     "Lightspeed"
    ],
    "markets": [
-    "Cyber Security",
-    "Identity Management",
-    "Information Technology",
-    "Network Security",
-    "Privacy",
-    "Security",
-    "Software",
-    "Web Apps"
+    "Computer & Network Security"
    ],
    "name": "1Password",
-   "stage": "Other",
+   "stage": "Growth",
    "team_size": 3150,
    "vcs": [
     "Accel",
@@ -52087,7 +52072,7 @@
     "Health, Wellness and Fitness"
    ],
    "name": "Abridge",
-   "stage": "Growth",
+   "stage": "other",
    "team_size": 676,
    "vcs": [
     "Bessemer Venture Partners",
@@ -52242,35 +52227,8 @@
     "Sorenson Capital"
    ],
    "markets": [
-    "Agentic AI",
-    "Application Performance Management",
-    "Artificial Intelligence (AI)",
-    "AWS",
-    "Azure",
-    "Big Data",
-    "Business And Industrial",
-    "Business/Productivity Software",
-    "Cloud Data Services",
-    "Data & Analytics",
-    "Data Discovery",
-    "Data Management",
-    "Data Processing Optimization",
-    "Data Quality",
-    "Database Software",
-    "Databricks",
     "Enterprise Software",
-    "Google Cloud",
-    "Hybrid Cloud",
-    "Information Technology",
-    "Infrastructure",
-    "Internet Services",
-    "Machine Learning",
-    "Platform",
-    "Science and Engineering",
-    "Snowflake",
-    "Software",
-    "Software Development",
-    "Technology"
+    "SaaS"
    ],
    "name": "acceldata",
    "stage": "series_c",
@@ -52446,12 +52404,7 @@
     "Lightspeed"
    ],
    "markets": [
-    "Auto Insurance",
-    "Financial Services",
-    "Fintech",
-    "Health Insurance",
-    "Insurance",
-    "Insurtech"
+    "Insurance"
    ],
    "name": "ACKO",
    "stage": "Undisclosed",
@@ -53396,18 +53349,21 @@
   "agora": {
    "investors": [],
    "markets": [
-    "Financial Exchanges",
+    "B2B",
+    "Business Intelligence",
+    "Data Management",
+    "Enterprise Software",
     "Financial Services",
-    "Financial Software",
     "Fintech",
     "Information Technology",
-    "Lending and Investments",
-    "Other Financial Services",
+    "PropTech",
+    "Real Estate",
+    "Real Estate Investment",
     "SaaS",
     "Software"
    ],
    "name": "Agora",
-   "stage": "Series A",
+   "stage": "Series B",
    "vcs": [
     "General Catalyst",
     "Insight Partners"
@@ -54227,20 +54183,7 @@
     "South Park Commons"
    ],
    "markets": [
-    "AI",
-    "Automation/Workflow Software",
-    "Business And Industrial",
-    "Business/Productivity Software",
-    "Chemicals",
-    "Information Technology",
-    "LIMS",
-    "Materials Science",
-    "Media and Information Services (B2B)",
-    "New Product Development",
-    "Project Management",
-    "SaaS",
-    "Software",
-    "Software Development"
+    "NFT"
    ],
    "name": "Alchemy",
    "stage": "Growth",
@@ -54664,22 +54607,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Advertising",
-    "Advertising Services",
-    "Digital Media",
-    "Internet Services",
-    "Marketing",
-    "Media",
-    "Media & Entertainment",
-    "Publishing",
-    "Sales & Marketing",
-    "Social Content",
-    "Social Media",
-    "Social/Platform Software",
-    "Technology"
+    "Consumer",
+    "Food & Beverages"
    ],
    "name": "All Day Kitchens",
-   "stage": "Seed",
+   "stage": "Growth",
    "team_size": 61,
    "vcs": [
     "SV Angel",
@@ -54769,13 +54701,12 @@
     "Bain Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Productivity",
-    "SaaS"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Alloy",
    "stage": "Growth",
-   "team_size": 7,
+   "team_size": 425,
    "vcs": [
     "Menlo Ventures",
     "Primary Venture Partners",
@@ -66013,13 +65944,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "Enterprise Software",
-    "Marketing and Advertising",
-    "SaaS"
+    "Productivity"
    ],
    "name": "Cortex",
    "stage": "Growth",
-   "team_size": 17,
+   "team_size": 112,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -68313,11 +68242,12 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "AI"
+    "E-Learning",
+    "Education Management"
    ],
    "name": "Disco",
    "stage": "Series A",
-   "team_size": 65,
+   "team_size": 5,
    "vcs": [
     "Felicis",
     "Union Square Ventures"
@@ -74766,10 +74696,10 @@
     "GV"
    ],
    "markets": [
-    "Automotive",
-    "Mobility",
-    "Renewables & Environment",
-    "Transportation"
+    "Banking",
+    "Financial Services",
+    "Fintech",
+    "Payments"
    ],
    "name": "GRAVITY",
    "stage": "Seed funded",
@@ -75764,7 +75694,7 @@
     "Renewables & Environment"
    ],
    "name": "Helion",
-   "stage": "series_g",
+   "stage": "Growth",
    "team_size": 473,
    "vcs": [
     "Lightspeed",
@@ -80036,13 +79966,13 @@
     "Union Square Ventures"
    ],
    "markets": [
-    "Enterprise Software",
-    "Retail",
-    "SaaS"
+    "Climate",
+    "Energy Transition",
+    "Renewables & Environment"
    ],
    "name": "Leap",
    "stage": "Growth",
-   "team_size": 408,
+   "team_size": 111,
    "vcs": [
     "Costanoa Ventures",
     "Union Square Ventures"
@@ -80585,11 +80515,12 @@
     "Contrary"
    ],
    "markets": [
-    "Telecommunications"
+    "Financial Services",
+    "Fintech"
    ],
    "name": "Lightyear",
-   "stage": "Growth",
-   "team_size": 75,
+   "stage": "Series A",
+   "team_size": 95,
    "vcs": [
     "Lightspeed",
     "Contrary"
@@ -82058,7 +81989,7 @@
   "marianaminerals": {
    "investors": [],
    "name": "Mariana Minerals",
-   "stage": "series_a",
+   "stage": "Venture",
    "vcs": [
     "Andreessen Horowitz",
     "Khosla Ventures"
@@ -96029,12 +95960,11 @@
     "GV"
    ],
    "markets": [
-    "Consumer Services",
-    "Health, Wellness and Fitness"
+    "Consumer"
    ],
    "name": "Sesame",
    "stage": "Growth",
-   "team_size": 160,
+   "team_size": 157,
    "vcs": [
     "Sequoia Capital",
     "GV",
@@ -99740,12 +99670,11 @@
     "Sequoia Capital"
    ],
    "markets": [
-    "AI",
-    "Automation & Robotics"
+    "Renewables & Environment"
    ],
    "name": "Sunday",
    "stage": "Growth",
-   "team_size": 241,
+   "team_size": 105,
    "vcs": [
     "Bain Capital Ventures",
     "Sequoia Capital"
@@ -101932,13 +101861,11 @@
     "Lightspeed"
    ],
    "markets": [
-    "Enterprise Software",
-    "Fintech",
-    "Payments",
-    "SaaS"
+    "Entertainment",
+    "Video Games"
    ],
    "name": "Toast",
-   "team_size": 7864,
+   "team_size": 18,
    "vcs": [
     "GV",
     "Lightspeed"
@@ -110323,6 +110250,9 @@
   "hyperiongrp.wd3.myworkdayjobs.com|hyperiongrp|Hyperion_External": {
    "name": "Howden"
   },
+  "hypertherm.wd503.myworkdayjobs.com|hypertherm|hypertherm-careers": {
+   "name": "Hypertherm Associates"
+  },
   "hysteryale.wd1.myworkdayjobs.com|hysteryale|hyster-yalecareers": {
    "name": "Hyster-Yale Materials Handling"
   },
@@ -115715,7 +115645,7 @@
    "hit": null
   },
   "bindwell": {
-   "at": "2026-12-18T15:44:44Z",
+   "at": "2027-01-01T17:21:18Z",
    "hit": null
   },
   "binks": {
@@ -122378,6 +122308,10 @@
    "at": "2026-12-20T15:21:36Z",
    "hit": null
   },
+  "loandock": {
+   "at": "2027-01-01T17:21:18Z",
+   "hit": null
+  },
   "lob": {
    "at": "2026-10-23T23:56:07Z",
    "hit": "greenhouse:lob"
@@ -124899,7 +124833,7 @@
    "hit": null
   },
   "pancake": {
-   "at": "2026-12-18T15:44:44Z",
+   "at": "2027-01-01T17:21:18Z",
    "hit": null
   },
   "pandai": {
@@ -125299,7 +125233,7 @@
    "hit": "ashby:phasebiolabs"
   },
   "phase-robotics": {
-   "at": "2026-12-18T15:44:44Z",
+   "at": "2027-01-01T17:21:18Z",
    "hit": null
   },
   "phases": {
@@ -125955,7 +125889,7 @@
    "hit": "greenhouse:prospa"
   },
   "protent": {
-   "at": "2026-12-18T15:44:44Z",
+   "at": "2027-01-01T17:21:18Z",
    "hit": null
   },
   "protex-ai": {
@@ -127707,7 +127641,7 @@
    "hit": null
   },
   "shoparoo-ai": {
-   "at": "2026-12-18T15:44:45Z",
+   "at": "2027-01-01T17:21:18Z",
    "hit": null
   },
   "shoptiques": {
